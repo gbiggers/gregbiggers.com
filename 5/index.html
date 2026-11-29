@@ -160,7 +160,7 @@
 
     /* scroll cue at the bottom of the lead pane */
   .page-section.dark-bold section.v5-top { position: relative; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; bottom: 1.25rem; transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; top: calc(100svh - var(--v2-hh, 8rem) - 5.25rem); transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
   .page-section.dark-bold section.v5-top > a.v5-scroll span { color: hsl(var(--accent-hsl)); font-size: 1.3rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
   .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
