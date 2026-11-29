@@ -166,6 +166,13 @@
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
   #v5-list { scroll-margin-top: calc(var(--v2-hh, 8rem) - 0.5rem); }
+  /* V5: logo wall (stub) */
+  .v5-logos { margin-top: 3.5rem; }
+  .v5-logos .v4-label { margin-bottom: 1.25rem; }
+  .v5-logo-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+  .v5-logo { aspect-ratio: 5 / 2; border: 2px dashed hsla(var(--darkAccent-hsl), 0.35); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Roboto Mono', monospace; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.02em; color: hsla(var(--darkAccent-hsl), 0.55); }
+  @media (max-width: 900px) { .v5-logo-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 480px) { .v5-logo-grid { grid-template-columns: repeat(2, 1fr); } }
   /* V5: offer panes: narrower label column, wider body column (about 20% each way) */
   @media (min-width: 1101px) {
     .fe-block-67ee7183fce371d01d81e4c1 { grid-column: 2 / 10 !important; }
@@ -1793,6 +1800,12 @@ pre code a {
   <div class="v4-fact"><b>Founder</b><span><mark class="v4-todo">GREG: company / companies</mark></span></div>
   <div class="v4-fact"><b>Startup advisor</b><span>BadgeList and others, including equity roles</span></div>
   <div class="v4-fact"><b>Hands-on with AI</b><span><mark class="v4-todo">GREG: context</mark></span></div>
+ </div>
+ <div class="v4-in v5-logos">
+  <p class="v4-label">Companies and teams I’ve worked with <mark class="v4-todo">GREG: logos, with permission</mark></p>
+  <div class="v5-logo-grid">
+   <div class="v5-logo">Logo</div><div class="v5-logo">Logo</div><div class="v5-logo">Logo</div><div class="v5-logo">Logo</div><div class="v5-logo">Logo</div><div class="v5-logo">Logo</div>
+  </div>
  </div>
 </section>
 
