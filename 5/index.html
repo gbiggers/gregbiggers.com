@@ -158,6 +158,14 @@
   /* original centered button block now duplicated inside the pane */
   #block-7efcda88c0d49e50d8c4 { display: none !important; }
 
+    /* scroll cue at the bottom of the lead pane */
+  .page-section.dark-bold section.v5-top { position: relative; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; bottom: 1.25rem; transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll span { color: hsl(var(--accent-hsl)); font-size: 1.3rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
+  @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+  @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll span { animation: none; } }
+  #v5-list { scroll-margin-top: calc(var(--v2-hh, 8rem) + 1rem); }
   /* V5: offer panes: narrower label column, wider body column (about 20% each way) */
   @media (min-width: 1101px) {
     .fe-block-67ee7183fce371d01d81e4c1 { grid-column: 2 / 10 !important; }
@@ -1691,8 +1699,9 @@ pre code a {
 
 
 <div class="v5-cta"><a href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let's talk</a></div>
+<a class="v5-scroll" href="#v5-list" aria-label="Scroll to explore">Explore <span aria-hidden="true">↓</span></a>
 </section>
-  <hr />
+  <hr id="v5-list" />
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#strategy"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></a></h4>
   <h1 style="text-align:left;white-space:pre-wrap;"><a href="#strategy">Winning Strategy, Operationalized</a></h1>
   <hr />
