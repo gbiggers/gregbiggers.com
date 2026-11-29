@@ -4394,5 +4394,20 @@ pre code a {
   update();
 })();
 </script>
+<script>
+/* V5: scroll cue: land the whole hero list in view (below the fixed header, above the bottom edge) */
+(function(){
+  var a=document.querySelector('a.v5-scroll'); if(!a) return;
+  a.addEventListener('click',function(e){
+    var hr=document.getElementById('v5-list'); if(!hr) return;
+    var sec=hr.closest('.page-section'), h1=sec.querySelectorAll('h1'), last=h1[h1.length-1];
+    var hh=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--v2-hh'))||0;
+    var top=hr.getBoundingClientRect().top+window.scrollY, bottom=last.getBoundingClientRect().bottom+window.scrollY;
+    var vh=window.innerHeight, y=bottom-vh+24;           /* bottom-align the list, 24px of air */
+    if(top-y<hh) y=top-hh+8;                              /* if it can't all fit, show it from the top */
+    e.preventDefault(); window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+  });
+})();
+</script>
 </body>
 </html>
