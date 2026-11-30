@@ -38,7 +38,12 @@
   });
   Cal.ns.intro("on", {
     action: "bookingSuccessfulV2",
-    callback: function () { window.location.href = CONFIRM_URL; }
+    callback: function (e) {
+      // pass the booked time to the confirmation page so it can show it
+      var d = (e && e.detail && e.detail.data) || {}, q = "";
+      if (d.startTime) q = "?start=" + encodeURIComponent(d.startTime) + (d.endTime ? "&end=" + encodeURIComponent(d.endTime) : "");
+      window.location.href = CONFIRM_URL + q;
+    }
   });
 
   // Every link to the booking page opens the pop-up; if the embed can't load, the link works normally.

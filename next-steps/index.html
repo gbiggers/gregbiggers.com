@@ -113,6 +113,7 @@
 .nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
 .nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
 .nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
+.nx-when{font-family:'Roboto Mono',monospace;font-weight:700;font-size:1.05rem;color:var(--nx-lime);margin:0 0 1.5rem;word-spacing:-.15em}
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -1526,6 +1527,7 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
  <div class="nx-in nx-narrow">
   <div class="nx-progress"><span class="done">1 · Book ✓</span><span class="on">2 · Prepare</span><span>3 · Talk</span><span>4 · Decide</span></div>
   <h1>You’re booked. Here’s how to make the most of it.</h1>
+  <p class="nx-when" id="nx-when" hidden></p>
   <p class="nx-lead">Thanks for booking. Before we talk, take ten minutes with the questions below. You don’t need to send me anything. Just come with your answers in mind, and we’ll get much further in our time together.</p>
  </div>
 </section>
@@ -1619,6 +1621,20 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   update();
+})();
+</script>
+<script>
+(function () {
+  try {
+    var p = new URLSearchParams(location.search), s = new Date(p.get("start")), e = p.get("end") ? new Date(p.get("end")) : null;
+    if (isNaN(s)) return;
+    var day = new Intl.DateTimeFormat(undefined, { weekday: "long", month: "long", day: "numeric" }).format(s);
+    var t = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" });
+    var tz = new Intl.DateTimeFormat(undefined, { timeZoneName: "short" }).formatToParts(s).filter(function (x) { return x.type === "timeZoneName"; })[0];
+    var el = document.getElementById("nx-when");
+    el.textContent = day + " · " + t.format(s) + (e && !isNaN(e) ? "–" + t.format(e) : "") + (tz ? " " + tz.value : "");
+    el.hidden = false;
+  } catch (err) {}
 })();
 </script>
 <script src="/cal.js" defer></script>
