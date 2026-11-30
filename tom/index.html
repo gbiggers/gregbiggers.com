@@ -436,8 +436,10 @@ pre code a {
 .nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
 .nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
 .nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
-.nx-path div{border-top:6px solid var(--nx-lime);padding-top:1rem}
-.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:.4rem}
+.nx-path{align-items:stretch}
+.nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
+.nx-path .nx-btn{margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
+.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
 .nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
 .nx-progress span{font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
 .nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
@@ -1647,13 +1649,12 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   <p class="nx-label">How we start</p>
   <h2>No pitch deck, no pressure.</h2>
   <div class="nx-path">
-   <div><b>1 · Book</b>Pick a time that works for you.</div>
+   <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Book a time</a></div>
    <div><b>2 · Prepare</b>You'll get a short page with a few questions to think through.</div>
    <div><b>3 · Talk</b>30 minutes on where you are, where you want to go, and what's in the way.</div>
    <div><b>4 · Decide</b>If there's a fit, I'll send you a written proposal with clear options.</div>
   </div>
   <p class="nx-lead">Just an honest conversation about growing your business and your leadership.</p>
-  <a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Let's talk</a>
  </div>
 </section>
 </article>

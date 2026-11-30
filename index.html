@@ -141,10 +141,11 @@
   .start-band p.start-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 1.14rem; margin: 0 0 1rem; color: hsl(160, 20%, 72%); }
   .start-band h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(48, 38%, 94%); }
   .start-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0 0; }
-  .start-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
-  .start-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0.5rem; }
+  .start-path { align-items: stretch; }
+  .start-path > div { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; box-sizing: border-box; background: hsla(48, 30%, 97%, 0.06); border: 1px solid hsla(48, 30%, 97%, 0.14); border-top: 3px solid hsl(var(--accent-hsl)); border-radius: 10px; padding: 1.1rem 1.25rem 1.25rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
+  .start-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0; }
   .start-band p.start-lead { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.3rem; max-width: 720px; margin: 2.25rem 0 0; }
-  .start-band a.start-btn { display: inline-block; margin-top: 1.25rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
+  .start-band a.start-btn { display: inline-block; margin-top: auto; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
   .start-band a.start-btn:hover { opacity: 0.88; }
   @media (max-width: 900px) { .start-band { padding: 4rem 6vw; } .start-path { grid-template-columns: 1fr 1fr; } }
 
@@ -4211,7 +4212,7 @@ pre code a {
   <p class="start-label">How we start</p>
   <h2>No pitch deck, no pressure.</h2>
   <div class="start-path">
-   <div><b>1 · Book</b>Pick a time that works for you.<br><a class="start-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Book a time</a></div>
+   <div><b>1 · Book</b>Pick a time that works for you.<a class="start-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Book a time</a></div>
    <div><b>2 · Prepare</b>You’ll get a short page with a few questions to think through.</div>
    <div><b>3 · Talk</b>30 minutes on where you are, where you want to go, and what’s in the way.</div>
    <div><b>4 · Decide</b>If there’s a fit, I’ll send you a written proposal with clear options.</div>
