@@ -172,6 +172,10 @@
   .v5-logo-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
   .v5-logo { height: 4.25rem; display: flex; align-items: center; justify-content: center; }
   .v5-logo img { height: 2.4rem; max-width: 82%; width: auto; object-fit: contain; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
+  .v5-logo img[data-w] { max-width: none; height: auto; }
+  .v5-logo img[data-w="airship"] { width: 118%; }
+  .v5-logo img[data-w="bluelight"] { width: 100%; }
+  .v5-logo img[data-w="senselabs"] { width: 100%; }
   .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
   @media (max-width: 900px) { .v5-logo-grid { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 480px) { .v5-logo-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -1782,12 +1786,12 @@ pre code a {
   <p class="v4-label">Teams I’ve helped <mark class="v4-todo">GREG: logos, with permission</mark></p>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
   <div class="v5-logo-grid">
-   <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy" data-w="bluelight"></div>
    <div class="v5-logo"><img src="/5/logos/adroll.svg" alt="AdRoll" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy" data-w="airship"></div>
    <div class="v5-logo"><img src="/5/logos/general-assembly-2line.svg" alt="General Assembly" loading="lazy"></div>
    <div class="v5-logo"><img src="/5/logos/akimbo.svg" alt="Akimbo" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy" data-w="senselabs"></div>
    <div class="v5-logo"><img src="/5/logos/genomera.png" alt="Genomera" loading="lazy"></div>
    <div class="v5-logo"><img src="/5/logos/apple.svg" alt="Apple" loading="lazy"></div>
    <div class="v5-logo"><img src="/5/logos/pega.svg" alt="Pega" loading="lazy"></div>
