@@ -118,8 +118,8 @@
   .v4-dark h2 { color: hsl(48, 38%, 94%); }
   .v4-sec p { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.1rem; }
   .v4-grid2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
-  .v4-photo { aspect-ratio: 4 / 5; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+  .v4-photo { box-sizing: border-box; aspect-ratio: 1 / 1; max-height: 340px; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
+  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
   .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
   @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
   .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
@@ -168,7 +168,13 @@
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
   /* V5: logo wall (stub) */
-  .v5-logos { margin-top: 3.5rem; }
+  .v5-logos { margin-top: 2rem; }
+  /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
+  #about.v4-sec { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  #about.v4-sec h2 { font-size: clamp(1.7rem, 2.9vw, 2.2rem); margin-bottom: 0.9rem; }
+  #about.v4-sec .v4-grid2 p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 0.9rem; }
+  /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
+  @media (min-width: 701px) and (max-width: 900px) { #about .v4-grid2 { grid-template-columns: 1.7fr 1fr; gap: 2rem; } #about .v4-photo { aspect-ratio: 1 / 1; max-height: 260px; } #about .v4-facts { grid-template-columns: repeat(4, 1fr); gap: 1rem; } #about .v4-fact b { font-size: 1.05rem; } #about .v4-fact span { font-size: 0.92rem; } }
   .v5-logos .v4-label { margin-bottom: 1.25rem; }
   .v5-tight { letter-spacing: -0.2em; }
   .v5-tight2 { letter-spacing: -0.04em; }
@@ -1789,8 +1795,6 @@ pre code a {
    <p class="v4-label">Why Greg</p>
    <h2>I’ve been exactly where you are.</h2>
    <p>I know the product success math: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Exponential user growth at Experts Exchange, killing low-revenue product A to accelerate higher-revenue product B at Responsys, feeding a hungry but under-funded market at Genomera.</p>
-   <p>I’ve also sat on the other side of the table. Over the years I’ve advised startups, some of them in exchange for equity. Earmark, BadgeList, and many more under NDA.</p>
-   <p>Most recently I’ve been working hands-on with AI, which is now part of almost every strategy and execution conversation I have.</p>
    <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
   <div class="v4-photo">Portrait of Greg</div>
