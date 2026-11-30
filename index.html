@@ -85,6 +85,8 @@
   .sqs-html-content p:not(.v2-quote):not(.who-for), .sqs-html-content li { text-wrap: pretty; }
   /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
   @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
+  /* phones: tighten the gap between an offer headline and its situation line */
+  @media (max-width: 767px) { .sqs-html-content h2:has(+ p.who-for) { margin-bottom: 0.6rem !important; } .sqs-html-content p.who-for { margin-top: 0 !important; } }
 
 
   /* ===== Pane layout ===== */
