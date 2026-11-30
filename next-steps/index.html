@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#014c40" />
 <title>You’re booked · Greg Biggers</title>
 <meta name="robots" content="noindex"/>
-<link rel="canonical" href="https://gregbiggers.com/booked/"/>
+<link rel="canonical" href="https://gregbiggers.com/next-steps/"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,7 +105,14 @@
   /* ===== Headings ===== */
   /* balanced line breaks for headings, so phones don't strand a single word */
   h1, h2 { text-wrap: balance; }
-.nx-path-light{grid-template-columns:repeat(3,1fr)}.nx-path-light>div{background:rgba(15,51,41,.04);border-color:rgba(15,51,41,.12)}.nx-path-light b{color:var(--nx-green)}@media(max-width:700px){.nx-path-light{grid-template-columns:1fr}}
+.nx-narrow{max-width:760px}
+.nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
+.nx-progress span{font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
+.nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
+.nx-progress span.done{opacity:.6}
+.nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
+.nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
+.nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -1515,23 +1522,25 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
           
 
 <article class="sections nx" id="sections">
-<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:5rem">
- <div class="nx-in">
-  <p class="nx-label">Booking confirmed</p>
-  <h1>You’re booked.</h1>
-  <p class="nx-lead">A confirmation with the details is on its way to your inbox. If you don’t see it in a few minutes, check your spam folder.</p>
-  <a class="nx-btn" href="/">Back to the site</a>
+<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 3rem)">
+ <div class="nx-in nx-narrow">
+  <div class="nx-progress"><span class="done">1 · Book ✓</span><span class="on">2 · Prepare</span><span>3 · Talk</span><span>4 · Decide</span></div>
+  <h1>You’re booked. Here’s how to make the most of it.</h1>
+  <p class="nx-lead">Thanks for booking. Before we talk, take ten minutes with the questions below. You don’t need to send me anything. Just come with your answers in mind, and we’ll get much further in our time together.</p>
  </div>
 </section>
-<section class="nx-sec" id="next">
- <div class="nx-in">
-  <p class="nx-label">What happens next</p>
-  <h2>Before we talk</h2>
-  <div class="nx-path nx-path-light">
-   <div><b>1 · Prepare</b>You’ll get a short page with a few questions to think through.</div>
-   <div><b>2 · Talk</b>An honest conversation about where you are, where you want to go, and what’s in the way.</div>
-   <div><b>3 · Decide</b>If there’s a fit, I’ll send you a written proposal with clear options.</div>
-  </div>
+<section class="nx-sec">
+ <div class="nx-in nx-narrow">
+  <p class="nx-label">Before our call</p>
+  <ol class="nx-qs">
+   <li>What would have to be true in 90 days for you to call this a great quarter?</li>
+   <li>Who is your best customer today, and why did they buy?</li>
+   <li>What’s the one decision you keep putting off?</li>
+   <li>Where does execution stall: strategy, team, or time?</li>
+   <li>Who else needs to be part of a decision like this?</li>
+  </ol>
+  <p style="font-size:1.3rem">Looking forward to it.<br><span style="font-family:'Inknut Antiqua',serif;color:var(--nx-green)">Greg</span></p>
+  <a class="nx-btn ghost" href="/" style="color:var(--nx-green)!important">Back to the site</a>
  </div>
 </section>
 </article>

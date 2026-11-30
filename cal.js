@@ -1,8 +1,8 @@
 /* cal.com booking: opens the scheduler as a pop-up on the current page, then sends the
-   visitor to /booked/ once the booking succeeds. Change CAL_LINK to point at another event. */
+   visitor to /next-steps/ once the booking succeeds. Change CAL_LINK to point at another event. */
 (function () {
   var CAL_LINK = "continuous-book/25min";
-  var CONFIRM_URL = "/booked/";
+  var CONFIRM_URL = "/next-steps/";
 
   (function (C, A, L) {
     var p = function (a, ar) { a.q.push(ar); };
