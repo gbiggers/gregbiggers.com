@@ -81,6 +81,8 @@
   .sqs-html-content p.v2-quote + p { margin: 0 0 1.75em 0 !important; padding: 0 0 0.15rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); }
   .sqs-html-content p.v2-quote:first-child { margin-top: 0 !important; }
   .sqs-html-content p.v2-quote { text-wrap: balance; }
+  /* body copy: avoid one-word last lines (quotes and situation lines already use balance) */
+  .sqs-html-content p:not(.v2-quote):not(.who-for), .sqs-html-content li { text-wrap: pretty; }
   /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
   @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
 
