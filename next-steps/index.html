@@ -1626,7 +1626,9 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 <script>
 (function () {
   try {
-    var p = new URLSearchParams(location.search), s = new Date(p.get("start")), e = p.get("end") ? new Date(p.get("end")) : null;
+    var p = new URLSearchParams(location.search);
+    if (!p.get("start")) return;
+    var s = new Date(p.get("start")), e = p.get("end") ? new Date(p.get("end")) : null;
     if (isNaN(s)) return;
     var day = new Intl.DateTimeFormat(undefined, { weekday: "long", month: "long", day: "numeric" }).format(s);
     var t = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" });
