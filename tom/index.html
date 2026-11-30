@@ -23,7 +23,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@600;700&family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@600;700&family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,500;1,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
 
 
 <meta property="og:site_name" content="Greg Biggers"/>
@@ -384,7 +384,7 @@ pre code a {
 .nx-tint{background:var(--nx-light)}
 .nx-label{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0 0 1rem;color:var(--nx-green)}
 .nx-dark .nx-label{color:#fff}
-.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
+.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua Amp','Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
 .nx-dark h1,.nx-dark h2,.nx-dark h3{color:var(--nx-lime)}
 .nx h1{font-size:clamp(2.2rem,5vw,3.6rem)}
 .nx h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
@@ -400,20 +400,32 @@ pre code a {
 .nx-photo{aspect-ratio:4/5;border-radius:8px;background:var(--nx-light);border:2px dashed var(--nx-green);display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green)}
 .nx-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3rem}
 .nx-fact{border-top:6px solid var(--nx-lime);padding-top:1rem}
-.nx-fact b{display:block;font-family:'Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
+@font-face{font-family:'Inknut Lining';font-style:normal;font-weight:600;size-adjust:110%;src:url(fonts/bitter-600-latin.woff2) format('woff2');unicode-range:U+0030-0039}
+.nx-fact b{display:block;font-family:'Inknut Lining','Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
 .nx-fact span{font-size:.95rem}
 .nx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.5rem 0}
 .nx-step{background:#fff;border-radius:8px;padding:2rem;border-top:6px solid var(--nx-green)}
-.nx-step .nx-label{margin-bottom:.5rem}
-.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);margin-bottom:.8rem;display:block}
+.nx-step .nx-label{margin:0;line-height:1.2;display:flex;white-space:nowrap}
+.nx-step .nx-n{flex:0 0 1.7rem}
+.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-style:italic;font-weight:500;text-transform:lowercase;font-size:.85rem;line-height:1.2;color:var(--nx-green);margin:0 0 .55rem 1.7rem;display:block}
+.nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
 .nx-card{border-top:6px solid var(--nx-lime);padding-top:1.25rem}
 .nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.8rem;font-style:italic}
 .nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:6px solid var(--nx-lime);padding:.2rem 0 .2rem 1.4rem;margin:2rem 0 .4rem}
 .nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:1.4rem;border-left:6px solid var(--nx-lime);margin:0 0 1rem;display:block}
+.nx-whofor{font-style:italic;font-size:1.07rem;line-height:1.35;color:var(--nx-green);margin:1.5rem 0 0}
+.nx-split{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:center}
+.nx-split>div:first-child{grid-column:span 2}
+.nx-split .nx-quote{margin:0;padding-bottom:.9rem}
+.nx-split .nx-cite{margin:0}
 .nx-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.nx-quotes .nx-quote{margin-top:0}
+.nx-quotes .nx-quote{margin:0;padding-bottom:.9rem}
+.nx-quotes .nx-cite{margin:0}
 .nx-dark .nx-quote{color:#fff}
-.nx-honest{background:#fff;border-left:6px solid var(--nx-green);padding:1.25rem 1.5rem;margin:2rem 0}
+.nx-honest{background:var(--nx-green);color:#fff;padding:1.5rem 1.75rem 1.1rem;margin:2.5rem 0 2rem}
+.nx-honest p{color:#fff}
+.nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
+.nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
 .nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
 .nx-path div{border-top:6px solid var(--nx-lime);padding-top:1rem}
 .nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:.4rem}
@@ -425,8 +437,36 @@ pre code a {
 .nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
 .nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
 mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospace;font-size:.8em;padding:.1em .35em;border-radius:3px}
+.v5-tight { letter-spacing: -0.2em; }
+.v5-tight2 { letter-spacing: -0.04em; }
+.v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
+.v5-mq:hover .v5-track { animation-play-state: paused; }
+@keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
+@media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
+.v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
+.v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
+.v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
+/* logo widths tuned once for similar visual weight (rem) */
+.v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
+.v5-logo img[data-l="adroll"] { --w: 8.5rem; }
+.v5-logo img[data-l="airship"] { --w: 10.5rem; }
+.v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
+.v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
+.v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
+.v5-logo img[data-l="genomera"] { --w: 6.5rem; }
+.v5-logo img[data-l="apple"] { --w: 2.4rem; }
+.v5-logo img[data-l="pega"] { --w: 8.5rem; }
+.v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
+.v5-logo img[data-l="vantive"] { --w: 8rem; }
+.v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
+.v5-logo img[data-l="earmark"] { --w: 8.5rem; }
+.v5-logo img[data-l="badgelist"] { --w: 10rem; }
+@media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
+.nx-logos{margin-top:3.5rem}
+
 .nx-draftbar{position:fixed;bottom:12px;left:12px;z-index:9999;background:#111;color:#fff;font-family:'Roboto Mono',monospace;font-size:12px;padding:6px 10px;border-radius:4px;opacity:.85}
-@media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
+@media (max-width:900px){.nx-split{grid-template-columns:1fr;gap:1.5rem}.nx-split>div:first-child{grid-column:auto}.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
 @media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
 </style>
 </head>
@@ -1464,7 +1504,7 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 <section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem">
  <div class="nx-in">
   <p class="nx-label">Strategy &amp; Execution Coaching for Founders and Product Leaders</p>
-  <h1>You've been in the hot seat.<br>So have I.</h1>
+  <h1>You're in the hot seat.<br>I've been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute it without letting go. Not with a playbook from someone who watched from the side, but with someone who has sat in your chair.</p>
   <a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Let's talk</a><a class="nx-btn ghost" href="#about">Why Greg</a>
  </div>
@@ -1476,45 +1516,85 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   <div>
    <p class="nx-label">Why Greg</p>
    <h2>I've been exactly where you are.</h2>
-   <p>I know the early-stage founder's math: one big deal that's supposed to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I've lived it as a founder. <mark class="nx-todo">GREG: 1 to 2 sentences: which company or companies, which role, what came of it</mark></p>
-   <p>I've also sat on the other side of the table. Over the years I've advised startups, some of them in exchange for equity: BadgeList about ten years ago, and <mark class="nx-todo">GREG: further examples, if they can be named</mark>. I've led teams, and people who once worked for me still introduce me to the people they know. <mark class="nx-todo">GREG: earlier roles and companies</mark></p>
-   <p>Most recently I've been working hands-on with AI, which is now part of almost every strategy conversation I have. <mark class="nx-todo">GREG: concrete project or role</mark></p>
-   <p>Today, coaching is my full-time work. I focus on the moment where a talented team has the product but not yet the strategy and the execution rhythm to win.</p>
+   <p>I know the early-stage product math: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I've lived it as an operator. Exponential user growth at Experts Exchange, killing low-revenue product A to accelerate higher-revenue product B at Responsys, feeding a hungry but under-funded market at Genomera.</p>
+   <p>I've also sat on the other side of the table. Over the years I've advised startups, some of them in exchange for equity: Earmark, BadgeList, and many more under NDA. I've led teams, and people who once worked for me still introduce me to the people they know.</p>
+   <p>Most recently I've been working hands-on with AI, which is now part of almost every strategy conversation I have.</p>
+   <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
-  <div class="nx-photo">Portrait of Greg<br><br>(Tom has photos from the sprint)</div>
+  <div class="nx-photo">Portrait of Greg</div>
  </div>
  <div class="nx-in nx-facts">
-  <div class="nx-fact"><b><mark class="nx-todo">GREG: X</mark> years</b><span>in product and company leadership</span></div>
-  <div class="nx-fact"><b>Founder</b><span><mark class="nx-todo">GREG: company / companies</mark></span></div>
-  <div class="nx-fact"><b>Startup advisor</b><span>BadgeList and others, including equity roles</span></div>
-  <div class="nx-fact"><b>Hands-on with AI</b><span><mark class="nx-todo">GREG: context</mark></span></div>
+  <div class="nx-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
+  <div class="nx-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
+  <div class="nx-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
+  <div class="nx-fact"><b>Hands-on with AI</b><span>CPO at BlueLightAI.<br>AI/ML at Airship, AdRoll.<br>AI for teams’ day-to-day.</span></div>
+ </div>
+ <div class="nx-in nx-logos">
+  <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
+  <div class="v5-mq">
+   <div class="v5-track">
+    <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy" data-l="bluelight-ai"></div>
+    <div class="v5-logo"><img src="/5/logos/adroll.svg" alt="AdRoll" loading="lazy" data-l="adroll"></div>
+    <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy" data-l="airship"></div>
+    <div class="v5-logo"><img src="/5/logos/akimbo.svg" alt="Akimbo" loading="lazy" data-l="akimbo"></div>
+    <div class="v5-logo"><img src="/5/logos/general-assembly-2line.svg" alt="General Assembly" loading="lazy" data-l="general-assembly"></div>
+    <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy" data-l="senselabs"></div>
+    <div class="v5-logo"><img src="/5/logos/genomera.png" alt="Genomera" loading="lazy" data-l="genomera"></div>
+    <div class="v5-logo"><img src="/5/logos/apple.svg" alt="Apple" loading="lazy" data-l="apple"></div>
+    <div class="v5-logo"><img src="/5/logos/pega.svg" alt="Pega" loading="lazy" data-l="pega"></div>
+    <div class="v5-logo"><img src="/5/logos/oracle-responsys.png" alt="Oracle Responsys" loading="lazy" data-l="oracle-responsys"></div>
+    <div class="v5-logo"><img src="/5/logos/vantive.png" alt="Vantive" loading="lazy" data-l="vantive"></div>
+    <div class="v5-logo"><img src="/5/logos/experts-exchange.svg" alt="Experts Exchange" loading="lazy" data-l="experts-exchange"></div>
+    <div class="v5-logo"><img src="/5/logos/earmark.png" alt="Earmark" loading="lazy" data-l="earmark"></div>
+    <div class="v5-logo"><img src="/5/logos/badgelist.png" alt="BadgeList" loading="lazy" data-l="badgelist"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/bluelight-ai.png" alt="" loading="lazy" data-l="bluelight-ai"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/adroll.svg" alt="" loading="lazy" data-l="adroll"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/airship.svg" alt="" loading="lazy" data-l="airship"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/akimbo.svg" alt="" loading="lazy" data-l="akimbo"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/general-assembly-2line.svg" alt="" loading="lazy" data-l="general-assembly"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/senselabs.png" alt="" loading="lazy" data-l="senselabs"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/genomera.png" alt="" loading="lazy" data-l="genomera"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/apple.svg" alt="" loading="lazy" data-l="apple"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/pega.svg" alt="" loading="lazy" data-l="pega"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/oracle-responsys.png" alt="" loading="lazy" data-l="oracle-responsys"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/vantive.png" alt="" loading="lazy" data-l="vantive"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/experts-exchange.svg" alt="" loading="lazy" data-l="experts-exchange"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/earmark.png" alt="" loading="lazy" data-l="earmark"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/badgelist.png" alt="" loading="lazy" data-l="badgelist"></div>
+   </div>
+  </div>
  </div>
 </section>
 
 <!-- 3 STRATEGY & EXECUTION -->
 <section class="nx-sec nx-tint" id="strategy">
  <div class="nx-in">
-  <p class="nx-label">The main engagement</p>
-  <h2>Strategy &amp; Execution Intensive</h2>
-  <p class="nx-lead">Most companies don't fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts. The Intensive fixes both, in that order, for your company and your product.</p>
-  <div class="nx-steps">
-   <div class="nx-step"><p class="nx-label">1 · Strategy Intensive</p><span class="nx-dur">About one quarter</span>
-    <p>We interrogate the team and the market until the answers are written down: where you will win, for whom, and why they'll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
-   <div class="nx-step"><p class="nx-label">2 · Execution Intensive</p><span class="nx-dur">One to two quarters</span>
-    <p>Strategy only pays off when it ships. We align your functions around it: go-to-market, product sequencing, pricing rollout, messaging, sales enablement, onboarding, and the operating cadence that keeps everyone honest.</p></div>
-   <div class="nx-step"><p class="nx-label">3 · Continuous Intensive</p><span class="nx-dur">Ongoing</span>
-    <p>Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the strategy current and the execution relentless.</p></div>
-  </div>
-  <div class="nx-grid2">
+  <div class="nx-split">
    <div>
-    <h3>Who it's for</h3>
-    <p>Founders and leadership teams who have real traction or real funding, and know the next stage needs a sharper strategy, not just more effort.</p>
-    <div class="nx-honest"><p class="nx-label" style="margin-bottom:.4rem">Honest expectations</p><p style="margin:0">For a full strategy reset, plan on six months at minimum. Twelve months is the sweet spot. You'll see evidence that it's working well before that.</p></div>
-    <a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Talk about an Intensive</a>
+    <p class="nx-label">The main engagement</p>
+    <h2>Strategy &amp; Execution Intensives</h2>
+    <p class="nx-lead">Most companies don't fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</p>
+    <p class="nx-lead">Get the strategy right, then ship it.</p>
+    <p class="nx-whofor">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
    </div>
    <div>
     <p class="nx-quote">"A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team."</p>
     <span class="nx-cite">Chief Revenue Officer</span>
+   </div>
+  </div>
+  <div class="nx-steps">
+   <div class="nx-step"><p class="nx-label"><span class="nx-n">1 ·</span><span>Strategy Intensives</span></p><span class="nx-dur">About a quarter</span>
+    <p>We interrogate the team and the market until the answers are written down: where you will win, for whom, and why they'll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
+   <div class="nx-step"><p class="nx-label"><span class="nx-n">2 ·</span><span>Execution Intensives</span></p><span class="nx-dur">One to two quarters</span>
+    <p>Strategy only pays off when it ships. We align your functions around it: go-to-market, product sequencing, pricing rollout, messaging, sales enablement, onboarding, and the operating cadence that keeps everyone honest.</p></div>
+   <div class="nx-step"><p class="nx-label"><span class="nx-n">3 ·</span><span>Continuous Intensives</span></p><span class="nx-dur">Ongoing</span>
+    <p>Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the strategy current and the execution relentless.</p></div>
+  </div>
+  <div class="nx-grid2" style="grid-template-columns:1fr">
+   <div>
+    <div class="nx-honest"><p class="nx-label" style="margin-bottom:.4rem">Honest expectations</p><p style="margin:0">For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You'll see evidence that it's working well before that.</p></div>
+    <a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Talk about an Intensive</a>
    </div>
   </div>
  </div>
@@ -1528,7 +1608,7 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   <p class="nx-lead">Not every challenge needs a full Intensive. These are ongoing one-on-one engagements: a fortnightly deep call, with texts in between, focused on whatever is holding you back.</p>
   <div class="nx-grid3" style="margin-top:2.5rem">
    <div class="nx-card" id="founders"><h3>Founder Success</h3><span class="nx-tag">A cool approach to the hot seat</span>
-    <p>For founders and co-founders from seed to Series C. Product-market fit, an ICP built on evidence rather than hope, repeatable sales, and getting yourself out of the bottleneck. When it's time to reset the strategy, we add the Intensive.</p></div>
+    <p>For founders and co-founders from Seed to Series C. Product-market fit, an ICP built on evidence rather than hope, repeatable sales, and getting yourself out of the bottleneck. When it's time to reset the strategy, we add the Intensive.</p></div>
    <div class="nx-card" id="leadership"><h3>Product Leadership</h3><span class="nx-tag">Taste is not enough</span>
     <p>AI makes building faster and the options endless. Deciding what to ship and what to stop takes judgment. I coach product leaders on clarity, speed, and moving the organization from outputs to outcomes. Also available as interim or fractional CPO.</p></div>
    <div class="nx-card" id="career"><h3>Product Career</h3><span class="nx-tag">Ready for the next chair</span>
