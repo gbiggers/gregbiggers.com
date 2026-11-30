@@ -121,7 +121,8 @@
   .v4-photo { aspect-ratio: 4 / 5; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
   .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
   .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
-  .v4-fact b { display: block; font-family: 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
+  @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
+  .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
   .v4-fact span { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1rem; line-height: 1.45; display: block; }
   .v4-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0; }
   .v4-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
@@ -1737,18 +1738,18 @@ pre code a {
   <div>
    <p class="v4-label">Why Greg</p>
    <h2>I’ve been exactly where you are.</h2>
-   <p>I know the product success math: one big deal that’s supposed to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as a founder. <mark class="v4-todo">GREG: 1 to 2 sentences: which company or companies, which role, what came of it</mark></p>
-   <p>I’ve also sat on the other side of the table. Over the years I’ve advised startups, some of them in exchange for equity: BadgeList about ten years ago, and <mark class="v4-todo">GREG: further examples, if they can be named</mark>. I’ve led teams, and people who once worked for me still introduce me to the people they know. <mark class="v4-todo">GREG: earlier roles and companies</mark></p>
-   <p>Most recently I’ve been working hands-on with AI, which is now part of almost every strategy conversation I have. <mark class="v4-todo">GREG: concrete project or role</mark></p>
-   <p>Today, coaching is my full-time work. I focus on the moment where a talented team has the product but not yet the strategy and the execution rhythm to win.</p>
+   <p>I know the product success math: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Exponential user growth at Experts Exchange, killing low-revenue product A to accelerate higher-revenue product B at Responsys, feeding a hungry but under-funded market at Genomera.</p>
+   <p>I’ve also sat on the other side of the table. Over the years I’ve advised startups, some of them in exchange for equity. Earmark, BadgeList, and many more under NDA.</p>
+   <p>Most recently I’ve been working hands-on with AI, which is now part of almost every strategy conversation I have.</p>
+   <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
-  <div class="v4-photo">Portrait of Greg<br><br>(Tom has photos from the sprint)</div>
+  <div class="v4-photo">Portrait of Greg</div>
  </div>
  <div class="v4-in v4-facts">
-  <div class="v4-fact"><b>27 years</b><span>in product and company leadership</span></div>
-  <div class="v4-fact"><b>Founder</b><span>Experts Exchange, Genomera, Akimbo</span></div>
-  <div class="v4-fact"><b>Startup advisor</b><span>Earmark, BadgeList, and other confidential engagements</span></div>
-  <div class="v4-fact"><b>Hands-on with AI</b><span><mark class="v4-todo">GREG: context</mark></span></div>
+  <div class="v4-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
+  <div class="v4-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
+  <div class="v4-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
+  <div class="v4-fact"><b>Hands-on with AI</b><span>CPO at BlueLightAI.<br>AI/ML at Airship, AdRoll.<br>AI for teams’ day-to-day.</span></div>
  </div>
 </section>
 
