@@ -174,7 +174,7 @@
   .v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
   .v5-mq:hover .v5-track { animation-play-state: paused; }
   @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
-  @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
+  @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
   .v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
   .v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
   .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
