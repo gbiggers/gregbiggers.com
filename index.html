@@ -89,6 +89,15 @@
   @media (max-width: 767px) { .sqs-html-content h2:has(+ p.who-for) { margin-bottom: 0.6rem !important; } .sqs-html-content p.who-for { margin-top: 0 !important; padding-bottom: 1.1rem; } }
 
 
+  /* hero list: forest-green breathing room above the first headline (it now follows the Why Greg pane); headings shrink slightly on desktop to keep the list on one screen */
+  @media (min-width: 768px) { .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: clamp(1.75rem, 5vh, 3.25rem) !important; } }
+  @media (min-width: 901px) { .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.062), 3.4rem) !important; } }
+  /* tighten the stack of empty space between the hero list and the first offer (hero tail + two divider rows) */
+  @media (min-width: 768px) {
+    .page-section[data-section-id="67ee5a37a696465965e7effd"] { margin-bottom: -3.5rem; }
+    .page-section[data-section-id="67f78465e250867b290975b3"], .page-section[data-section-id="67ee6ef4d4a30d2bf9de5be4"] { margin-top: -1.5rem; margin-bottom: -1.5rem; }
+  }
+
   /* ===== Pane layout ===== */
   /* Sticky pane labels (desktop): the label column stays pinned under the header until the next pane arrives. */
   @media (min-width: 768px) {
