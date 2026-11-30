@@ -135,6 +135,97 @@
   .start-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
   .start-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0.5rem; }
   @media (max-width: 900px) { .start-band { padding: 4rem 6vw; } .start-path { grid-template-columns: 1fr 1fr; } }
+
+  /* V4 hybrid: sections borrowed from Tom's draft */
+  .v4-sec { padding: 5.5rem 6vw; scroll-margin-top: calc(var(--v2-hh, 8rem) + 1.5rem); color: hsl(var(--black-hsl)); }
+  .v4-in { max-width: 1100px; margin: 0 auto; }
+  .v4-tint { background: hsl(var(--lightAccent-hsl)); }
+  .v4-dark { background: hsl(var(--darkAccent-hsl)); color: hsla(48, 30%, 97%, 0.86); }
+  .v4-sec p.v4-label, .sqs-html-content .v4-honest p.v4-honest-label { font-family: 'Roboto Mono', monospace; letter-spacing: 0.02em; word-spacing: -0.3em; }
+  .v4-sec .v4-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 1rem; color: hsl(var(--darkAccent-hsl)); }
+  .v4-dark .v4-label { color: hsl(160, 20%, 72%); }
+  .v4-sec h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(var(--darkAccent-hsl)); }
+  .v4-dark h2 { color: hsl(48, 38%, 94%); }
+  .v4-sec p { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.1rem; }
+  .v4-grid2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
+  .v4-photo { aspect-ratio: 4 / 5; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
+  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+  .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
+  @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
+  .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
+  .v4-fact span { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1rem; line-height: 1.45; display: block; }
+  .v4-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0; }
+  .v4-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
+  .v4-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0.5rem; }
+  .v4-sec p.v4-lead { font-size: clamp(1.2rem, 2.2vw, 1.5rem); margin-bottom: 0; }
+  mark.v4-todo { background: #fff3a6; color: #5a4a00; font-family: 'Roboto Mono', monospace; font-size: 0.8em; padding: 0.1em 0.35em; border-radius: 3px; word-spacing: -0.3em; }
+  .sqs-html-content p.v4-dur { font-family: 'Roboto Mono', monospace; font-style: italic; font-weight: 500; text-transform: lowercase; word-spacing: -0.3em; font-size: 0.85rem; line-height: 1.2; margin: 0 0 0.55rem; color: hsl(var(--darkAccent-hsl)); }
+  .sqs-html-content h4:has(+ p.v4-dur) { line-height: 1.2; margin-bottom: 0 !important; }
+  .sqs-html-content .v4-honest { background: hsl(var(--lightAccent-hsl)); border-left: 6px solid hsl(var(--darkAccent-hsl)); padding: 1.1rem 1.4rem 0.3rem; margin: 2rem 0 0; }
+  .sqs-html-content .v4-honest p.v4-honest-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 0.5rem; }
+  @media (max-width: 900px) { .v4-sec { padding: 4rem 6vw; } .v4-grid2 { grid-template-columns: 1fr; gap: 2rem; } .v4-photo { aspect-ratio: 3 / 2; } .v4-facts, .v4-path { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .v4-facts, .v4-path { grid-template-columns: 1fr; } }
+
+  /* V5: the intro heading and the three closing lines share one pane, laid out like the offer panes (heading left, body right) */
+  .page-section.dark-bold h2.v5-lead { text-align: center; color: hsl(48, 38%, 94%); text-wrap: balance; margin: 0 auto; padding-top: 6.6vmax; max-width: 20em; }
+  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 1.75rem !important; }
+  @media (min-width: 768px) {
+    .page-section.dark-bold section:has(> h2.v5-lead) { display: grid; grid-template-columns: 10fr 12fr; column-gap: 8%; align-items: start; }
+    .page-section.dark-bold section:has(> h2.v5-lead) > hr { grid-column: 1 / -1; }
+    .page-section.dark-bold h2.v5-lead { text-align: left; margin: 0; max-width: none; grid-column: 1; }
+    .page-section.dark-bold section:has(> h2.v5-lead) > p[style*="padding-top: 1.5rem"] { grid-column: 2; text-align: left !important; max-width: none; margin: 0 !important; padding-top: 6.6vmax !important; padding-bottom: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem) !important; }
+  }
+
+    /* V5: closing pane moved to the top of the hero and sized to fill the first screen; the hero list follows below the fold */
+  .page-section.dark-bold section.v5-top { min-height: calc(100svh - var(--v2-hh, 8rem) - 2rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
+  .page-section.dark-bold section.v5-top h2.v5-lead { padding-top: 0; }
+  .page-section.dark-bold section.v5-top.v5-top.v5-top > p[style*="padding-top: 1.5rem"] { padding-top: 0 !important; }
+  .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 2rem; text-align: left; }
+  @media (min-width: 768px) {
+    .page-section.dark-bold section.v5-top > h2.v5-lead { grid-row: 1 / span 2; }
+    .page-section.dark-bold section.v5-top > p { grid-column: 2; grid-row: 1; padding-bottom: 0 !important; }
+    .page-section.dark-bold section.v5-top > .v5-cta { grid-column: 2; grid-row: 2; }
+  }
+  @media (max-width: 767px) { .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; } .page-section.dark-bold section.v5-top > p { text-align: left !important; } }
+  /* original centered button block now duplicated inside the pane */
+  #block-7efcda88c0d49e50d8c4 { display: none !important; }
+
+    /* scroll cue at the bottom of the lead pane */
+  .page-section.dark-bold section.v5-top { position: relative; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; top: calc(100svh - var(--v2-hh, 8rem) - 5.25rem); transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll { color: hsl(var(--accent-hsl)); font-size: 1.75rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
+  .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
+  @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+  @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
+  /* V5: logo wall (stub) */
+  .v5-logos { margin-top: 3.5rem; }
+  .v5-logos .v4-label { margin-bottom: 1.25rem; }
+  .v5-tight { letter-spacing: -0.2em; }
+  .v5-tight2 { letter-spacing: -0.04em; }
+  .v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+  .v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
+  .v5-mq:hover .v5-track { animation-play-state: paused; }
+  @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
+  @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
+  .v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
+  .v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
+  .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
+  /* logo widths tuned once for similar visual weight (rem) */
+  .v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
+  .v5-logo img[data-l="adroll"] { --w: 8.5rem; }
+  .v5-logo img[data-l="airship"] { --w: 10.5rem; }
+  .v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
+  .v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
+  .v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
+  .v5-logo img[data-l="genomera"] { --w: 6.5rem; }
+  .v5-logo img[data-l="apple"] { --w: 2.4rem; }
+  .v5-logo img[data-l="pega"] { --w: 8.5rem; }
+  .v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
+  .v5-logo img[data-l="vantive"] { --w: 8rem; }
+  .v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
+  .v5-logo img[data-l="earmark"] { --w: 8.5rem; }
+  .v5-logo img[data-l="badgelist"] { --w: 10rem; }
+  @media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -1650,28 +1741,17 @@ pre code a {
       <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#strategy"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#strategy">Winning Strategy, Operationalized</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#founders"><span class="v2-label-pre">Continuous</span><span>Founder Success</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#founders">A Cool Approach to the Hot Seat</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#leadership"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#leadership">Taste Is Not Enough</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#career"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#career">Ready for the Next Chair</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#incorruptible"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corporations</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#incorruptible">Build a Company That Stays True</a></h1>
-<section>
-  <hr />
+
+<section class="v5-top">
+  <h2 class="v5-lead">I help bold, ambitious builders who want more</h2>
 
 
 
 <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;"><span style="display:block;">To win, you need someone who has sat where you sit, and can take you <span style="white-space: nowrap;">further.</span></span><span style="display:block; margin-top:0.9em;">We work together to get the strategy right, then help you execute relentlessly.</span><span style="display:block; margin-top:0.9em;">Succeed faster with <span class="v2-cc" style="font-family: 'Roboto Mono', monospace; text-transform: uppercase; font-weight: 500; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.92em; white-space: nowrap;">continuous coaching</span><span class="v2-from" style="white-space: nowrap;">from Greg Biggers.</span></span></p>
 
 
+<div class="v5-cta"><a href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let's talk</a></div>
+<a class="v5-scroll" href="#about" aria-label="Scroll down">↓</a>
 </section>
 </div>
 
@@ -1724,57 +1804,218 @@ pre code a {
   
 </section>
 
-  
-  
-    
-    
-
-
-  
-  
-
+<section class="v4-sec v4-tint" id="about">
+ <div class="v4-in v4-grid2">
+  <div>
+   <p class="v4-label">Why Greg</p>
+   <h2>I’ve been exactly where you are.</h2>
+   <p>I know the product success math: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Exponential user growth at Experts Exchange, killing low-revenue product A to accelerate higher-revenue product B at Responsys, feeding a hungry but under-funded market at Genomera.</p>
+   <p>I’ve also sat on the other side of the table. Over the years I’ve advised startups, some of them in exchange for equity. Earmark, BadgeList, and many more under NDA.</p>
+   <p>Most recently I’ve been working hands-on with AI, which is now part of almost every strategy and execution conversation I have.</p>
+   <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
+  </div>
+  <div class="v4-photo">Portrait of Greg</div>
+ </div>
+ <div class="v4-in v4-facts">
+  <div class="v4-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
+  <div class="v4-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
+  <div class="v4-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
+  <div class="v4-fact"><b>Hands-on with AI</b><span>CPO at BlueLightAI.<br>AI/ML at Airship, AdRoll.<br>AI for teams’ day-to-day.</span></div>
+ </div>
+ <div class="v4-in v5-logos">
+  <p class="v4-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
+  <div class="v5-mq">
+   <div class="v5-track">
+    <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy" data-l="bluelight-ai"></div>
+    <div class="v5-logo"><img src="/5/logos/adroll.svg" alt="AdRoll" loading="lazy" data-l="adroll"></div>
+    <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy" data-l="airship"></div>
+    <div class="v5-logo"><img src="/5/logos/akimbo.svg" alt="Akimbo" loading="lazy" data-l="akimbo"></div>
+    <div class="v5-logo"><img src="/5/logos/general-assembly-2line.svg" alt="General Assembly" loading="lazy" data-l="general-assembly"></div>
+    <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy" data-l="senselabs"></div>
+    <div class="v5-logo"><img src="/5/logos/genomera.png" alt="Genomera" loading="lazy" data-l="genomera"></div>
+    <div class="v5-logo"><img src="/5/logos/apple.svg" alt="Apple" loading="lazy" data-l="apple"></div>
+    <div class="v5-logo"><img src="/5/logos/pega.svg" alt="Pega" loading="lazy" data-l="pega"></div>
+    <div class="v5-logo"><img src="/5/logos/oracle-responsys.png" alt="Oracle Responsys" loading="lazy" data-l="oracle-responsys"></div>
+    <div class="v5-logo"><img src="/5/logos/vantive.png" alt="Vantive" loading="lazy" data-l="vantive"></div>
+    <div class="v5-logo"><img src="/5/logos/experts-exchange.svg" alt="Experts Exchange" loading="lazy" data-l="experts-exchange"></div>
+    <div class="v5-logo"><img src="/5/logos/earmark.png" alt="Earmark" loading="lazy" data-l="earmark"></div>
+    <div class="v5-logo"><img src="/5/logos/badgelist.png" alt="BadgeList" loading="lazy" data-l="badgelist"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/bluelight-ai.png" alt="" loading="lazy" data-l="bluelight-ai"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/adroll.svg" alt="" loading="lazy" data-l="adroll"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/airship.svg" alt="" loading="lazy" data-l="airship"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/akimbo.svg" alt="" loading="lazy" data-l="akimbo"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/general-assembly-2line.svg" alt="" loading="lazy" data-l="general-assembly"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/senselabs.png" alt="" loading="lazy" data-l="senselabs"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/genomera.png" alt="" loading="lazy" data-l="genomera"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/apple.svg" alt="" loading="lazy" data-l="apple"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/pega.svg" alt="" loading="lazy" data-l="pega"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/oracle-responsys.png" alt="" loading="lazy" data-l="oracle-responsys"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/vantive.png" alt="" loading="lazy" data-l="vantive"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/experts-exchange.svg" alt="" loading="lazy" data-l="experts-exchange"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/earmark.png" alt="" loading="lazy" data-l="earmark"></div>
+    <div class="v5-logo v5-dup"><img src="/5/logos/badgelist.png" alt="" loading="lazy" data-l="badgelist"></div>
+   </div>
+  </div>
+ </div>
+</section>
 
 <section
   data-test="page-section"
   
-  data-section-theme=""
+  data-section-theme="dark-bold"
   class='page-section 
     
       layout-engine-section
     
     background-width--full-bleed
     
-      section-height--small
+      section-height--medium
     
     
-      content-width--wide
     
-    horizontal-alignment--left
+    horizontal-alignment--center
     vertical-alignment--middle
     
       
     
     
-    '
+    dark-bold'
   
-  data-section-id="67ee5a37a696465965e7f001"
+  data-section-id="67ee5a37a696465965e7effd"
   
   data-controller="SectionWrapperController"
   data-current-styles="{
                     &quot;imageOverlayOpacity&quot;: 0.15,
                     &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--left&quot;,
+                    &quot;sectionHeight&quot;: &quot;section-height--medium&quot;,
+                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
                     &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;sectionTheme&quot;: &quot;&quot;,
+                    &quot;contentWidth&quot;: &quot;content-width--custom&quot;,
+                    &quot;customContentWidth&quot;: 63,
+                    &quot;sectionTheme&quot;: &quot;dark-bold&quot;,
                     &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
+                    &quot;backgroundMode&quot;: &quot;image&quot;,
+                    &quot;generative&quot;: {
+                      &quot;type&quot;: &quot;gradient&quot;,
+                      &quot;seed&quot;: 0,
+                      &quot;count&quot;: 0,
+                      &quot;size&quot;: 0,
+                      &quot;speed&quot;: 0,
+                      &quot;startColor&quot;: {
+                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
+                        &quot;sitePaletteColor&quot;: {
+                          &quot;id&quot;: &quot;lightAccent&quot;,
+                          &quot;alpha&quot;: 1.0
+                        }
+                      },
+                      &quot;endColor&quot;: {
+                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
+                        &quot;sitePaletteColor&quot;: {
+                          &quot;id&quot;: &quot;accent&quot;,
+                          &quot;alpha&quot;: 1.0
+                        }
+                      },
+                      &quot;invertColors&quot;: false,
+                      &quot;noiseIntensity&quot;: 0,
+                      &quot;noiseScale&quot;: 0,
+                      &quot;distortionScaleX&quot;: 0,
+                      &quot;distortionScaleY&quot;: 0,
+                      &quot;distortionSpeed&quot;: 5,
+                      &quot;distortionIntensity&quot;: 50,
+                      &quot;lightIntensity&quot;: 0,
+                      &quot;lightX&quot;: 0,
+                      &quot;bevelRotation&quot;: 0,
+                      &quot;bevelSize&quot;: 0,
+                      &quot;bevelStrength&quot;: 0,
+                      &quot;complexity&quot;: 0,
+                      &quot;cutoff&quot;: 0,
+                      &quot;isBevelEnabled&quot;: false,
+                      &quot;isBlurEnabled&quot;: false,
+                      &quot;scale&quot;: 0,
+                      &quot;speedMorph&quot;: 0,
+                      &quot;speedTravel&quot;: 0,
+                      &quot;steps&quot;: 0,
+                      &quot;travelDirection&quot;: 0,
+                      &quot;gradientType&quot;: &quot;radial&quot;,
+                      &quot;noiseBias&quot;: -50,
+                      &quot;animateNoise&quot;: false,
+                      &quot;distortionComplexity&quot;: 8,
+                      &quot;distortionDirection&quot;: 270,
+                      &quot;distortionMorphSpeed&quot;: 25,
+                      &quot;distortionSeed&quot;: 50,
+                      &quot;distortionSmoothness&quot;: 100,
+                      &quot;linearGradientStartColorDistance&quot;: 0,
+                      &quot;linearGradientEndColorDistance&quot;: 0,
+                      &quot;linearGradientAngle&quot;: 0,
+                      &quot;linearGradientAngleMotion&quot;: 0,
+                      &quot;linearGradientRepeat&quot;: 0,
+                      &quot;radialGradientRadius&quot;: 70,
+                      &quot;radialGradientPositionX&quot;: 50,
+                      &quot;radialGradientPositionY&quot;: 50,
+                      &quot;radialGradientFollowCursor&quot;: true,
+                      &quot;radialGradientFollowSpeed&quot;: 100,
+                      &quot;imageScale&quot;: 0,
+                      &quot;imageCount&quot;: 0,
+                      &quot;patternEnabled&quot;: false,
+                      &quot;patternSize&quot;: 0,
+                      &quot;patternOffsetX&quot;: 0,
+                      &quot;patternOffsetY&quot;: 0,
+                      &quot;patternSpaceX&quot;: 0,
+                      &quot;patternSpaceY&quot;: 0,
+                      &quot;waveEnabled&quot;: false,
+                      &quot;waveSpeed&quot;: 0,
+                      &quot;waveComplexity&quot;: 0,
+                      &quot;waveDepth&quot;: 0,
+                      &quot;waveShadowDepth&quot;: 0,
+                      &quot;boxSize&quot;: 0.0,
+                      &quot;scaleX&quot;: 0,
+                      &quot;scaleY&quot;: 0,
+                      &quot;scaleZ&quot;: 0,
+                      &quot;isMorphEnabled&quot;: false,
+                      &quot;lightY&quot;: 0,
+                      &quot;lightZ&quot;: 0,
+                      &quot;noiseRange&quot;: 0,
+                      &quot;positionFactor&quot;: 0,
+                      &quot;scaleFactor&quot;: 0,
+                      &quot;colorFactor&quot;: 0,
+                      &quot;sizeVariance&quot;: 0,
+                      &quot;wobble&quot;: 0,
+                      &quot;morph&quot;: 0,
+                      &quot;scrollMovement&quot;: 0,
+                      &quot;patternScaleX&quot;: 0,
+                      &quot;patternScaleY&quot;: 0,
+                      &quot;patternPowerX&quot;: 0,
+                      &quot;patternPowerY&quot;: 0,
+                      &quot;patternAmount&quot;: 0,
+                      &quot;surfaceHeight&quot;: 0,
+                      &quot;colorStop1&quot;: 0,
+                      &quot;colorStop2&quot;: 0,
+                      &quot;colorStop3&quot;: 0,
+                      &quot;colorStop4&quot;: 0,
+                      &quot;gradientDistortionX&quot;: 0,
+                      &quot;gradientDistortionY&quot;: 0,
+                      &quot;curveX&quot;: 0,
+                      &quot;curveY&quot;: 0,
+                      &quot;curveFunnel&quot;: 0,
+                      &quot;fogIntensity&quot;: 0,
+                      &quot;repeat&quot;: 0,
+                      &quot;rotation&quot;: 0,
+                      &quot;rotationSpeed&quot;: 0,
+                      &quot;blur&quot;: 0,
+                      &quot;complexityY&quot;: 0,
+                      &quot;complexityZ&quot;: 0,
+                      &quot;amplitudeY&quot;: 0,
+                      &quot;amplitudeZ&quot;: 0,
+                      &quot;offset&quot;: 0,
+                      &quot;lightAngle&quot;: 0,
+                      &quot;alpha&quot;: 0
+                    }
                   }"
   data-current-context="{
                     &quot;video&quot;: {
                       &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
+                      &quot;filter&quot;: 2,
                       &quot;filterStrength&quot;: 0,
                       &quot;zoom&quot;: 0,
                       &quot;videoSourceProvider&quot;: &quot;none&quot;
@@ -1814,7 +2055,7 @@ pre code a {
   >
     <div
       class="content"
-      
+       style="width: 100%;" 
     >
       
       
@@ -1825,10 +2066,24 @@ pre code a {
       
       
       
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7f001"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-f7a1592261c651e34699"><div class="sqs-block-content"></div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-aspect-ratio="1.6176470588235294" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" id="block-00eac23d9fd7d9d64651"><div class="sqs-block-content">&nbsp;</div></div><div class="row sqs-row"><div class="col sqs-col-5 span-5"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-0bb22efc7e8a2784a257"><div class="sqs-block-content">
+      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">I help bold, ambitious builders who want more</h2>
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#strategy"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></a></h4>
+  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#strategy">Winning Strategy, Operationalized</a></h1>
+  <hr />
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#founders"><span class="v2-label-pre">Continuous</span><span>Founder Success</span></a></h4>
+  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#founders">A Cool Approach to the Hot Seat</a></h1>
+  <hr />
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#leadership"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></a></h4>
+  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#leadership">Taste Is Not Enough</a></h1>
+  <hr />
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#career"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></a></h4>
+  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#career">Ready for the Next Chair</a></h1>
+  <hr />
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#incorruptible"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corporations</span></a></h4>
+  <h1 style="text-align:left;white-space:pre-wrap;"><a href="#incorruptible">Build a Company That Stays True</a></h1>
+
 </div>
 
 
@@ -1855,37 +2110,25 @@ pre code a {
 
 
 
-</div></div></div><div class="col sqs-col-1 span-1"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" id="block-128b0fb8c20568add9d9"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-6 span-6"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-6288b6c6cfaa3dde2898"><div class="sqs-block-content">
+</div></div><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-7efcda88c0d49e50d8c4"><div class="sqs-block-content">
 
-<div class="sqs-html-content">
-  <p class="" style="white-space:pre-wrap;"></p>
+<div
+  class="sqs-block-button-container sqs-block-button-container--center"
+  data-animation-role="button"
+  data-alignment="center"
+  data-button-size="medium"
+  data-button-type="primary"
+>
+  <a
+    href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
+    data-sqsp-button
+    
+  >
+    Let's talk
+  </a>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-aspect-ratio="1.6176470588235294" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/ae5f26c3-c7dd-434f-9f9b-b93c47e722f4_98/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" id="block-20277227434f887dc872"><div class="sqs-block-content">&nbsp;</div></div></div></div></div>
+</div></div></div></div></div>
     </div>
   
   </div>
@@ -1893,13 +2136,6 @@ pre code a {
 </section>
 
   
-    
-    
-
-
-  
-  
-
   
     
     
