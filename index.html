@@ -93,6 +93,8 @@
 
   /* the first sub-heading in a pane body shouldn't add top space, so every pane's body starts at the same height */
   .sqs-html-content > h4:first-child:not(.v2-label) { margin-top: 0 !important; }
+  /* desktop: the pane label's top edge lines up with the top of the pane body (it then pins when scrolling) */
+  @media (min-width: 768px) { .sqs-block-content > h4.v2-label:first-child:not(:has(a)) { margin-top: 0 !important; } }
 
 
   /* tablets (768-1100px): give the body one more grid column, taken from the label column and the gap, so panels run shorter */
