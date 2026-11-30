@@ -224,6 +224,14 @@
   #about.v4-sec .v4-grid2 p { font-size: 1rem; line-height: 1.5; margin-bottom: 0.8rem; }
   /* iPad portrait: the hero list wraps more, so scale it down a bit more */
   @media (min-width: 768px) and (max-width: 900px) { .page-section.dark-bold h1 { font-size: clamp(1.3rem, calc((100vh - var(--v2-hh, 8rem)) * 0.05), 3rem) !important; } .page-section.dark-bold h4.v2-label { font-size: clamp(0.65rem, calc((100vh - var(--v2-hh, 8rem)) * 0.018), 1.2rem) !important; } }
+  /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
+  @media (min-width: 901px) {
+    #about .v4-in { max-width: 1280px; }
+    #about .v4-grid2 { grid-template-columns: 2.4fr 1fr; gap: 4rem; }
+    #about .v4-photo { justify-self: end; width: 100%; max-width: min(300px, 32vh); }
+    #about.v4-sec h2 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); }
+    #about.v4-sec .v4-grid2 p { font-size: 1.14rem; line-height: 1.5; }
+  }
   /* closing 'take some action' pane: shorter rows so it isn't mostly empty space (desktop/tablet) */
   @media (min-width: 768px) { .page-section .fe-67ee5a37a696465965e7f00a { --row-height-scaling-factor: 0.0155 !important; } }
   /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
