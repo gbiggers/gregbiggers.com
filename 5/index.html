@@ -165,13 +165,13 @@
   .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
-  #v5-list { scroll-margin-top: calc(var(--v2-hh, 8rem) - 0.5rem); }
   /* V5: logo wall (stub) */
   .v5-logos { margin-top: 3.5rem; }
   .v5-logos .v4-label { margin-bottom: 1.25rem; }
   .v5-logo-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
   .v5-logo { height: 4.25rem; display: flex; align-items: center; justify-content: center; }
-  .v5-logo img { max-height: 2.4rem; max-width: 82%; width: auto; height: auto; filter: grayscale(1); mix-blend-mode: multiply; opacity: 0.8; }
+  .v5-logo img { height: 2.4rem; max-width: 82%; width: auto; object-fit: contain; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
+  .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
   @media (max-width: 900px) { .v5-logo-grid { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 480px) { .v5-logo-grid { grid-template-columns: repeat(2, 1fr); } }
   /* V5: offer panes: narrower label column, wider body column (about 20% each way) */
@@ -1698,6 +1698,7 @@ pre code a {
       <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
+
 <section class="v5-top">
   <h2 class="v5-lead">I help bold, ambitious builders who want more</h2>
 
@@ -1707,9 +1708,304 @@ pre code a {
 
 
 <div class="v5-cta"><a href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let's talk</a></div>
-<a class="v5-scroll" href="#v5-list" aria-label="Scroll to the list below">↓</a>
+<a class="v5-scroll" href="#about" aria-label="Scroll down">↓</a>
 </section>
-  <hr id="v5-list" />
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+</div></div><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-7efcda88c0d49e50d8c4"><div class="sqs-block-content">
+
+<div
+  class="sqs-block-button-container sqs-block-button-container--center"
+  data-animation-role="button"
+  data-alignment="center"
+  data-button-size="medium"
+  data-button-type="primary"
+>
+  <a
+    href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
+    data-sqsp-button
+    
+  >
+    Let's talk
+  </a>
+</div>
+</div></div></div></div></div>
+    </div>
+  
+  </div>
+  
+</section>
+
+<section class="v4-sec v4-tint" id="about">
+ <div class="v4-in v4-grid2">
+  <div>
+   <p class="v4-label">Why Greg</p>
+   <h2>I’ve been exactly where you are.</h2>
+   <p>I know the early-stage founder’s math: one big deal that’s supposed to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as a founder. <mark class="v4-todo">GREG: 1 to 2 sentences: which company, which role, what came of it</mark></p>
+   <p>I’ve also sat on the other side of the table, advising startups (BadgeList about ten years ago, <mark class="v4-todo">GREG: further examples</mark>) and leading teams whose people still introduce me to theirs. Today, coaching is my full-time work.</p>
+  </div>
+  <div class="v4-photo">Portrait of Greg<br><br>(Tom has photos from the sprint)</div>
+ </div>
+ <div class="v4-in v4-facts">
+  <div class="v4-fact"><b><mark class="v4-todo">GREG: X</mark> years</b><span>in product and company leadership</span></div>
+  <div class="v4-fact"><b>Founder</b><span><mark class="v4-todo">GREG: company / companies</mark></span></div>
+  <div class="v4-fact"><b>Startup advisor</b><span>BadgeList and others, including equity roles</span></div>
+  <div class="v4-fact"><b>Hands-on with AI</b><span><mark class="v4-todo">GREG: context</mark></span></div>
+ </div>
+ <div class="v4-in v5-logos">
+  <p class="v4-label">Teams I’ve helped <mark class="v4-todo">GREG: logos, with permission</mark></p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
+  <div class="v5-logo-grid">
+   <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/adroll.svg" alt="AdRoll" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/general-assembly-2line.svg" alt="General Assembly" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/akimbo.svg" alt="Akimbo" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/genomera.png" alt="Genomera" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/apple.svg" alt="Apple" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/pega.svg" alt="Pega" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/oracle-responsys.png" alt="Oracle Responsys" loading="lazy" style="height:3rem"></div>
+   <div class="v5-logo"><img src="/5/logos/vantive.png" alt="Vantive" loading="lazy"></div>
+   <div class="v5-logo"><img src="/5/logos/experts-exchange.svg" alt="Experts Exchange" loading="lazy"></div>
+  </div>
+ </div>
+</section>
+
+<section
+  data-test="page-section"
+  
+  data-section-theme="dark-bold"
+  class='page-section 
+    
+      layout-engine-section
+    
+    background-width--full-bleed
+    
+      section-height--medium
+    
+    
+    
+    horizontal-alignment--center
+    vertical-alignment--middle
+    
+      
+    
+    
+    dark-bold'
+  
+  data-section-id="67ee5a37a696465965e7effd"
+  
+  data-controller="SectionWrapperController"
+  data-current-styles="{
+                    &quot;imageOverlayOpacity&quot;: 0.15,
+                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
+                    &quot;sectionHeight&quot;: &quot;section-height--medium&quot;,
+                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
+                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
+                    &quot;contentWidth&quot;: &quot;content-width--custom&quot;,
+                    &quot;customContentWidth&quot;: 63,
+                    &quot;sectionTheme&quot;: &quot;dark-bold&quot;,
+                    &quot;sectionAnimation&quot;: &quot;none&quot;,
+                    &quot;backgroundMode&quot;: &quot;image&quot;,
+                    &quot;generative&quot;: {
+                      &quot;type&quot;: &quot;gradient&quot;,
+                      &quot;seed&quot;: 0,
+                      &quot;count&quot;: 0,
+                      &quot;size&quot;: 0,
+                      &quot;speed&quot;: 0,
+                      &quot;startColor&quot;: {
+                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
+                        &quot;sitePaletteColor&quot;: {
+                          &quot;id&quot;: &quot;lightAccent&quot;,
+                          &quot;alpha&quot;: 1.0
+                        }
+                      },
+                      &quot;endColor&quot;: {
+                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
+                        &quot;sitePaletteColor&quot;: {
+                          &quot;id&quot;: &quot;accent&quot;,
+                          &quot;alpha&quot;: 1.0
+                        }
+                      },
+                      &quot;invertColors&quot;: false,
+                      &quot;noiseIntensity&quot;: 0,
+                      &quot;noiseScale&quot;: 0,
+                      &quot;distortionScaleX&quot;: 0,
+                      &quot;distortionScaleY&quot;: 0,
+                      &quot;distortionSpeed&quot;: 5,
+                      &quot;distortionIntensity&quot;: 50,
+                      &quot;lightIntensity&quot;: 0,
+                      &quot;lightX&quot;: 0,
+                      &quot;bevelRotation&quot;: 0,
+                      &quot;bevelSize&quot;: 0,
+                      &quot;bevelStrength&quot;: 0,
+                      &quot;complexity&quot;: 0,
+                      &quot;cutoff&quot;: 0,
+                      &quot;isBevelEnabled&quot;: false,
+                      &quot;isBlurEnabled&quot;: false,
+                      &quot;scale&quot;: 0,
+                      &quot;speedMorph&quot;: 0,
+                      &quot;speedTravel&quot;: 0,
+                      &quot;steps&quot;: 0,
+                      &quot;travelDirection&quot;: 0,
+                      &quot;gradientType&quot;: &quot;radial&quot;,
+                      &quot;noiseBias&quot;: -50,
+                      &quot;animateNoise&quot;: false,
+                      &quot;distortionComplexity&quot;: 8,
+                      &quot;distortionDirection&quot;: 270,
+                      &quot;distortionMorphSpeed&quot;: 25,
+                      &quot;distortionSeed&quot;: 50,
+                      &quot;distortionSmoothness&quot;: 100,
+                      &quot;linearGradientStartColorDistance&quot;: 0,
+                      &quot;linearGradientEndColorDistance&quot;: 0,
+                      &quot;linearGradientAngle&quot;: 0,
+                      &quot;linearGradientAngleMotion&quot;: 0,
+                      &quot;linearGradientRepeat&quot;: 0,
+                      &quot;radialGradientRadius&quot;: 70,
+                      &quot;radialGradientPositionX&quot;: 50,
+                      &quot;radialGradientPositionY&quot;: 50,
+                      &quot;radialGradientFollowCursor&quot;: true,
+                      &quot;radialGradientFollowSpeed&quot;: 100,
+                      &quot;imageScale&quot;: 0,
+                      &quot;imageCount&quot;: 0,
+                      &quot;patternEnabled&quot;: false,
+                      &quot;patternSize&quot;: 0,
+                      &quot;patternOffsetX&quot;: 0,
+                      &quot;patternOffsetY&quot;: 0,
+                      &quot;patternSpaceX&quot;: 0,
+                      &quot;patternSpaceY&quot;: 0,
+                      &quot;waveEnabled&quot;: false,
+                      &quot;waveSpeed&quot;: 0,
+                      &quot;waveComplexity&quot;: 0,
+                      &quot;waveDepth&quot;: 0,
+                      &quot;waveShadowDepth&quot;: 0,
+                      &quot;boxSize&quot;: 0.0,
+                      &quot;scaleX&quot;: 0,
+                      &quot;scaleY&quot;: 0,
+                      &quot;scaleZ&quot;: 0,
+                      &quot;isMorphEnabled&quot;: false,
+                      &quot;lightY&quot;: 0,
+                      &quot;lightZ&quot;: 0,
+                      &quot;noiseRange&quot;: 0,
+                      &quot;positionFactor&quot;: 0,
+                      &quot;scaleFactor&quot;: 0,
+                      &quot;colorFactor&quot;: 0,
+                      &quot;sizeVariance&quot;: 0,
+                      &quot;wobble&quot;: 0,
+                      &quot;morph&quot;: 0,
+                      &quot;scrollMovement&quot;: 0,
+                      &quot;patternScaleX&quot;: 0,
+                      &quot;patternScaleY&quot;: 0,
+                      &quot;patternPowerX&quot;: 0,
+                      &quot;patternPowerY&quot;: 0,
+                      &quot;patternAmount&quot;: 0,
+                      &quot;surfaceHeight&quot;: 0,
+                      &quot;colorStop1&quot;: 0,
+                      &quot;colorStop2&quot;: 0,
+                      &quot;colorStop3&quot;: 0,
+                      &quot;colorStop4&quot;: 0,
+                      &quot;gradientDistortionX&quot;: 0,
+                      &quot;gradientDistortionY&quot;: 0,
+                      &quot;curveX&quot;: 0,
+                      &quot;curveY&quot;: 0,
+                      &quot;curveFunnel&quot;: 0,
+                      &quot;fogIntensity&quot;: 0,
+                      &quot;repeat&quot;: 0,
+                      &quot;rotation&quot;: 0,
+                      &quot;rotationSpeed&quot;: 0,
+                      &quot;blur&quot;: 0,
+                      &quot;complexityY&quot;: 0,
+                      &quot;complexityZ&quot;: 0,
+                      &quot;amplitudeY&quot;: 0,
+                      &quot;amplitudeZ&quot;: 0,
+                      &quot;offset&quot;: 0,
+                      &quot;lightAngle&quot;: 0,
+                      &quot;alpha&quot;: 0
+                    }
+                  }"
+  data-current-context="{
+                    &quot;video&quot;: {
+                      &quot;playbackSpeed&quot;: 0.5,
+                      &quot;filter&quot;: 2,
+                      &quot;filterStrength&quot;: 0,
+                      &quot;zoom&quot;: 0,
+                      &quot;videoSourceProvider&quot;: &quot;none&quot;
+                    },
+                    &quot;backgroundImageId&quot;: null,
+                    &quot;backgroundMediaEffect&quot;: {
+                      &quot;type&quot;: &quot;none&quot;
+                    },
+                    &quot;divider&quot;: {
+                      &quot;enabled&quot;: false
+                    },
+                    &quot;typeName&quot;: &quot;page&quot;
+                  }"
+  data-animation="none"
+  
+   
+  
+  
+>
+  <div
+    class="section-border"
+    
+  >
+    <div class="section-background">
+    
+      
+    
+    </div>
+  </div>
+  <div
+    class='content-wrapper'
+    style='
+      
+        
+      
+    '
+  >
+    <div
+      class="content"
+       style="width: 100%;" 
+    >
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
+
+<div class="sqs-html-content">
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#strategy"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></a></h4>
   <h1 style="text-align:left;white-space:pre-wrap;"><a href="#strategy">Winning Strategy, Operationalized</a></h1>
   <hr />
@@ -1786,40 +2082,7 @@ pre code a {
   
 
 
-<section class="v4-sec v4-tint" id="about">
- <div class="v4-in v4-grid2">
-  <div>
-   <p class="v4-label">Why Greg</p>
-   <h2>I’ve been exactly where you are.</h2>
-   <p>I know the early-stage founder’s math: one big deal that’s supposed to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as a founder. <mark class="v4-todo">GREG: 1 to 2 sentences: which company, which role, what came of it</mark></p>
-   <p>I’ve also sat on the other side of the table, advising startups (BadgeList about ten years ago, <mark class="v4-todo">GREG: further examples</mark>) and leading teams whose people still introduce me to theirs. Today, coaching is my full-time work.</p>
-  </div>
-  <div class="v4-photo">Portrait of Greg<br><br>(Tom has photos from the sprint)</div>
- </div>
- <div class="v4-in v4-facts">
-  <div class="v4-fact"><b><mark class="v4-todo">GREG: X</mark> years</b><span>in product and company leadership</span></div>
-  <div class="v4-fact"><b>Founder</b><span><mark class="v4-todo">GREG: company / companies</mark></span></div>
-  <div class="v4-fact"><b>Startup advisor</b><span>BadgeList and others, including equity roles</span></div>
-  <div class="v4-fact"><b>Hands-on with AI</b><span><mark class="v4-todo">GREG: context</mark></span></div>
- </div>
- <div class="v4-in v5-logos">
-  <p class="v4-label">Teams I’ve helped <mark class="v4-todo">GREG: logos, with permission</mark></p>
-  <div class="v5-logo-grid">
-   <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/adroll.svg" alt="AdRoll" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/airship.svg" alt="Airship" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/general-assembly.svg" alt="General Assembly" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/akimbo.png" alt="Akimbo" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/senselabs.png" alt="SenseLabs" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/genomera.png" alt="Genomera" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/apple.svg" alt="Apple" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/pega.svg" alt="Pega" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/oracle-responsys.png" alt="Oracle Responsys" loading="lazy" style="max-height:3rem"></div>
-   <div class="v5-logo"><img src="/5/logos/vantive.png" alt="Vantive" loading="lazy"></div>
-   <div class="v5-logo"><img src="/5/logos/experts-exchange.svg" alt="Experts Exchange" loading="lazy"></div>
-  </div>
- </div>
-</section>
+
 
 
 
@@ -4417,21 +4680,6 @@ pre code a {
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   update();
-})();
-</script>
-<script>
-/* V5: scroll cue: land the whole hero list in view (below the fixed header, above the bottom edge) */
-(function(){
-  var a=document.querySelector('a.v5-scroll'); if(!a) return;
-  a.addEventListener('click',function(e){
-    var hr=document.getElementById('v5-list'); if(!hr) return;
-    var sec=hr.closest('.page-section'), h1=sec.querySelectorAll('h1'), last=h1[h1.length-1];
-    var hh=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--v2-hh'))||0;
-    var top=hr.getBoundingClientRect().top+window.scrollY, bottom=last.getBoundingClientRect().bottom+window.scrollY;
-    var vh=window.innerHeight, y=bottom-vh+24;           /* bottom-align the list, 24px of air */
-    if(top-y<hh) y=top-hh+8;                              /* if it can't all fit, show it from the top */
-    e.preventDefault(); window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
-  });
 })();
 </script>
 </body>
