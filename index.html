@@ -57,7 +57,7 @@
   @media (min-width: 768px) {
     /* tighter top spacing (the header is fixed, so some clearance stays) */
     .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: 4px !important; }
-    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.072), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
+    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.066), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
     .page-section.dark-bold h4.v2-label { font-size: clamp(0.7rem, calc((100vh - var(--v2-hh, 8rem)) * 0.021), 1.5rem) !important; margin-top: clamp(0.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.015), 2rem) !important; margin-bottom: 0 !important; }
     .page-section.dark-bold .sqs-html-content > h4.v2-label:first-child { margin-top: 0.75rem !important; }
     .page-section.dark-bold h1 a { padding-bottom: 0.2em; }
@@ -207,18 +207,25 @@
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
   /* V5: logo wall (stub) */
-  .v5-logos { margin-top: 2rem; }
+  .v5-logos { margin-top: clamp(1rem, 2.2vh, 2rem); }
   /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
-  #about.v4-sec { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  #about.v4-sec { padding-top: clamp(1rem, 3.2vh, 2.5rem); padding-bottom: clamp(1rem, 3.2vh, 2.5rem); }
+  #about .v4-facts { margin-top: clamp(1rem, 2.2vh, 1.75rem); }
+  #about .v4-fact span { line-height: 1.38; }
+  #about .v4-photo { max-height: min(340px, 34vh); }
   #about.v4-sec h2 { font-size: clamp(1.7rem, 2.9vw, 2.2rem); margin-bottom: 0.9rem; }
-  #about.v4-sec .v4-grid2 p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 0.9rem; }
+  #about.v4-sec .v4-grid2 p { font-size: 1rem; line-height: 1.5; margin-bottom: 0.8rem; }
+  /* iPad portrait: the hero list wraps more, so scale it down a bit more */
+  @media (min-width: 768px) and (max-width: 900px) { .page-section.dark-bold h1 { font-size: clamp(1.3rem, calc((100vh - var(--v2-hh, 8rem)) * 0.05), 3rem) !important; } .page-section.dark-bold h4.v2-label { font-size: clamp(0.65rem, calc((100vh - var(--v2-hh, 8rem)) * 0.018), 1.2rem) !important; } }
+  /* closing 'take some action' pane: shorter rows so it isn't mostly empty space (desktop/tablet) */
+  @media (min-width: 768px) { .page-section .fe-67ee5a37a696465965e7f00a { --row-height-scaling-factor: 0.0155 !important; } }
   /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
   @media (min-width: 701px) and (max-width: 900px) { #about .v4-grid2 { grid-template-columns: 1.7fr 1fr; gap: 2rem; } #about .v4-photo { aspect-ratio: 1 / 1; max-height: 260px; } #about .v4-facts { grid-template-columns: repeat(4, 1fr); gap: 1rem; } #about .v4-fact b { font-size: 1.05rem; } #about .v4-fact span { font-size: 0.92rem; } }
   .v5-logos .v4-label { margin-bottom: 1.25rem; }
   .v5-tight { letter-spacing: -0.2em; }
   .v5-tight2 { letter-spacing: -0.04em; }
   .v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-  .v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
+  .v5-track { --k: 1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
   .v5-mq:hover .v5-track { animation-play-state: paused; }
   @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
   @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
