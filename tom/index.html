@@ -413,6 +413,8 @@ pre code a {
 .nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.8rem;font-style:italic}
 .nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:6px solid var(--nx-lime);padding:.2rem 0 .2rem 1.4rem;margin:2rem 0 .4rem}
 .nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:1.4rem;border-left:6px solid var(--nx-lime);margin:0 0 1rem;display:block}
+.nx-split{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}
+.nx-split .nx-quote{margin-top:0}
 .nx-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
 .nx-quotes .nx-quote{margin-top:0}
 .nx-dark .nx-quote{color:#fff}
@@ -460,7 +462,7 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 .nx-logos{margin-top:3.5rem}
 
 .nx-draftbar{position:fixed;bottom:12px;left:12px;z-index:9999;background:#111;color:#fff;font-family:'Roboto Mono',monospace;font-size:12px;padding:6px 10px;border-radius:4px;opacity:.85}
-@media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
+@media (max-width:900px){.nx-split{grid-template-columns:1fr;gap:1.5rem}.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
 @media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
 </style>
 </head>
@@ -1564,10 +1566,18 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 <!-- 3 STRATEGY & EXECUTION -->
 <section class="nx-sec nx-tint" id="strategy">
  <div class="nx-in">
-  <p class="nx-label">The main engagement</p>
-  <h2>Strategy &amp; Execution Intensives</h2>
-  <p class="nx-lead">Most companies don't fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</p>
-  <p class="nx-lead">Get the strategy right, then ship it.</p>
+  <div class="nx-split">
+   <div>
+    <p class="nx-label">The main engagement</p>
+    <h2>Strategy &amp; Execution Intensives</h2>
+    <p class="nx-lead">Most companies don't fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</p>
+    <p class="nx-lead">Get the strategy right, then ship it.</p>
+   </div>
+   <div>
+    <p class="nx-quote">"A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team."</p>
+    <span class="nx-cite">Chief Revenue Officer</span>
+   </div>
+  </div>
   <div class="nx-steps">
    <div class="nx-step"><p class="nx-label"><span class="nx-n">1 ·</span><span>Strategy Intensives</span></p><span class="nx-dur">About a quarter</span>
     <p>We interrogate the team and the market until the answers are written down: where you will win, for whom, and why they'll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
@@ -1576,16 +1586,12 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
    <div class="nx-step"><p class="nx-label"><span class="nx-n">3 ·</span><span>Continuous Intensives</span></p><span class="nx-dur">Ongoing</span>
     <p>Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the strategy current and the execution relentless.</p></div>
   </div>
-  <div class="nx-grid2">
+  <div class="nx-grid2" style="grid-template-columns:1fr">
    <div>
     <h3>Who it's for</h3>
     <p>You have some traction and funding, and getting to the next stage needs a real strategy, not just more effort.</p>
     <div class="nx-honest"><p class="nx-label" style="margin-bottom:.4rem">Honest expectations</p><p style="margin:0">For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You'll see evidence that it's working well before that.</p></div>
     <a class="nx-btn" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Talk about an Intensive</a>
-   </div>
-   <div>
-    <p class="nx-quote">"A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team."</p>
-    <span class="nx-cite">Chief Revenue Officer</span>
    </div>
   </div>
  </div>
