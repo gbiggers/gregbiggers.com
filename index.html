@@ -135,6 +135,12 @@
   /* ===== Who it's for ===== */
   .sqs-html-content a.offer-btn { display: inline-block; margin-top: 1.4rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; line-height: 1.2; padding: 0.75rem 1.2rem; border-radius: 6px; background: hsl(var(--darkAccent-hsl)); color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
   .sqs-html-content a.offer-btn:hover { opacity: 0.88; }
+  /* offer panes (desktop/tablet): pull the label and body up under the top rule (they started 3 grid rows below it) */
+  @media (min-width: 768px) {
+    .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(14, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
+    .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 3/2/9/12 !important; }
+    .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 3/14/15/26 !important; }
+  }
   .sqs-html-content p.who-for { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.07rem; font-weight: 500; font-style: italic; line-height: 1.35; letter-spacing: 0.012em; text-wrap: balance; font-kerning: normal; text-rendering: optimizeLegibility; color: hsl(var(--darkAccent-hsl)); margin: 1.5rem 0 0; text-align: left; white-space: normal; }
 
   /* ===== How we start ===== */
