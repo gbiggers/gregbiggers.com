@@ -177,7 +177,7 @@
   }
 
     /* V5: closing pane moved to the top of the hero and sized to fill the first screen; the hero list follows below the fold */
-  .page-section.dark-bold section.v5-top { min-height: calc(100svh - var(--v2-hh, 8rem) - 2rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
+  .page-section.dark-bold section.v5-top { box-sizing: border-box; min-height: calc(100svh - var(--v2-hh, 8rem) - 0.25rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
   .page-section.dark-bold section.v5-top h2.v5-lead { padding-top: 0; }
   .page-section.dark-bold section.v5-top.v5-top.v5-top > p[style*="padding-top: 1.5rem"] { padding-top: 0 !important; }
   .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 2rem; text-align: left; }
@@ -194,6 +194,10 @@
   .page-section.dark-bold section.v5-top { position: relative; }
   .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; top: calc(100svh - var(--v2-hh, 8rem) - 5.25rem); transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
   .page-section.dark-bold section.v5-top > a.v5-scroll { color: hsl(var(--accent-hsl)); font-size: 1.75rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
+  /* lead pane: arrow sits at the pane's bottom edge and the forest-green section ends right below it (no dead space) */
+  .page-section.dark-bold section.v5-top > a.v5-scroll { top: auto !important; bottom: 0.9rem; }
+  .page-section.dark-bold:has(section.v5-top) > .content-wrapper { padding-bottom: 0 !important; }
+  .page-section.dark-bold:has(section.v5-top) .sqs-block.html-block { padding-bottom: 0 !important; }
   .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
