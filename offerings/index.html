@@ -556,6 +556,20 @@ pre code a {
 </style>
 <style>.page-section.dark-bold section.v5-top.off-intro{min-height:0!important;padding:1.5rem 0 2.5rem!important}</style>
 <style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
+<style>/* First offer pane sits right under the intro: no rule and no extra gap above the label. */
+#strategy .fe-block-67ee7183c4fe6ff84abefba0 { display: none !important; }
+#strategy .content-wrapper { padding-top: clamp(1.5rem, 3.5vw, 2.75rem) !important; }
+@media (min-width: 768px) {
+  #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(12, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
+  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/7/12 !important; }
+  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 1/14/13/26 !important; }
+}
+@media (max-width: 767px) {
+  #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(26, minmax(24px, auto)) !important; }
+  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/5/10 !important; }
+  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 5/2/27/10 !important; }
+}
+</style>
 </head>
 
   <body
