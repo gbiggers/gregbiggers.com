@@ -132,9 +132,8 @@ pre code a {
     text-align: left;
     border-top: 1px solid rgba(255,255,255,0.25);
   }
-  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; }
   .header-display-desktop .header-nav-item:not(:first-child):not(.header-actions-action--cart) { margin-left: 0; }
-  .header-display-desktop .header-nav-list { column-gap: 0.75rem; }
+  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; column-gap: 0.75rem; }
   .header-display-desktop .header-nav-item { font-size: clamp(0.66rem, 1.35vw, 1rem); letter-spacing: 0.01em; white-space: nowrap; }
   .header-display-desktop .header-nav-item a {
     padding: 0.35rem 0;
@@ -228,17 +227,15 @@ pre code a {
 @media only screen and (pointer: coarse) and (max-width: 1024px), screen and (max-width: 799px) {
   .v2-footer { padding: 2rem 6vw 1.75rem; }
   .v2-foot-lockup { display: none; }
-  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); }
   .v2-foot-lockup-phone .v2-sub { display: flex; flex-direction: column; margin-left: 0.3em; font-family: 'Roboto Mono', monospace; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.15; }
   .v2-foot-lockup-phone .v2-sub i { font-style: normal; margin-right: 0.45em; }
   .v2-footer-inner { display: flex; flex-direction: column; }
   .v2-footer-top { display: contents; }
-  .v2-foot-lockup-phone { order: 1; }
+  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); order: 1; }
   .v2-footer-nav { order: 2; flex-direction: column; gap: 0.4rem; }
   .v2-footer-actions { order: 3; margin-top: 1.5rem; }
-  .v2-footer-bottom { order: 4; }
   .v2-footer-nav a { font-size: 1rem; }
-  .v2-footer-bottom { flex-direction: column; align-items: flex-start; }
+  .v2-footer-bottom { order: 4; flex-direction: column; align-items: flex-start; }
 }
 /* Hero headlines link to their sections: keep the lime, no underline until hover/focus. */
 /* The headline underline is a background line at the bottom of the link's box, not text-decoration, so it sits below the descenders (g, p, y) instead of cutting through them. */
@@ -280,8 +277,7 @@ pre code a {
 :root{--nx-green:hsl(var(--darkAccent-hsl));--nx-lime:hsl(var(--accent-hsl));--nx-light:hsl(var(--lightAccent-hsl));--nx-ink:#111;}
 .nx{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:rgba(17,17,17,.82);font-size:1.15rem;line-height:1.65}
 .nx *{box-sizing:border-box}
-.nx-sec,.nx-card{scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem)}
-#about.nx-sec{scroll-margin-top:calc(var(--v2-hh, 8rem) - 1px)}.nx-sec{padding:5.5rem 6vw}
+.nx-sec,.nx-card{scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem)}.nx-sec{padding:5.5rem 6vw}
 .nx-in{max-width:1100px;margin:0 auto}
 .nx-dark{background:var(--nx-green);color:rgba(255,255,255,.86)}
 .nx-tint{background:var(--nx-light)}
@@ -309,8 +305,7 @@ pre code a {
 .nx-fact b{display:block;font-family:'Inknut Lining','Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
 .nx-fact span{font-size:.95rem}
 .nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
-.nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
-.nx-path{align-items:stretch}
+.nx-path{ display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; margin: 2.5rem 0; align-items: stretch; }
 .nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
 .nx-path .nx-btn{display:block;box-sizing:border-box;width:100%;text-align:center;margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
 .nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
@@ -345,7 +340,7 @@ pre code a {
 /* section labels match the 'Why Greg' label size (desktop) */
 @media (min-width:901px){.nx-in:not(.nx-logos)>.nx-label,.nx-split>div>.nx-label{font-size:1.14rem}}
 /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
-#about.nx-sec{padding-top:2.5rem;padding-bottom:2.5rem}
+#about.nx-sec{ scroll-margin-top: calc(var(--v2-hh, 8rem) - 1px); padding-top: 2.5rem; padding-bottom: 2.5rem; }
 #about.nx-sec h2{font-size:clamp(1.7rem,2.9vw,2.2rem);margin-bottom:.9rem}
 #about .nx-grid2 p{font-size:1.02rem;line-height:1.55;margin-bottom:.9rem}
 /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */

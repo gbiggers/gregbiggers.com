@@ -132,9 +132,8 @@ pre code a {
     text-align: left;
     border-top: 1px solid rgba(255,255,255,0.25);
   }
-  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; }
   .header-display-desktop .header-nav-item:not(:first-child):not(.header-actions-action--cart) { margin-left: 0; }
-  .header-display-desktop .header-nav-list { column-gap: 0.75rem; }
+  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; column-gap: 0.75rem; }
   .header-display-desktop .header-nav-item { font-size: clamp(0.66rem, 1.35vw, 1rem); letter-spacing: 0.01em; white-space: nowrap; }
   .header-display-desktop .header-nav-item a {
     padding: 0.35rem 0;
@@ -228,17 +227,15 @@ pre code a {
 @media only screen and (pointer: coarse) and (max-width: 1024px), screen and (max-width: 799px) {
   .v2-footer { padding: 2rem 6vw 1.75rem; }
   .v2-foot-lockup { display: none; }
-  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); }
   .v2-foot-lockup-phone .v2-sub { display: flex; flex-direction: column; margin-left: 0.3em; font-family: 'Roboto Mono', monospace; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.15; }
   .v2-foot-lockup-phone .v2-sub i { font-style: normal; margin-right: 0.45em; }
   .v2-footer-inner { display: flex; flex-direction: column; }
   .v2-footer-top { display: contents; }
-  .v2-foot-lockup-phone { order: 1; }
+  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); order: 1; }
   .v2-footer-nav { order: 2; flex-direction: column; gap: 0.4rem; }
   .v2-footer-actions { order: 3; margin-top: 1.5rem; }
-  .v2-footer-bottom { order: 4; }
   .v2-footer-nav a { font-size: 1rem; }
-  .v2-footer-bottom { flex-direction: column; align-items: flex-start; }
+  .v2-footer-bottom { order: 4; flex-direction: column; align-items: flex-start; }
 }
 /* Hero headlines link to their sections: keep the lime, no underline until hover/focus. */
 /* The headline underline is a background line at the bottom of the link's box, not text-decoration, so it sits below the descenders (g, p, y) instead of cutting through them. */
@@ -315,10 +312,9 @@ pre code a {
 .nx-split>div:first-child{grid-column:span 2}
 .nx-split .nx-quote{margin:0;padding-bottom:.6rem}
 .nx-split .nx-cite{margin:0}
-.nx-grid3>.nx-card{display:flex;flex-direction:column}
 .nx-grid3>.nx-card>p:not(.nx-quote){margin-bottom:.9rem}
 .nx-grid3>.nx-card h3{margin-bottom:.1rem;line-height:1.2}
-.nx-grid3>.nx-card{padding-top:1rem}
+.nx-grid3>.nx-card{ display: flex; flex-direction: column; padding-top: 1rem; }
 #coaching.nx-sec{padding-top:4rem;padding-bottom:4rem}
 .nx-card .nx-quote{margin:auto 0 0;padding:1rem 0 .45rem;border-left:0;border-top:0;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-size:1.08rem}
 .nx-card .nx-cite{margin:0;padding-left:0;border-left:0}
@@ -326,8 +322,7 @@ pre code a {
 .nx-honest p{color:#fff}
 .nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
 .nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
-.nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
-.nx-path{align-items:stretch}
+.nx-path{ display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; margin: 2.5rem 0; align-items: stretch; }
 .nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
 .nx-path .nx-btn{display:block;box-sizing:border-box;width:100%;text-align:center;margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
 .nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
