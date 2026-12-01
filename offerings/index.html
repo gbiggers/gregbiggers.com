@@ -138,8 +138,11 @@
   /* offer panes (desktop/tablet): pull the label and body up under the top rule (they started 3 grid rows below it) */
   @media (min-width: 768px) {
     .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(14, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 3/2/9/12 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 3/14/15/26 !important; }
+    .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 3/2/9/10 !important; }
+    .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 3/11/15/26 !important; }
+    /* Headlines: one word per line ("Strategy &" stays together), sized so the longest word fits the narrower left column. */
+    .fe-block-67ee7183fce371d01d81e4c1 h2 { width: min-content; max-width: 100%; font-size: clamp(1.5rem, 3.9vw, 3.2rem) !important; line-height: 1.12; }
+    .fe-block-67ee71839b13b5d7c08e1c32 p { max-width: 42rem; }
   }
   .sqs-html-content p.who-for { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.07rem; font-weight: 500; font-style: italic; line-height: 1.35; letter-spacing: 0.012em; text-wrap: balance; font-kerning: normal; text-rendering: optimizeLegibility; color: hsl(var(--darkAccent-hsl)); margin: 1.5rem 0 0; text-align: left; white-space: normal; }
 
@@ -561,8 +564,8 @@ pre code a {
 #strategy .content-wrapper { padding-top: clamp(1.5rem, 3.5vw, 2.75rem) !important; }
 @media (min-width: 768px) {
   #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(12, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
-  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/7/12 !important; }
-  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 1/14/13/26 !important; }
+  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/7/10 !important; }
+  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 1/11/13/26 !important; }
 }
 @media (max-width: 767px) {
   #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(26, minmax(24px, auto)) !important; }
@@ -2132,7 +2135,7 @@ pre code a {
 </style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></h4>
 <div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Strategy &amp; Execution Intensives</h2>
+  <h2 style="white-space:pre-wrap;">Strategy&nbsp;&amp; Execution Intensives</h2>
   <p class="who-for">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
   <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
 </div>
