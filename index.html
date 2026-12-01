@@ -156,6 +156,11 @@
   .start-band a.start-btn { display: inline-block; margin-top: auto; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
   .start-band a.start-btn { display: block; box-sizing: border-box; width: 100%; text-align: center; }
   .start-band a.start-btn:hover { opacity: 0.88; }
+  .start-band.start-light { background: hsl(var(--lightAccent-hsl)); color: hsl(var(--darkAccent-hsl)); }
+  .start-band.start-light p.start-label, .start-band.start-light h2 { color: hsl(var(--darkAccent-hsl)); }
+  .start-band.start-light .start-path > div { background: #fff; border: 1px solid hsla(var(--darkAccent-hsl), 0.14); border-top: 3px solid hsl(var(--darkAccent-hsl)); box-shadow: 0 1px 2px hsla(var(--darkAccent-hsl), 0.06), 0 10px 22px -10px hsla(var(--darkAccent-hsl), 0.22); }
+  .start-band.start-light .start-path b { color: hsl(var(--darkAccent-hsl)); }
+  .start-band.start-light a.start-btn { background: hsl(var(--darkAccent-hsl)); color: hsl(var(--accent-hsl)) !important; }
   @media (max-width: 900px) { .start-band { padding: 4rem 6vw; } .start-path { grid-template-columns: 1fr 1fr; } }
 
   /* V4 hybrid: sections borrowed from Tom's draft */
@@ -2587,7 +2592,7 @@ pre code a {
   
 
 
-<section class="start-band" id="start">
+<section class="start-band start-light" id="start">
  <div class="start-in">
   <p class="start-label">How we start</p>
   <h2>No pitch deck, no pressure.</h2>
