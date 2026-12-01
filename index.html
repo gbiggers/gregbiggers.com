@@ -57,7 +57,7 @@
   @media (min-width: 768px) {
     /* tighter top spacing (the header is fixed, so some clearance stays) */
     .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: 4px !important; }
-    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.066), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
+    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.072), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
     .page-section.dark-bold h4.v2-label { font-size: clamp(0.7rem, calc((100vh - var(--v2-hh, 8rem)) * 0.021), 1.5rem) !important; margin-top: clamp(0.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.015), 2rem) !important; margin-bottom: 0 !important; }
     .page-section.dark-bold .sqs-html-content > h4.v2-label:first-child { margin-top: 0.75rem !important; }
     .page-section.dark-bold h1 a { padding-bottom: 0.2em; }
@@ -81,22 +81,9 @@
   .sqs-html-content p.v2-quote + p { margin: 0 0 1.75em 0 !important; padding: 0 0 0.15rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); }
   .sqs-html-content p.v2-quote:first-child { margin-top: 0 !important; }
   .sqs-html-content p.v2-quote { text-wrap: balance; }
-  /* body copy: avoid one-word last lines (quotes and situation lines already use balance) */
-  .sqs-html-content p:not(.v2-quote):not(.who-for), .sqs-html-content li { text-wrap: pretty; }
   /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
   @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
-  /* phones: tighten the gap between an offer headline and its situation line */
-  @media (max-width: 767px) { .sqs-html-content h2:has(+ p.who-for) { margin-bottom: 0.6rem !important; } .sqs-html-content p.who-for { margin-top: 0 !important; padding-bottom: 1.1rem; } }
 
-
-  /* hero list: forest-green breathing room above the first headline (it now follows the Why Greg pane); headings shrink slightly on desktop to keep the list on one screen */
-  @media (min-width: 768px) { .page-section[data-section-id="67ee5a37a696465965e7effd"]:not(:has(.v5-top)) > .content-wrapper { padding-top: clamp(1.75rem, 5vh, 3.25rem) !important; } }
-  @media (min-width: 901px) { .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.057), 3.4rem) !important; } }
-  /* tighten the stack of empty space between the hero list and the first offer (hero tail + two divider rows) */
-  @media (min-width: 768px) {
-    .page-section[data-section-id="67ee5a37a696465965e7effd"]:not(:has(.v5-top)) { margin-bottom: -3.5rem; }
-    .page-section[data-section-id="67f78465e250867b290975b3"], .page-section[data-section-id="67ee6ef4d4a30d2bf9de5be4"] { margin-top: -1.5rem; margin-bottom: -1.5rem; }
-  }
 
   /* ===== Pane layout ===== */
   /* Sticky pane labels (desktop): the label column stays pinned under the header until the next pane arrives. */
@@ -106,8 +93,6 @@
 
   /* the first sub-heading in a pane body shouldn't add top space, so every pane's body starts at the same height */
   .sqs-html-content > h4:first-child:not(.v2-label) { margin-top: 0 !important; }
-  /* desktop: the pane label's top edge lines up with the top of the pane body (it then pins when scrolling) */
-  @media (min-width: 768px) { .sqs-block-content > h4.v2-label:first-child:not(:has(a)) { margin-top: 0 !important; } }
 
 
   /* tablets (768-1100px): give the body one more grid column, taken from the label column and the gap, so panels run shorter */
@@ -119,189 +104,6 @@
   /* ===== Headings ===== */
   /* balanced line breaks for headings, so phones don't strand a single word */
   h1, h2 { text-wrap: balance; }
-
-  /* Strategy & Execution pane: three step cards (from Tom's draft) */
-  .sqs-html-content .step-card { background: hsl(var(--lightAccent-hsl)); border-top: 6px solid hsl(var(--darkAccent-hsl)); border-radius: 8px; padding: 1.4rem 1.75rem 0.4rem; margin: 1.25rem 0; }
-  .sqs-html-content .step-card p { margin: 0 0 1rem; }
-  .sqs-html-content .step-card .step-head { display: flex; flex-direction: column; align-items: flex-start; row-gap: 0; margin: 0 0 0.55rem; }
-  .sqs-html-content .step-card p.step-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.95rem; line-height: 1.2; margin: 0; color: hsl(var(--darkAccent-hsl)); display: flex; white-space: nowrap; }
-  .sqs-html-content .step-card p.step-label .step-n { flex: 0 0 1.7rem; }
-  .sqs-html-content .step-card p.step-dur { font-family: 'Roboto Mono', monospace; font-style: italic; font-weight: 500; text-transform: lowercase; word-spacing: -0.3em; font-size: 0.85rem; line-height: 1.2; margin: 0 0 0 1.7rem; color: hsl(var(--darkAccent-hsl)); }
-  @media (max-width: 480px) { .sqs-html-content .step-card { padding-left: 1.25rem; padding-right: 1.25rem; } }
-  .sqs-html-content .step-honest { background: hsl(var(--darkAccent-hsl)); color: hsl(var(--white-hsl)); padding: 1.5rem 1.75rem 0.6rem; margin: 2.5rem 0 0; border-radius: 0; }
-  .sqs-html-content .step-honest p { margin: 0 0 0.9rem; color: hsl(var(--white-hsl)); }
-  .sqs-html-content .step-honest p.step-honest-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; margin: 0 0 0.6rem; color: hsl(var(--accent-hsl)); display: flex; align-items: center; gap: 0.75rem; }
-  .sqs-html-content .step-honest p.step-honest-label::before { content: ''; width: 2rem; height: 6px; background: hsl(var(--accent-hsl)); }
-  /* ===== Who it's for ===== */
-  .sqs-html-content a.offer-btn { display: inline-block; margin-top: 1.4rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; line-height: 1.2; padding: 0.75rem 1.2rem; border-radius: 6px; background: hsl(var(--darkAccent-hsl)); color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
-  .sqs-html-content a.offer-btn:hover { opacity: 0.88; }
-  /* offer panes (desktop/tablet): pull the label and body up under the top rule (they started 3 grid rows below it) */
-  @media (min-width: 768px) {
-    .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(14, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 3/2/9/12 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 3/14/15/26 !important; }
-  }
-  .sqs-html-content p.who-for { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.07rem; font-weight: 500; font-style: italic; line-height: 1.35; letter-spacing: 0.012em; text-wrap: balance; font-kerning: normal; text-rendering: optimizeLegibility; color: hsl(var(--darkAccent-hsl)); margin: 1.5rem 0 0; text-align: left; white-space: normal; }
-
-  /* ===== How we start ===== */
-  .start-band { background: hsl(var(--darkAccent-hsl)); color: hsla(48, 30%, 97%, 0.86); padding: 5.5rem 6vw; scroll-margin-top: calc(var(--v2-hh, 8rem) + 1.5rem); }
-  .start-in { max-width: 1100px; margin: 0 auto; }
-  .start-band p.start-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 1.14rem; margin: 0 0 1rem; color: hsl(160, 20%, 72%); }
-  .start-band h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(48, 38%, 94%); }
-  .start-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0 0; }
-  .start-path { align-items: stretch; }
-  .start-path > div { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; box-sizing: border-box; background: hsla(48, 30%, 97%, 0.03); border: 1px solid hsla(48, 30%, 97%, 0.1); border-top: 3px solid hsl(var(--accent-hsl)); border-radius: 10px; padding: 1.1rem 1.25rem 1.25rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
-  .start-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0; }
-  .start-band p.start-lead { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.3rem; max-width: 720px; margin: 0; }
-  .start-band a.start-btn { display: inline-block; margin-top: auto; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
-  .start-band a.start-btn { display: block; box-sizing: border-box; width: 100%; text-align: center; }
-  .start-band a.start-btn:hover { opacity: 0.88; }
-  /* Offerings list (5 statements): stacked CONTINUOUS label with rule, headline, arrow; mirrors /tom/. */
-  .v6-offers { list-style: none; margin: 0 auto; padding: 0; max-width: 1100px; }
-  .v6-offers li { border-top: 1px solid hsla(48, 30%, 97%, 0.22); }
-  .v6-offers li:last-child { border-bottom: 1px solid hsla(48, 30%, 97%, 0.22); }
-  .v6-offers a { display: flex; align-items: center; gap: 1.5rem; padding: 1.25rem 0.25rem; color: inherit !important; text-decoration: none !important; background: none !important; }
-  .v6-ol { display: flex; flex-direction: column; border-left: 1px solid currentColor; padding-left: 0.6em; line-height: 1.25; flex: 0 0 15rem; font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: 1.05rem; word-spacing: -0.3em; color: hsl(160, 22%, 82%); }
-  .v6-pre { font-weight: 400; opacity: 0.85; }
-  .v6-oh { flex: 1; font-family: 'Inknut Antiqua', serif; font-weight: 600; font-size: clamp(1.25rem, 2.2vw, 1.7rem); line-height: 1.25; color: hsl(48, 38%, 94%); }
-  .v6-oa { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; font-size: 1.4rem; color: hsl(var(--accent-hsl)); transition: transform 0.15s; }
-  .v6-offers a:hover .v6-oa { transform: translateX(0.3rem); }
-  .v6-offers a:hover .v6-oh { text-decoration: underline; text-decoration-color: hsl(var(--accent-hsl)); text-underline-offset: 0.2em; }
-  @media (max-width: 760px) { .v6-offers a { flex-wrap: wrap; gap: 0.35rem 1rem; } .v6-ol { flex: 1 1 100%; } .v6-oh { flex: 1 1 0; } }
-  .start-band.start-light { background: hsl(var(--lightAccent-hsl)); color: hsl(var(--darkAccent-hsl)); }
-  .start-band.start-light p.start-label, .start-band.start-light h2 { color: hsl(var(--darkAccent-hsl)); }
-  .start-band.start-light .start-path > div { background: #fff; border: 1px solid hsla(var(--darkAccent-hsl), 0.14); border-top: 3px solid hsl(var(--darkAccent-hsl)); box-shadow: 0 1px 2px hsla(var(--darkAccent-hsl), 0.06), 0 10px 22px -10px hsla(var(--darkAccent-hsl), 0.22); }
-  .start-band.start-light .start-path b { color: hsl(var(--darkAccent-hsl)); }
-  .start-band.start-light a.start-btn { background: hsl(var(--darkAccent-hsl)); color: hsl(var(--accent-hsl)) !important; }
-  @media (max-width: 900px) { .start-band { padding: 4rem 6vw; } .start-path { grid-template-columns: 1fr 1fr; } }
-
-  /* V4 hybrid: sections borrowed from Tom's draft */
-  #about.v4-sec { scroll-margin-top: calc(var(--v2-hh, 8rem) - 1px); }
-  .v4-sec { padding: 5.5rem 6vw; scroll-margin-top: calc(var(--v2-hh, 8rem) + 1.5rem); color: hsl(var(--black-hsl)); }
-  .v4-in { max-width: 1100px; margin: 0 auto; }
-  .v4-tint { background: hsl(var(--lightAccent-hsl)); }
-  .v4-dark { background: hsl(var(--darkAccent-hsl)); color: hsla(48, 30%, 97%, 0.86); }
-  .v4-sec p.v4-label, .sqs-html-content .v4-honest p.v4-honest-label { font-family: 'Roboto Mono', monospace; letter-spacing: 0.02em; word-spacing: -0.3em; }
-  .v4-sec .v4-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 1rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-dark .v4-label { color: hsl(160, 20%, 72%); }
-  .v4-sec h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(var(--darkAccent-hsl)); }
-  .v4-dark h2 { color: hsl(48, 38%, 94%); }
-  .v4-sec p { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.1rem; }
-  .v4-grid2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
-  .v4-photo { box-sizing: border-box; aspect-ratio: 1 / 1; max-height: 340px; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
-  .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
-  @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
-  .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
-  .v4-fact span { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1rem; line-height: 1.45; display: block; }
-  .v4-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0; }
-  .v4-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
-  .v4-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0.5rem; }
-  .v4-sec p.v4-lead { font-size: clamp(1.2rem, 2.2vw, 1.5rem); margin-bottom: 0; }
-  mark.v4-todo { background: #fff3a6; color: #5a4a00; font-family: 'Roboto Mono', monospace; font-size: 0.8em; padding: 0.1em 0.35em; border-radius: 3px; word-spacing: -0.3em; }
-  .sqs-html-content p.v4-dur { font-family: 'Roboto Mono', monospace; font-style: italic; font-weight: 500; text-transform: lowercase; word-spacing: -0.3em; font-size: 0.85rem; line-height: 1.2; margin: 0 0 0.55rem; color: hsl(var(--darkAccent-hsl)); }
-  .sqs-html-content h4:has(+ p.v4-dur) { line-height: 1.2; margin-bottom: 0 !important; }
-  .sqs-html-content .v4-honest { background: hsl(var(--lightAccent-hsl)); border-left: 6px solid hsl(var(--darkAccent-hsl)); padding: 1.1rem 1.4rem 0.3rem; margin: 2rem 0 0; }
-  .sqs-html-content .v4-honest p.v4-honest-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 0.5rem; }
-  @media (max-width: 900px) { .v4-sec { padding: 4rem 6vw; } .v4-grid2 { grid-template-columns: 1fr; gap: 2rem; } .v4-photo { aspect-ratio: 3 / 2; } .v4-facts, .v4-path { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 520px) { .v4-facts, .v4-path { grid-template-columns: 1fr; } }
-
-  /* V5: the intro heading and the three closing lines share one pane, laid out like the offer panes (heading left, body right) */
-  .page-section.dark-bold h2.v5-lead { text-align: center; color: hsl(48, 38%, 94%); text-wrap: balance; margin: 0 auto; padding-top: 6.6vmax; max-width: 20em; }
-  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 1.75rem !important; }
-  @media (min-width: 768px) {
-    .page-section.dark-bold section:has(> h2.v5-lead) { display: grid; grid-template-columns: 10fr 12fr; column-gap: 8%; align-items: start; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > hr { grid-column: 1 / -1; }
-    .page-section.dark-bold h2.v5-lead { text-align: left; margin: 0; max-width: none; grid-column: 1; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > p[style*="padding-top: 1.5rem"] { grid-column: 2; text-align: left !important; max-width: none; margin: 0 !important; padding-top: 6.6vmax !important; padding-bottom: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem) !important; }
-  }
-
-    /* V5: closing pane moved to the top of the hero and sized to fill the first screen; the hero list follows below the fold */
-  .page-section.dark-bold section.v5-top { box-sizing: border-box; min-height: calc(100svh - var(--v2-hh, 8rem) - 0.25rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
-  .page-section.dark-bold section.v5-top h2.v5-lead { padding-top: 0; }
-  .page-section.dark-bold section.v5-top.v5-top.v5-top > p[style*="padding-top: 1.5rem"] { padding-top: 0 !important; }
-  .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 2rem; text-align: left; }
-  .v5-cta a.v5-ghost { display: inline-block; margin-left: 1rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.95rem; padding: 0.85rem 1.4rem; border: 2px solid hsl(var(--accent-hsl)); border-radius: 6px; color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
-  .v5-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}
-  .v5-cta a.v5-ghost{margin-left:0}
-  .v5-cta>a{box-sizing:border-box;min-width:12.5rem;min-height:3.2rem;display:inline-flex;align-items:center;justify-content:center;text-align:center;margin:0;font-size:.95rem;line-height:1.2;padding:.85rem 1.4rem;border-width:2px;border-style:solid;border-radius:6px}
-  .v5-cta>a.sqs-block-button-element{border-color:transparent}
-  .v5-cta a.v5-ghost:hover { opacity: 0.88; }
-  @media (min-width: 768px) {
-    .page-section.dark-bold section.v5-top > h2.v5-lead { grid-row: 1 / span 2; }
-    .page-section.dark-bold section.v5-top > p { grid-column: 2; grid-row: 1; padding-bottom: 0 !important; }
-    .page-section.dark-bold section.v5-top > .v5-cta { grid-column: 2; grid-row: 2; }
-  }
-  /* top pane: same stacked, left-aligned layout as /tom/ (headline, intro, buttons) */
-  .page-section.dark-bold section.v5-top { display: flex !important; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 1100px; margin-left: auto; margin-right: auto; text-align: left; }
-  .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; color: hsl(var(--accent-hsl)); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.25; margin: 0 0 1.25rem; max-width: none; }
-  .page-section.dark-bold section.v5-top.v5-top > p { text-align: left !important; font-family: Inter, 'Helvetica Neue', Arial, sans-serif !important; font-size: 1.3rem !important; line-height: 1.6; max-width: 720px !important; margin: 0 !important; padding: 0 !important; }
-  .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 1.75rem; }
-  @media (max-width: 767px) { .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; } .page-section.dark-bold section.v5-top > p { text-align: left !important; } }
-  /* original centered button block now duplicated inside the pane */
-  #block-7efcda88c0d49e50d8c4 { display: none !important; }
-
-    /* scroll cue at the bottom of the lead pane */
-  .page-section.dark-bold section.v5-top { position: relative; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; top: calc(100svh - var(--v2-hh, 8rem) - 5.25rem); transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll { color: hsl(var(--accent-hsl)); font-size: 1.75rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
-  /* lead pane: arrow sits at the pane's bottom edge and the forest-green section ends right below it (no dead space) */
-  .page-section.dark-bold section.v5-top > a.v5-scroll { top: auto !important; bottom: 0.9rem; }
-  .page-section.dark-bold:has(section.v5-top) > .content-wrapper { padding-bottom: 0 !important; }
-  .page-section.dark-bold:has(section.v5-top) .sqs-block.html-block { padding-bottom: 0 !important; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
-  @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
-  @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
-  /* V5: logo wall (stub) */
-  .v5-logos { margin-top: clamp(1rem, 2.2vh, 2rem); }
-  /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
-  #about.v4-sec { padding-top: clamp(2rem, 5vh, 3rem); padding-bottom: clamp(1rem, 3.2vh, 2.5rem); }
-  #about .v4-facts { margin-top: clamp(1rem, 2.2vh, 1.75rem); }
-  #about .v4-fact span { line-height: 1.38; }
-  #about .v4-photo { max-height: min(340px, 34vh); }
-  #about.v4-sec h2 { font-size: clamp(1.7rem, 2.9vw, 2.2rem); margin-bottom: 0.9rem; }
-  #about.v4-sec .v4-grid2 p { font-size: 1rem; line-height: 1.5; margin-bottom: 0.8rem; }
-  /* iPad portrait: the hero list wraps more, so scale it down a bit more */
-  @media (min-width: 768px) and (max-width: 900px) { .page-section.dark-bold h1 { font-size: clamp(1.3rem, calc((100vh - var(--v2-hh, 8rem)) * 0.05), 3rem) !important; } .page-section.dark-bold h4.v2-label { font-size: clamp(0.65rem, calc((100vh - var(--v2-hh, 8rem)) * 0.018), 1.2rem) !important; } }
-  /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
-  @media (min-width: 901px) {
-    #about .v4-in { max-width: 1280px; }
-    #about .v4-grid2 { grid-template-columns: 2.4fr 1fr; gap: 4rem; }
-    #about .v4-photo { justify-self: end; width: 100%; max-width: min(300px, 32vh); }
-    #about.v4-sec h2 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); }
-    #about.v4-sec .v4-grid2 p { font-size: 1.14rem; line-height: 1.5; }
-  }
-  /* closing 'take some action' pane: shorter rows so it isn't mostly empty space (desktop/tablet) */
-  @media (min-width: 768px) { .page-section .fe-67ee5a37a696465965e7f00a { --row-height-scaling-factor: 0.0155 !important; } }
-  /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
-  @media (min-width: 701px) and (max-width: 900px) { #about .v4-grid2 { grid-template-columns: 1.7fr 1fr; gap: 2rem; } #about .v4-photo { aspect-ratio: 1 / 1; max-height: 260px; } #about .v4-facts { grid-template-columns: repeat(4, 1fr); gap: 1rem; } #about .v4-fact b { font-size: 1.05rem; } #about .v4-fact span { font-size: 0.92rem; } }
-  .v5-logos .v4-label { margin-bottom: 0.4rem; }
-  .v5-tight { letter-spacing: -0.2em; }
-  .v5-tight2 { letter-spacing: -0.04em; }
-  .v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-  .v5-track { --k: 1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
-  .v5-mq:hover .v5-track { animation-play-state: paused; }
-  @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
-  @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
-  .v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
-  .v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
-  .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
-  /* logo widths tuned once for similar visual weight (rem) */
-  .v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
-  .v5-logo img[data-l="adroll"] { --w: 8.5rem; }
-  .v5-logo img[data-l="airship"] { --w: 10.5rem; }
-  .v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
-  .v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
-  .v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
-  .v5-logo img[data-l="genomera"] { --w: 6.5rem; }
-  .v5-logo img[data-l="apple"] { --w: 2.4rem; }
-  .v5-logo img[data-l="pega"] { --w: 8.5rem; }
-  .v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
-  .v5-logo img[data-l="vantive"] { --w: 8rem; }
-  .v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
-  .v5-logo img[data-l="earmark"] { --w: 8.5rem; }
-  .v5-logo img[data-l="badgelist"] { --w: 10rem; }
-  @media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -487,6 +289,7 @@ pre code a {
   word-spacing: -0.3em; font-size: 1rem; line-height: 1.4;
 }
 .v2-footer-nav a { padding: 0.2rem 0; border-bottom: 2px solid transparent; transition: border-color 150ms ease-in-out; font-size: clamp(0.66rem, 1.35vw, 1rem); letter-spacing: 0.01em; white-space: nowrap; }
+.v2-footer-nav.v2-footer-nav-offers{margin-top:.35rem;padding-top:.6rem;border-top:1px solid rgba(255,255,255,.14)}.v2-footer-nav.v2-footer-nav-offers a{font-size:.85rem;font-weight:400;opacity:.85}
 .v2-footer-nav a:hover { border-bottom-color: hsl(var(--accent-hsl)); }
 .v2-footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin-top: 2rem; }
 .v2-footer-copy { margin: 0; font-size: 0.85rem; font-weight: 400; opacity: 0.8; }
@@ -568,6 +371,134 @@ pre code a {
   background: hsl(var(--darkAccent-hsl));
   color: hsl(var(--accent-hsl));
   word-spacing: 0;
+}
+</style>
+
+<style id="nx-draft">
+:root{--nx-green:hsl(var(--darkAccent-hsl));--nx-lime:hsl(var(--accent-hsl));--nx-light:hsl(var(--lightAccent-hsl));--nx-ink:#111;}
+.nx{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:rgba(17,17,17,.82);font-size:1.15rem;line-height:1.65}
+.nx *{box-sizing:border-box}
+.nx-sec,.nx-card{scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem)}
+#about.nx-sec{scroll-margin-top:calc(var(--v2-hh, 8rem) - 1px)}.nx-sec{padding:5.5rem 6vw}
+.nx-in{max-width:1100px;margin:0 auto}
+.nx-narrow{max-width:760px}
+.nx-dark{background:var(--nx-green);color:rgba(255,255,255,.86)}
+.nx-tint{background:var(--nx-light)}
+.nx-label{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0 0 1rem;color:var(--nx-green)}
+.nx-dark .nx-label{color:#fff}
+.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua Amp','Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
+.nx-dark h1,.nx-dark h2,.nx-dark h3{color:var(--nx-lime)}
+.nx h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.nx h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+.nx h3{font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.6rem}
+.nx p{margin:0 0 1.1rem}
+.nx-lead{font-size:1.3rem;max-width:720px}
+.nx-btn{display:inline-block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem;padding:.9rem 1.5rem;border-radius:6px;background:var(--nx-lime);color:var(--nx-green)!important;text-decoration:none!important;margin:.5rem 1rem .5rem 0}
+.nx-btn.ghost{background:transparent;border:2px solid currentColor;color:inherit!important}
+.nx-dark .nx-btn.ghost{color:var(--nx-lime)!important}
+.nx-btn:hover{opacity:.88}
+.nx-dark .nx-offers li,.nx-dark .nx-offers li:last-child{border-color:rgba(255,255,255,.22)}.nx-dark .nx-ol{color:hsl(160,22%,82%)}.nx-dark .nx-oh{color:hsl(48,38%,94%)}.nx-dark .nx-oa{color:var(--nx-lime)}.nx-dark .nx-offers a:hover .nx-oh{text-decoration-color:var(--nx-lime)}
+#start.nx-tint .nx-path>div{background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}#start.nx-tint .nx-path b{color:var(--nx-green)}#start.nx-tint .nx-path .nx-btn{background:var(--nx-green);color:var(--nx-lime)!important}
+.nx-offers{list-style:none;margin:.5rem 0 0;padding:0}.nx-offers li{border-top:1px solid hsla(var(--darkAccent-hsl),.18)}.nx-offers li:last-child{border-bottom:1px solid hsla(var(--darkAccent-hsl),.18)}.nx-offers a{display:flex;align-items:center;gap:1.5rem;padding:1.25rem .25rem;color:inherit!important;text-decoration:none!important}.nx-ol{display:flex;flex-direction:column;border-left:1px solid currentColor;padding-left:.6em;line-height:1.25;flex:0 0 15rem;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:1.05rem;word-spacing:-.3em;color:var(--nx-green)}.nx-pre{font-weight:400;opacity:.85}.nx-oh{flex:1;font-family:'Inknut Antiqua',serif;font-size:clamp(1.25rem,2.2vw,1.7rem);line-height:1.25;color:var(--nx-green)}.nx-oa{font-size:1.4rem;color:var(--nx-green);transition:transform .15s}.nx-offers a:hover .nx-oa{transform:translateX(.3rem)}.nx-offers a:hover .nx-oh{text-decoration:underline;text-underline-offset:.2em}@media (max-width:760px){.nx-offers a{flex-wrap:wrap;gap:.35rem 1rem}.nx-ol{flex:1 1 100%}.nx-oh{flex:1 1 0}}
+.nx-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}.nx-cta>.nx-btn{box-sizing:border-box;min-width:12.5rem;min-height:3.2rem;display:inline-flex;align-items:center;justify-content:center;text-align:center;margin:0;line-height:1.2;padding:.85rem 1.4rem;border:2px solid transparent}.nx-cta>.nx-btn.ghost{border-color:currentColor}
+.nx-grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+.nx-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.nx-photo{box-sizing:border-box;aspect-ratio:1/1;max-height:340px;border-radius:8px;background:var(--nx-light);border:2px dashed var(--nx-green);display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green)}
+.nx-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:1.75rem}
+.nx-fact{border-top:6px solid var(--nx-lime);padding-top:1rem}
+@font-face{font-family:'Inknut Lining';font-style:normal;font-weight:600;size-adjust:110%;src:url(fonts/bitter-600-latin.woff2) format('woff2');unicode-range:U+0030-0039}
+.nx-fact b{display:block;font-family:'Inknut Lining','Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
+.nx-fact span{font-size:.95rem}
+.nx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.5rem 0}
+.nx-step{background:#fff;border-radius:8px;padding:2rem;border-top:6px solid var(--nx-green)}
+.nx-step .nx-label{margin:0;line-height:1.2;display:flex;white-space:nowrap}
+.nx-step .nx-n{flex:0 0 1.7rem}
+.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-style:italic;font-weight:500;text-transform:lowercase;font-size:.85rem;line-height:1.2;color:var(--nx-green);margin:0 0 .55rem 1.7rem;display:block}
+.nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
+.nx-card{border-top:6px solid var(--nx-lime);padding-top:1.25rem}
+.nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.5rem;font-style:italic}
+.nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:0;padding:1.25rem 0 .6rem;margin:2rem 0 .4rem;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat}
+.nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:0;border-left:0;margin:0 0 1rem;display:block}
+.nx-whofor{font-style:italic;font-weight:500;font-size:1.07rem;line-height:1.35;color:var(--nx-green);margin:1.5rem 0 0}
+.nx-split{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:center}
+.nx-split>div:first-child{grid-column:span 2}
+.nx-split .nx-quote{margin:0;padding-bottom:.6rem}
+.nx-split .nx-cite{margin:0}
+.nx-grid3>.nx-card{display:flex;flex-direction:column}
+.nx-grid3>.nx-card>p:not(.nx-quote){margin-bottom:.9rem}
+.nx-grid3>.nx-card h3{margin-bottom:.1rem;line-height:1.2}
+.nx-grid3>.nx-card{padding-top:1rem}
+#coaching.nx-sec{padding-top:4rem;padding-bottom:4rem}
+.nx-card .nx-quote{margin:auto 0 0;padding:1rem 0 .45rem;border-left:0;border-top:0;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-size:1.08rem}
+.nx-card .nx-cite{margin:0;padding-left:0;border-left:0}
+.nx-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.nx-quotes .nx-quote{margin:0;padding-bottom:.9rem}
+.nx-quotes .nx-cite{margin:0}
+.nx-dark .nx-quote{color:#fff}
+.nx-honest{background:var(--nx-green);color:#fff;padding:1.5rem 1.75rem 1.1rem;margin:2.5rem 0 2rem}
+.nx-honest p{color:#fff}
+.nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
+.nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
+.nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
+.nx-path{align-items:stretch}
+.nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
+.nx-path .nx-btn{display:block;box-sizing:border-box;width:100%;text-align:center;margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
+.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
+.nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
+.nx-progress span{font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
+.nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
+.nx-progress span.done{opacity:.6}
+.nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
+.nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
+.nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
+mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospace;font-size:.8em;padding:.1em .35em;border-radius:3px}
+.v5-tight { letter-spacing: -0.2em; }
+.v5-tight2 { letter-spacing: -0.04em; }
+.v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
+.v5-mq:hover .v5-track { animation-play-state: paused; }
+@keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
+@media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
+.v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
+.v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
+.v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
+/* logo widths tuned once for similar visual weight (rem) */
+.v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
+.v5-logo img[data-l="adroll"] { --w: 8.5rem; }
+.v5-logo img[data-l="airship"] { --w: 10.5rem; }
+.v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
+.v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
+.v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
+.v5-logo img[data-l="genomera"] { --w: 6.5rem; }
+.v5-logo img[data-l="apple"] { --w: 2.4rem; }
+.v5-logo img[data-l="pega"] { --w: 8.5rem; }
+.v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
+.v5-logo img[data-l="vantive"] { --w: 8rem; }
+.v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
+.v5-logo img[data-l="earmark"] { --w: 8.5rem; }
+.v5-logo img[data-l="badgelist"] { --w: 10rem; }
+@media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
+.nx-logos{margin-top:2rem}
+.nx-logos .nx-label{margin-bottom:.4rem}
+/* section labels match the 'Why Greg' label size (desktop) */
+@media (min-width:901px){.nx-in:not(.nx-logos)>.nx-label,.nx-split>div>.nx-label{font-size:1.14rem}}
+/* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
+#about.nx-sec{padding-top:2.5rem;padding-bottom:2.5rem}
+#about.nx-sec h2{font-size:clamp(1.7rem,2.9vw,2.2rem);margin-bottom:.9rem}
+#about .nx-grid2 p{font-size:1.02rem;line-height:1.55;margin-bottom:.9rem}
+/* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
+@media (min-width:901px){#about .nx-in{max-width:1280px}#about .nx-grid2{grid-template-columns:2.4fr 1fr;gap:4rem}#about .nx-photo{justify-self:end;width:100%;max-width:min(300px,32vh)}#about.nx-sec h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}#about .nx-grid2 p{font-size:1.14rem;line-height:1.5}}
+@media (min-width:701px) and (max-width:900px){#about .nx-grid2{grid-template-columns:1.7fr 1fr;gap:2rem}#about .nx-photo{aspect-ratio:1/1;max-height:260px}#about .nx-facts{grid-template-columns:repeat(4,1fr);gap:1rem}#about .nx-fact b{font-size:1.05rem}#about .nx-fact span{font-size:.92rem}}
+
+@media (max-width:900px){.nx-split{grid-template-columns:1fr;gap:1.5rem}.nx-split>div:first-child{grid-column:auto}.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
+@media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+</style>
+<style>/* Three-link header : links share the top row with the lockup and the button. */
+@media only screen and (min-width: 1100px) {
+  .header-display-desktop { grid-template-columns: auto 1fr auto; grid-template-areas: "title nav cta"; column-gap: 2rem; row-gap: 0; }
+  .header-display-desktop .header-nav { padding: 0; border-top: 0; }
+  .header-display-desktop .header-nav-list { justify-content: flex-end; column-gap: clamp(1.5rem, 2.6vw, 2.75rem); }
+  .header-display-desktop .header-nav-item { font-size: 1rem; }
 }
 </style>
 <script>(function(){if(/^#(strategy|founders|leadership|career|incorruptible)$/.test(location.hash))location.replace("/offerings/"+location.hash)})();</script>
@@ -1021,63 +952,37 @@ pre code a {
                     <nav class="header-nav-list">  
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="/offerings/#strategy"
+        href="#about"
         data-animation-role="header-element"
         
       >
-        Strategy &amp; Execution
+        Why Greg
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="/offerings/#founders"
+        href="/offerings/"
         data-animation-role="header-element"
         
       >
-        Founder Success
+        Offerings
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="/offerings/#leadership"
+        href="#start"
         data-animation-role="header-element"
         
       >
-        Product Leadership
+        How we start
       </a>
     </div>
   
   
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="/offerings/#career"
-        data-animation-role="header-element"
-        
-      >
-        Career Jumpstart
-      </a>
-    </div>
-  
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="/offerings/#incorruptible"
-        data-animation-role="header-element"
-        
-      >
-        Incorruptible Corp
-      </a>
-    </div>
-  
-  
-  
-
-
-
                     </nav>
                   </div>
                 </div>
@@ -1501,51 +1406,31 @@ pre code a {
               <!-- Menu Navigation -->
 <div class="header-menu-nav-wrapper">            <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="/offerings/#strategy"
+                href="#about"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Strategy &amp; Execution
+                  Why Greg
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="/offerings/#founders"
+                href="/offerings/"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Founder Success
+                  Offerings
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="/offerings/#leadership"
+                href="#start"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Product Leadership
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="/offerings/#career"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Career Jumpstart
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="/offerings/#incorruptible"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Incorruptible Corp
+                  How we start
                 </div>
               </a>
             </div>
@@ -1598,304 +1483,37 @@ pre code a {
 
 
           
-<article class="sections" id="sections" data-page-sections="67ee5a37a696465965e7effa">
-  
-  
-    
-    
 
+<article class="sections nx" id="sections">
 
-  
-  
-
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="dark-bold"
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--medium
-    
-    
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    dark-bold'
-  
-  data-section-id="67ee5a37a696465965e7effd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--medium&quot;,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--custom&quot;,
-                    &quot;customContentWidth&quot;: 63,
-                    &quot;sectionTheme&quot;: &quot;dark-bold&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;,
-                    &quot;generative&quot;: {
-                      &quot;type&quot;: &quot;gradient&quot;,
-                      &quot;seed&quot;: 0,
-                      &quot;count&quot;: 0,
-                      &quot;size&quot;: 0,
-                      &quot;speed&quot;: 0,
-                      &quot;startColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;lightAccent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;endColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;accent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;invertColors&quot;: false,
-                      &quot;noiseIntensity&quot;: 0,
-                      &quot;noiseScale&quot;: 0,
-                      &quot;distortionScaleX&quot;: 0,
-                      &quot;distortionScaleY&quot;: 0,
-                      &quot;distortionSpeed&quot;: 5,
-                      &quot;distortionIntensity&quot;: 50,
-                      &quot;lightIntensity&quot;: 0,
-                      &quot;lightX&quot;: 0,
-                      &quot;bevelRotation&quot;: 0,
-                      &quot;bevelSize&quot;: 0,
-                      &quot;bevelStrength&quot;: 0,
-                      &quot;complexity&quot;: 0,
-                      &quot;cutoff&quot;: 0,
-                      &quot;isBevelEnabled&quot;: false,
-                      &quot;isBlurEnabled&quot;: false,
-                      &quot;scale&quot;: 0,
-                      &quot;speedMorph&quot;: 0,
-                      &quot;speedTravel&quot;: 0,
-                      &quot;steps&quot;: 0,
-                      &quot;travelDirection&quot;: 0,
-                      &quot;gradientType&quot;: &quot;radial&quot;,
-                      &quot;noiseBias&quot;: -50,
-                      &quot;animateNoise&quot;: false,
-                      &quot;distortionComplexity&quot;: 8,
-                      &quot;distortionDirection&quot;: 270,
-                      &quot;distortionMorphSpeed&quot;: 25,
-                      &quot;distortionSeed&quot;: 50,
-                      &quot;distortionSmoothness&quot;: 100,
-                      &quot;linearGradientStartColorDistance&quot;: 0,
-                      &quot;linearGradientEndColorDistance&quot;: 0,
-                      &quot;linearGradientAngle&quot;: 0,
-                      &quot;linearGradientAngleMotion&quot;: 0,
-                      &quot;linearGradientRepeat&quot;: 0,
-                      &quot;radialGradientRadius&quot;: 70,
-                      &quot;radialGradientPositionX&quot;: 50,
-                      &quot;radialGradientPositionY&quot;: 50,
-                      &quot;radialGradientFollowCursor&quot;: true,
-                      &quot;radialGradientFollowSpeed&quot;: 100,
-                      &quot;imageScale&quot;: 0,
-                      &quot;imageCount&quot;: 0,
-                      &quot;patternEnabled&quot;: false,
-                      &quot;patternSize&quot;: 0,
-                      &quot;patternOffsetX&quot;: 0,
-                      &quot;patternOffsetY&quot;: 0,
-                      &quot;patternSpaceX&quot;: 0,
-                      &quot;patternSpaceY&quot;: 0,
-                      &quot;waveEnabled&quot;: false,
-                      &quot;waveSpeed&quot;: 0,
-                      &quot;waveComplexity&quot;: 0,
-                      &quot;waveDepth&quot;: 0,
-                      &quot;waveShadowDepth&quot;: 0,
-                      &quot;boxSize&quot;: 0.0,
-                      &quot;scaleX&quot;: 0,
-                      &quot;scaleY&quot;: 0,
-                      &quot;scaleZ&quot;: 0,
-                      &quot;isMorphEnabled&quot;: false,
-                      &quot;lightY&quot;: 0,
-                      &quot;lightZ&quot;: 0,
-                      &quot;noiseRange&quot;: 0,
-                      &quot;positionFactor&quot;: 0,
-                      &quot;scaleFactor&quot;: 0,
-                      &quot;colorFactor&quot;: 0,
-                      &quot;sizeVariance&quot;: 0,
-                      &quot;wobble&quot;: 0,
-                      &quot;morph&quot;: 0,
-                      &quot;scrollMovement&quot;: 0,
-                      &quot;patternScaleX&quot;: 0,
-                      &quot;patternScaleY&quot;: 0,
-                      &quot;patternPowerX&quot;: 0,
-                      &quot;patternPowerY&quot;: 0,
-                      &quot;patternAmount&quot;: 0,
-                      &quot;surfaceHeight&quot;: 0,
-                      &quot;colorStop1&quot;: 0,
-                      &quot;colorStop2&quot;: 0,
-                      &quot;colorStop3&quot;: 0,
-                      &quot;colorStop4&quot;: 0,
-                      &quot;gradientDistortionX&quot;: 0,
-                      &quot;gradientDistortionY&quot;: 0,
-                      &quot;curveX&quot;: 0,
-                      &quot;curveY&quot;: 0,
-                      &quot;curveFunnel&quot;: 0,
-                      &quot;fogIntensity&quot;: 0,
-                      &quot;repeat&quot;: 0,
-                      &quot;rotation&quot;: 0,
-                      &quot;rotationSpeed&quot;: 0,
-                      &quot;blur&quot;: 0,
-                      &quot;complexityY&quot;: 0,
-                      &quot;complexityZ&quot;: 0,
-                      &quot;amplitudeY&quot;: 0,
-                      &quot;amplitudeZ&quot;: 0,
-                      &quot;offset&quot;: 0,
-                      &quot;lightAngle&quot;: 0,
-                      &quot;alpha&quot;: 0
-                    }
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 2,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-       style="width: 100%;" 
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-
-<section class="v5-top">
-  <h2 class="v5-lead">You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h2>
-
-<p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;">I help founders and product leaders get the strategy right, then execute without letting go. Not with a playbook from someone who watched from the side, but with help from someone who has sat in your chair.</p>
-
-<div class="v5-cta"><a href="https://cal.com/continuous-book/25min" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let’s talk</a><a href="#about" class="v5-ghost">Why Greg</a><a href="/offerings/" class="v5-ghost">The offerings</a></div>
-<a class="v5-scroll" href="#about" aria-label="Scroll down">↓</a>
-</section>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-7efcda88c0d49e50d8c4"><div class="sqs-block-content">
-
-<div
-  class="sqs-block-button-container sqs-block-button-container--center"
-  data-animation-role="button"
-  data-alignment="center"
-  data-button-size="medium"
-  data-button-type="primary"
->
-  <a
-    href="https://cal.com/continuous-book/25min"
-    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
-    data-sqsp-button
-    
-  >
-    Let’s talk
-  </a>
-</div>
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
+<!-- 1 HERO -->
+<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem">
+ <div class="nx-in">
+  <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
+  <p class="nx-lead">I help founders and product leaders get the strategy right, then execute without letting go. Not with a playbook from someone who watched from the side, but with help from someone who has sat in your chair.</p>
+  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="#about">Why Greg</a><a class="nx-btn ghost" href="/offerings/">Offerings</a></div>
+ </div>
 </section>
 
-<section class="v4-sec v4-tint" id="about">
- <div class="v4-in v4-grid2">
+<!-- 2 WHY GREG -->
+<section class="nx-sec" id="about">
+ <div class="nx-in nx-grid2">
   <div>
-   <p class="v4-label">Why Greg</p>
+   <p class="nx-label">Why Greg</p>
    <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
    <p>I know the pressure: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Unexplained friction, breakthrough user growth, hard revenue-based choices, and the receipts in market value.</p>
    <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
-  <div class="v4-photo">Portrait of Greg coming soon</div>
+  <div class="nx-photo">Portrait of Greg coming soon</div>
  </div>
- <div class="v4-in v4-facts">
-  <div class="v4-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
-  <div class="v4-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
-  <div class="v4-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
-  <div class="v4-fact"><b>Hands-on with AI</b><span>AI/ML at Airship, AdRoll.<br>CPO at BlueLightAI.<br>AI for teams’ day-to-day.</span></div>
+ <div class="nx-in nx-facts">
+  <div class="nx-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
+  <div class="nx-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
+  <div class="nx-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
+  <div class="nx-fact"><b>Hands-on with AI</b><span>AI/ML at Airship, AdRoll.<br>CPO at BlueLightAI.<br>AI for teams’ day-to-day.</span></div>
  </div>
- <div class="v4-in v5-logos">
-  <p class="v4-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
+ <div class="nx-in nx-logos">
+  <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
   <div class="v5-mq">
    <div class="v5-track">
@@ -1932,1150 +1550,36 @@ pre code a {
  </div>
 </section>
 
-<section
-  data-test="page-section"
-  
-  data-section-theme="dark-bold"
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--medium
-    
-    
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    dark-bold'
-  
-  data-section-id="67ee5a37a696465965e7effd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--medium&quot;,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--custom&quot;,
-                    &quot;customContentWidth&quot;: 63,
-                    &quot;sectionTheme&quot;: &quot;dark-bold&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;,
-                    &quot;generative&quot;: {
-                      &quot;type&quot;: &quot;gradient&quot;,
-                      &quot;seed&quot;: 0,
-                      &quot;count&quot;: 0,
-                      &quot;size&quot;: 0,
-                      &quot;speed&quot;: 0,
-                      &quot;startColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;lightAccent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;endColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;accent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;invertColors&quot;: false,
-                      &quot;noiseIntensity&quot;: 0,
-                      &quot;noiseScale&quot;: 0,
-                      &quot;distortionScaleX&quot;: 0,
-                      &quot;distortionScaleY&quot;: 0,
-                      &quot;distortionSpeed&quot;: 5,
-                      &quot;distortionIntensity&quot;: 50,
-                      &quot;lightIntensity&quot;: 0,
-                      &quot;lightX&quot;: 0,
-                      &quot;bevelRotation&quot;: 0,
-                      &quot;bevelSize&quot;: 0,
-                      &quot;bevelStrength&quot;: 0,
-                      &quot;complexity&quot;: 0,
-                      &quot;cutoff&quot;: 0,
-                      &quot;isBevelEnabled&quot;: false,
-                      &quot;isBlurEnabled&quot;: false,
-                      &quot;scale&quot;: 0,
-                      &quot;speedMorph&quot;: 0,
-                      &quot;speedTravel&quot;: 0,
-                      &quot;steps&quot;: 0,
-                      &quot;travelDirection&quot;: 0,
-                      &quot;gradientType&quot;: &quot;radial&quot;,
-                      &quot;noiseBias&quot;: -50,
-                      &quot;animateNoise&quot;: false,
-                      &quot;distortionComplexity&quot;: 8,
-                      &quot;distortionDirection&quot;: 270,
-                      &quot;distortionMorphSpeed&quot;: 25,
-                      &quot;distortionSeed&quot;: 50,
-                      &quot;distortionSmoothness&quot;: 100,
-                      &quot;linearGradientStartColorDistance&quot;: 0,
-                      &quot;linearGradientEndColorDistance&quot;: 0,
-                      &quot;linearGradientAngle&quot;: 0,
-                      &quot;linearGradientAngleMotion&quot;: 0,
-                      &quot;linearGradientRepeat&quot;: 0,
-                      &quot;radialGradientRadius&quot;: 70,
-                      &quot;radialGradientPositionX&quot;: 50,
-                      &quot;radialGradientPositionY&quot;: 50,
-                      &quot;radialGradientFollowCursor&quot;: true,
-                      &quot;radialGradientFollowSpeed&quot;: 100,
-                      &quot;imageScale&quot;: 0,
-                      &quot;imageCount&quot;: 0,
-                      &quot;patternEnabled&quot;: false,
-                      &quot;patternSize&quot;: 0,
-                      &quot;patternOffsetX&quot;: 0,
-                      &quot;patternOffsetY&quot;: 0,
-                      &quot;patternSpaceX&quot;: 0,
-                      &quot;patternSpaceY&quot;: 0,
-                      &quot;waveEnabled&quot;: false,
-                      &quot;waveSpeed&quot;: 0,
-                      &quot;waveComplexity&quot;: 0,
-                      &quot;waveDepth&quot;: 0,
-                      &quot;waveShadowDepth&quot;: 0,
-                      &quot;boxSize&quot;: 0.0,
-                      &quot;scaleX&quot;: 0,
-                      &quot;scaleY&quot;: 0,
-                      &quot;scaleZ&quot;: 0,
-                      &quot;isMorphEnabled&quot;: false,
-                      &quot;lightY&quot;: 0,
-                      &quot;lightZ&quot;: 0,
-                      &quot;noiseRange&quot;: 0,
-                      &quot;positionFactor&quot;: 0,
-                      &quot;scaleFactor&quot;: 0,
-                      &quot;colorFactor&quot;: 0,
-                      &quot;sizeVariance&quot;: 0,
-                      &quot;wobble&quot;: 0,
-                      &quot;morph&quot;: 0,
-                      &quot;scrollMovement&quot;: 0,
-                      &quot;patternScaleX&quot;: 0,
-                      &quot;patternScaleY&quot;: 0,
-                      &quot;patternPowerX&quot;: 0,
-                      &quot;patternPowerY&quot;: 0,
-                      &quot;patternAmount&quot;: 0,
-                      &quot;surfaceHeight&quot;: 0,
-                      &quot;colorStop1&quot;: 0,
-                      &quot;colorStop2&quot;: 0,
-                      &quot;colorStop3&quot;: 0,
-                      &quot;colorStop4&quot;: 0,
-                      &quot;gradientDistortionX&quot;: 0,
-                      &quot;gradientDistortionY&quot;: 0,
-                      &quot;curveX&quot;: 0,
-                      &quot;curveY&quot;: 0,
-                      &quot;curveFunnel&quot;: 0,
-                      &quot;fogIntensity&quot;: 0,
-                      &quot;repeat&quot;: 0,
-                      &quot;rotation&quot;: 0,
-                      &quot;rotationSpeed&quot;: 0,
-                      &quot;blur&quot;: 0,
-                      &quot;complexityY&quot;: 0,
-                      &quot;complexityZ&quot;: 0,
-                      &quot;amplitudeY&quot;: 0,
-                      &quot;amplitudeZ&quot;: 0,
-                      &quot;offset&quot;: 0,
-                      &quot;lightAngle&quot;: 0,
-                      &quot;alpha&quot;: 0
-                    }
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 2,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-       style="width: 100%;" 
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <ul class="v6-offers">
-   <li><a href="/offerings/#strategy"><span class="v6-ol"><span class="v6-pre">Continuous</span>Strategy &amp; Execution</span><span class="v6-oh">Winning Strategy, Operationalized</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#founders"><span class="v6-ol"><span class="v6-pre">Continuous</span>Founder Success</span><span class="v6-oh">A Cool Approach to the Hot Seat</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#leadership"><span class="v6-ol"><span class="v6-pre">Continuous</span>Product Leadership</span><span class="v6-oh">Taste Is Not Enough</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#career"><span class="v6-ol"><span class="v6-pre">Continuous</span>Career Jumpstart</span><span class="v6-oh">Ready for the Next Chair</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#incorruptible"><span class="v6-ol"><span class="v6-pre">Continuous</span>Incorruptible Corp</span><span class="v6-oh">Build a Company That Stays True</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+<!-- 3 THE OFFERINGS (teaser) -->
+<section class="nx-sec nx-dark" id="offerings">
+ <div class="nx-in">
+  <p class="nx-label">Offerings</p>
+  <ul class="nx-offers">
+   <li><a href="/offerings/#strategy"><span class="nx-ol"><span class="nx-pre">Continuous</span>Strategy &amp; Execution</span><span class="nx-oh">Winning Strategy, Operationalized</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#founders"><span class="nx-ol"><span class="nx-pre">Continuous</span>Founder Success</span><span class="nx-oh">A Cool Approach to the Hot Seat</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#leadership"><span class="nx-ol"><span class="nx-pre">Continuous</span>Product Leadership</span><span class="nx-oh">Taste Is Not Enough</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#career"><span class="nx-ol"><span class="nx-pre">Continuous</span>Career Jumpstart</span><span class="nx-oh">Ready for the Next Chair</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#incorruptible"><span class="nx-ol"><span class="nx-pre">Continuous</span>Incorruptible Corp</span><span class="nx-oh">Build a Company That Stays True</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
   </ul>
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-7efcda88c0d49e50d8c4"><div class="sqs-block-content">
-
-<div
-  class="sqs-block-button-container sqs-block-button-container--center"
-  data-animation-role="button"
-  data-alignment="center"
-  data-button-size="medium"
-  data-button-type="primary"
->
-  <a
-    href="https://cal.com/continuous-book/25min"
-    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
-    data-sqsp-button
-    
-  >
-    Let’s talk
-  </a>
-</div>
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
+ </div>
 </section>
 
-  
-  
-    
-    
-
-
-  
-  
-
-
-<section
-  data-test="page-section"
-  
-  data-section-theme=""
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      
-        section-height--custom
-      
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--left
-    vertical-alignment--middle
-    
-      
-    
-    
-    '
-  
-  data-section-id="67f78465e250867b290975b3"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--custom&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--left&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 30,
-                    &quot;sectionTheme&quot;: &quot;&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: null,
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-     style="min-height: 10vh;" 
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-          
-          
-          padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67f78465e250867b290975b3"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-7d6b09c663bca7a93d90"><div class="sqs-block-content"></div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-  
-    
-    
-
-
-  
-  
-
-  
-    
-    
-
-
-  
-  
-
-
-<section
-  data-test="page-section"
-  
-  data-section-theme=""
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      
-        section-height--custom
-      
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--left
-    vertical-alignment--middle
-    
-      
-    
-    
-    '
-  
-  data-section-id="67ee6ef4d4a30d2bf9de5be4"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--custom&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--left&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 30,
-                    &quot;sectionTheme&quot;: &quot;&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: null,
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-     style="min-height: 10vh;" 
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-          
-          
-          padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee6ef4d4a30d2bf9de5be4"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-3ac809d7596dd64c2b0f"><div class="sqs-block-content"></div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>  
-  
-
-
-
-
-
-
-
-    
-
-<section
-  data-test="page-section"
-  
-  data-section-theme=""
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      
-        section-height--custom
-      
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--left
-    vertical-alignment--middle
-    
-      
-    
-    
-    '
-  
-  data-section-id="67ee6ef4d4a30d2bf9de5be4"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--custom&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--left&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 30,
-                    &quot;sectionTheme&quot;: &quot;&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: null,
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-     style="min-height: 10vh;" 
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-          
-          
-          padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee6ef4d4a30d2bf9de5be4"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-3ac809d7596dd64c2b0f"><div class="sqs-block-content"><hr /></div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>  
-  
-
-
-
-
-  
-  
-
-  
-    
-    
-
-
-  
-  
-
-
-
-  
-    
-    
-
-
-  
-  
-
-
-  
-    
-    
-
-
-  
-  
-
-  
-    
-    
-
-
-  
-  
-
-
-<section class="start-band start-light" id="start">
- <div class="start-in">
-  <p class="start-label">How we start</p>
+<!-- 7 HOW WE START -->
+<section class="nx-sec nx-tint" id="start">
+ <div class="nx-in">
+  <p class="nx-label">How we start</p>
   <h2>No pitch deck, no pressure.</h2>
-  <p class="start-lead">Just an honest conversation about growing your business and your leadership.</p>
-  <div class="start-path">
-   <div><b>1 · Book</b>Pick a time that works for you.<a class="start-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
+  <p class="nx-lead">Just an honest conversation about growing your business and your leadership.</p>
+  <div class="nx-path">
+   <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
    <div><b>2 · Prepare</b>You’ll get a short page with a few questions to think through.</div>
    <div><b>3 · Talk</b>25 minutes on where you are, where you want to go, and what’s in the way.</div>
    <div><b>4 · Decide</b>If there’s a fit, I’ll send you a written proposal with clear options.</div>
   </div>
  </div>
 </section>
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="bright-inverse"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      
-        section-height--custom
-      
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    bright-inverse'
-  
-  data-section-id="67ee5a37a696465965e7f00b"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--custom&quot;,
-                    &quot;customSectionHeight&quot;: 0,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;bright-inverse&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-          
-          
-          padding-top: calc(0vmax / 10); padding-bottom: calc(0vmax / 10);
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee5a37a696465965e7f00a {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 0.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(21,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 0.0px;
-  column-gap: 0.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee5a37a696465965e7f00a {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee5a37a696465965e7f00a {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 0.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(27,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-909ab9fcdf938fd078ba {
-    grid-area: 3/2/22/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-      
-    }
-  }
-
-  .fe-block-909ab9fcdf938fd078ba .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-909ab9fcdf938fd078ba .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-909ab9fcdf938fd078ba {
-      grid-area: 5/2/27/26;
-      z-index: 1;
-
-      
-
-      
-    }
-
-    .fe-block-909ab9fcdf938fd078ba .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-909ab9fcdf938fd078ba .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-e0cf4587a1a344407f2e {
-    grid-area: 18/2/21/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-      
-    }
-  }
-
-  .fe-block-e0cf4587a1a344407f2e .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-e0cf4587a1a344407f2e .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-e0cf4587a1a344407f2e {
-      grid-area: 22/6/25/22;
-      z-index: 2;
-
-      
-
-      
-    }
-
-    .fe-block-e0cf4587a1a344407f2e .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-e0cf4587a1a344407f2e .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee5a37a696465965e7f00a"><div class="fe-block fe-block-909ab9fcdf938fd078ba"><div class="sqs-block html-block sqs-block-html sqs-background-enabled" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;&#125;" id="block-909ab9fcdf938fd078ba"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <pre style="text-align:center;"><code>take some action</code></pre><h2 style="text-align:center;white-space:pre-wrap;">Let<span class="ap">’</span>s grow your product, your business, and yourself.</h2><br>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-    <style>
-      #block-909ab9fcdf938fd078ba {
-        box-sizing: border-box;
-        height: 100%;
-        padding: 12% 12% 12% 12%;
-        border-radius: 20px 20px 20px 20px;
-
-        
-
-        
-          
-            
-            
-          
-        
-      }
-    </style>
-  
-
-
-
-</div></div></div><div class="fe-block fe-block-e0cf4587a1a344407f2e"><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-e0cf4587a1a344407f2e"><div class="sqs-block-content">
-
-<div
-  class="sqs-block-button-container sqs-block-button-container--center"
-  data-animation-role="button"
-  data-alignment="center"
-  data-button-size="medium"
-  data-button-type="primary"
->
-  <a
-    href="https://cal.com/continuous-book/25min"
-    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
-    data-sqsp-button
-    
-  >
-    Let’s talk
-  </a>
-</div>
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-  
-    
-    
-
-
-  
-  
-
-
-<section
-  data-test="page-section"
-  
-  data-section-theme=""
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      
-        section-height--custom
-      
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    '
-  
-  data-section-id="67ee84e3b86eeb2df12810ff"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--custom&quot;,
-                    &quot;customSectionHeight&quot;: 1,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-     style="min-height: 1vh;" 
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-          
-          
-          padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee84e39c30aa3497215511 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(2,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee84e39c30aa3497215511 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee84e39c30aa3497215511 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(2,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-</style><div class="fluid-engine fe-67ee84e39c30aa3497215511"></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-  
-    
-    
-
-
-  
-  
-
-  
-    
-    
-
-
-  
-  
-
-
-
-  
 </article>
+
 
 
           
@@ -3104,7 +1608,8 @@ pre code a {
         </div>
       </div>
     </div>
-    <nav class="v2-footer-nav" aria-label="Footer"><a href="/offerings/#strategy">Strategy &amp; Execution</a><a href="/offerings/#founders">Founder Success</a><a href="/offerings/#leadership">Product Leadership</a><a href="/offerings/#career">Career Jumpstart</a><a href="/offerings/#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav" aria-label="Footer"><a href="#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
+    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="/offerings/#strategy">Strategy &amp; Execution</a><a href="/offerings/#founders">Founder Success</a><a href="/offerings/#leadership">Product Leadership</a><a href="/offerings/#career">Career Jumpstart</a><a href="/offerings/#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
