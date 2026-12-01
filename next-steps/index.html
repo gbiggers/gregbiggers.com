@@ -48,59 +48,16 @@
   /* ===== Theme: colours ===== */
   /* forest unified, cream headlines, mint-gray labels, lime reserved for accents */
   :root:root { --darkAccent-hsl: 162, 58%, 13%; --white-hsl: 48, 30%, 97%; --black-hsl: 160, 40%, 16%; }
-  .dark-bold h1 { color: hsl(48, 38%, 94%); }
-  .dark-bold h4.v2-label { color: hsl(160, 20%, 72%) !important; }
-  .page-section.dark-bold .sqs-html-content hr { background-color: hsla(48, 38%, 94%, 0.18); }
-  .page-section.dark-bold p span span[style*="Roboto Mono"] { color: hsl(var(--accent-hsl)); }
 
   /* ===== Hero list ===== */
-  /* hero list sized to the viewport height so all five rows fit above the fold (desktop/tablet) */
-  @media (min-width: 768px) {
-    /* tighter top spacing (the header is fixed, so some clearance stays) */
-    .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: 4px !important; }
-    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.072), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
-    .page-section.dark-bold h4.v2-label { font-size: clamp(0.7rem, calc((100vh - var(--v2-hh, 8rem)) * 0.021), 1.5rem) !important; margin-top: clamp(0.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.015), 2rem) !important; margin-bottom: 0 !important; }
-    .page-section.dark-bold .sqs-html-content > h4.v2-label:first-child { margin-top: 0.75rem !important; }
-    .page-section.dark-bold h1 a { padding-bottom: 0.2em; }
-    .page-section.dark-bold .sqs-html-content hr { margin-top: clamp(0.25rem, 1vh, 1.25rem); margin-bottom: 0; }
-  }
 
   /* ===== Closing lines ===== */
-  /* closing lines: space above the first line (below the rule) matches the space below the button (the section's bottom padding) */
-  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 6.6vmax !important; }
-  @media (min-width: 1100px) { .page-section.dark-bold p[style*="padding-top: 1.5rem"] { max-width: 26em; margin-left: auto !important; margin-right: auto !important; text-wrap: balance; } }
-  .page-section.dark-bold p .v2-cc { display: block; margin: 0.1em 0 0; }
-  .page-section.dark-bold p .v2-from { display: block; }
-
-  /* closing lines: larger, scaling down on phones */
-  p[style*="font-size: 1.5rem"] { font-size: clamp(1.25rem, 3.2vw, 1.9rem) !important; line-height: 1.35; }
 
 
   /* ===== Pull quotes ===== */
-  /* pull-quotes */
-  .sqs-html-content p.v2-quote { font-family: 'Inknut Antiqua', serif; font-size: 1.3rem; line-height: 1.5; color: hsl(var(--darkAccent-hsl)); text-align: left; margin: 1.75rem 0 0 0 !important; padding: 0.15rem 0 0.6rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); text-indent: -0.45em; }
-  .sqs-html-content p.v2-quote + p { margin: 0 0 1.75em 0 !important; padding: 0 0 0.15rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); }
-  .sqs-html-content p.v2-quote:first-child { margin-top: 0 !important; }
-  .sqs-html-content p.v2-quote { text-wrap: balance; }
-  /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
-  @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
 
 
   /* ===== Pane layout ===== */
-  /* Sticky pane labels (desktop): the label column stays pinned under the header until the next pane arrives. */
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-row: 5 / -1 !important; align-self: start; position: sticky; top: calc(var(--v2-hh, 5rem) + 1.5rem); }
-  }
-
-  /* the first sub-heading in a pane body shouldn't add top space, so every pane's body starts at the same height */
-  .sqs-html-content > h4:first-child:not(.v2-label) { margin-top: 0 !important; }
-
-
-  /* tablets (768-1100px): give the body one more grid column, taken from the label column and the gap, so panels run shorter */
-  @media (min-width: 768px) and (max-width: 1100px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-column: 2 / 11 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-column: 12 / 26 !important; }
-  }
 
   /* ===== Headings ===== */
   /* balanced line breaks for headings, so phones don't strand a single word */
@@ -138,45 +95,6 @@
 .sqs-button-element--primary,
 .sqs-block-button-element {
   border-radius: 8px !important;
-}
-.sqs-block-button-element--medium.sqs-button-element--primary {
-  display: inline-block !important;
-  padding: 12px 24px !important;
-  text-decoration: none !important;
-  border: none !important;
-  cursor: pointer !important;
-  transition: all 0.3s ease !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
-}
-.sqs-block-button-container--center {
-  text-align: center !important;
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  width: 100% !important;
-}
-.sqs-block-button-container--center .sqs-block-button-element {
-  margin: 0 auto !important;
-  display: inline-block !important;
-  float: none !important;
-}
-
-/* "I help bold, ambitious builders..." section uses Squarespace's older
-   classic grid-12 layout instead of Fluid Engine (like every section below
-   it), so it never gets the page gutter Fluid Engine applies via its own
-   CSS grid template. Match that gutter directly using the same site-wide
-   variable Squarespace uses everywhere else.
-
-   Every classic grid-12 section has the same problem: .sqs-layout > .sqs-row
-   carries -17px side margins that only cancel out if the section has side
-   padding. Without it the row sticks out 17px past the right edge on
-   phones (iOS Safari then zooms the page out, leaving a white strip) and
-   the content sits flush against the left edge. So apply the gutter to all
-   of them, not just one section. */
-.sqs-layout.sqs-grid-12[data-type="page-section"] {
-  padding-left: var(--sqs-site-gutter);
-  padding-right: var(--sqs-site-gutter);
-  box-sizing: border-box;
 }
 
 /* The "CONTINUOUS|..." monospace section labels render a space at the
@@ -330,27 +248,10 @@ pre code a {
   .v2-footer-nav a { font-size: 1rem; }
   .v2-footer-bottom { flex-direction: column; align-items: flex-start; }
 }
-/* Stacked section label: CONTINUOUS on its own line above the label, with a bar down the left
-   (echoes the header lockup). Never wraps mid-label and never needs to shrink. */
-.v2-label { display: flex; flex-direction: column; border-left: 1px solid currentColor; padding-left: 0.6em; line-height: 1.25; }
-.v2-label-pre { font-weight: 400; opacity: 0.85; }
-/* In the dark green hero list, CONTINUOUS matches the bold weight of the label; the lighter treatment is for the sections below. */
-.dark-bold .v2-label-pre { font-weight: 700; opacity: 1; }
-/* On the green sections, "CONTINUOUS |" and the heading words share one line; if the heading is too long,
-   only the heading wraps, staying to the right of the pipe. */
-.dark-bold .v2-label { flex-direction: row; align-items: stretch; border-left: 0; padding-left: 0; }
-/* The divider is a rule, not a "|" character, so it spans both lines when the heading wraps. */
-.dark-bold .v2-label-pre { white-space: nowrap; flex: none; padding-right: 0.6em; border-right: 2px solid currentColor; }
-.dark-bold .v2-label-pre + span { padding-left: 0.6em; }
-/* Hero list: rules run the full content width and are one solid 2px line (colour set in the theme block), not the browser's default double stroke; the serif headlines are a little smaller (size 4 -> 3.4 on the site's heading scale). */
-.dark-bold h1 { --heading-1-size-value: 3.4; }
-.dark-bold .sqs-html-content hr { border: 0; }
 /* Hero headlines link to their sections: keep the lime, no underline until hover/focus. */
 /* The headline underline is a background line at the bottom of the link's box, not text-decoration, so it sits below the descenders (g, p, y) instead of cutting through them. */
-.dark-bold h1 a { color: inherit; text-decoration: none; display: inline-block; line-height: 1.15; padding-bottom: 0.32em; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0 2px; transition: background-size 0.15s ease; }
 .dark-bold h1 a:hover, .dark-bold h1 a:focus-visible { background-size: 100% 2px; }
 /* Hero labels link too: the <a> carries the label's row layout (name | section), inherits the white, underlines on hover/focus. */
-.dark-bold .v2-label > a { display: flex; flex-direction: row; align-items: stretch; color: inherit; text-decoration: none; }
 .dark-bold .v2-label > a:hover span:not(.v2-label-pre), .dark-bold .v2-label > a:focus-visible span:not(.v2-label-pre) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 /* Hamburger menu: keep the header dark green but make the link list white with dark green links,
    and show "Let's talk" as a compact dark green button with lime text. */
@@ -391,63 +292,17 @@ pre code a {
 .nx-in{max-width:1100px;margin:0 auto}
 .nx-narrow{max-width:760px}
 .nx-dark{background:var(--nx-green);color:rgba(255,255,255,.86)}
-.nx-tint{background:var(--nx-light)}
 .nx-label{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0 0 1rem;color:var(--nx-green)}
-.nx-dark .nx-label{color:#fff}
 .nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua Amp','Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
 .nx-dark h1,.nx-dark h2,.nx-dark h3{color:var(--nx-lime)}
 .nx h1{font-size:clamp(2.2rem,5vw,3.6rem)}
-.nx h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
-.nx h3{font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.6rem}
 .nx p{margin:0 0 1.1rem}
 .nx-lead{font-size:1.3rem;max-width:720px}
 .nx-btn{display:inline-block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem;padding:.9rem 1.5rem;border-radius:6px;background:var(--nx-lime);color:var(--nx-green)!important;text-decoration:none!important;margin:.5rem 1rem .5rem 0}
 .nx-btn.ghost{background:transparent;border:2px solid currentColor;color:inherit!important}
-.nx-dark .nx-btn.ghost{color:var(--nx-lime)!important}
 .nx-btn:hover{opacity:.88}
-.nx-grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
-.nx-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.nx-photo{box-sizing:border-box;aspect-ratio:1/1;max-height:340px;border-radius:8px;background:var(--nx-light);border:2px dashed var(--nx-green);display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green)}
-.nx-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:1.75rem}
-.nx-fact{border-top:6px solid var(--nx-lime);padding-top:1rem}
 @font-face{font-family:'Inknut Lining';font-style:normal;font-weight:600;size-adjust:110%;src:url(fonts/bitter-600-latin.woff2) format('woff2');unicode-range:U+0030-0039}
-.nx-fact b{display:block;font-family:'Inknut Lining','Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
-.nx-fact span{font-size:.95rem}
-.nx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.5rem 0}
-.nx-step{background:#fff;border-radius:8px;padding:2rem;border-top:6px solid var(--nx-green)}
-.nx-step .nx-label{margin:0;line-height:1.2;display:flex;white-space:nowrap}
-.nx-step .nx-n{flex:0 0 1.7rem}
-.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-style:italic;font-weight:500;text-transform:lowercase;font-size:.85rem;line-height:1.2;color:var(--nx-green);margin:0 0 .55rem 1.7rem;display:block}
 .nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
-.nx-card{border-top:6px solid var(--nx-lime);padding-top:1.25rem}
-.nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.5rem;font-style:italic}
-.nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:0;padding:1.25rem 0 .6rem;margin:2rem 0 .4rem;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat}
-.nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:0;border-left:0;margin:0 0 1rem;display:block}
-.nx-whofor{font-style:italic;font-weight:500;font-size:1.07rem;line-height:1.35;color:var(--nx-green);margin:1.5rem 0 0}
-.nx-split{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:center}
-.nx-split>div:first-child{grid-column:span 2}
-.nx-split .nx-quote{margin:0;padding-bottom:.6rem}
-.nx-split .nx-cite{margin:0}
-.nx-grid3>.nx-card{display:flex;flex-direction:column}
-.nx-grid3>.nx-card>p:not(.nx-quote){margin-bottom:.9rem}
-.nx-grid3>.nx-card h3{margin-bottom:.1rem;line-height:1.2}
-.nx-grid3>.nx-card{padding-top:1rem}
-#coaching.nx-sec{padding-top:4rem;padding-bottom:4rem}
-.nx-card .nx-quote{margin:auto 0 0;padding:1rem 0 .45rem;border-left:0;border-top:0;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-size:1.08rem}
-.nx-card .nx-cite{margin:0;padding-left:0;border-left:0}
-.nx-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.nx-quotes .nx-quote{margin:0;padding-bottom:.9rem}
-.nx-quotes .nx-cite{margin:0}
-.nx-dark .nx-quote{color:#fff}
-.nx-honest{background:var(--nx-green);color:#fff;padding:1.5rem 1.75rem 1.1rem;margin:2.5rem 0 2rem}
-.nx-honest p{color:#fff}
-.nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
-.nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
-.nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
-.nx-path{align-items:stretch}
-.nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
-.nx-path .nx-btn{margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
-.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
 .nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
 .nx-progress span{font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
 .nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
@@ -455,44 +310,12 @@ pre code a {
 .nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
 .nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
 .nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
-mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospace;font-size:.8em;padding:.1em .35em;border-radius:3px}
-.v5-tight { letter-spacing: -0.2em; }
-.v5-tight2 { letter-spacing: -0.04em; }
-.v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.v5-track { --k: 1.1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
 .v5-mq:hover .v5-track { animation-play-state: paused; }
 @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
-@media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
-.v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
-.v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
 .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
-/* logo widths tuned once for similar visual weight (rem) */
-.v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
-.v5-logo img[data-l="adroll"] { --w: 8.5rem; }
-.v5-logo img[data-l="airship"] { --w: 10.5rem; }
-.v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
-.v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
-.v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
-.v5-logo img[data-l="genomera"] { --w: 6.5rem; }
-.v5-logo img[data-l="apple"] { --w: 2.4rem; }
-.v5-logo img[data-l="pega"] { --w: 8.5rem; }
-.v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
-.v5-logo img[data-l="vantive"] { --w: 8rem; }
-.v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
-.v5-logo img[data-l="earmark"] { --w: 8.5rem; }
-.v5-logo img[data-l="badgelist"] { --w: 10rem; }
-@media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
-.nx-logos{margin-top:2rem}
-/* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
-#about.nx-sec{padding-top:2.5rem;padding-bottom:2.5rem}
-#about.nx-sec h2{font-size:clamp(1.7rem,2.9vw,2.2rem);margin-bottom:.9rem}
-#about .nx-grid2 p{font-size:1.02rem;line-height:1.55;margin-bottom:.9rem}
 /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
-@media (min-width:901px){#about .nx-in{max-width:1280px}#about .nx-grid2{grid-template-columns:2.4fr 1fr;gap:4rem}#about .nx-photo{justify-self:end;width:100%;max-width:min(300px,32vh)}#about.nx-sec h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}#about .nx-grid2 p{font-size:1.14rem;line-height:1.5}}
-@media (min-width:701px) and (max-width:900px){#about .nx-grid2{grid-template-columns:1.7fr 1fr;gap:2rem}#about .nx-photo{aspect-ratio:1/1;max-height:260px}#about .nx-facts{grid-template-columns:repeat(4,1fr);gap:1rem}#about .nx-fact b{font-size:1.05rem}#about .nx-fact span{font-size:.92rem}}
 
-@media (max-width:900px){.nx-split{grid-template-columns:1fr;gap:1.5rem}.nx-split>div:first-child{grid-column:auto}.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
-@media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+@media (max-width:900px){.nx-sec{padding:4rem 6vw}}
 </style>
 </head>
 
@@ -834,12 +657,6 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 
 
 <style>
-    @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        .header-blur-background {
-            
-            
-        }
-    }
 </style>
       <div
         class="header-border"
