@@ -156,6 +156,18 @@
   .start-band a.start-btn { display: inline-block; margin-top: auto; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
   .start-band a.start-btn { display: block; box-sizing: border-box; width: 100%; text-align: center; }
   .start-band a.start-btn:hover { opacity: 0.88; }
+  /* Offerings list (5 statements): stacked CONTINUOUS label with rule, headline, arrow; mirrors /tom/. */
+  .v6-offers { list-style: none; margin: 0 auto; padding: 0; max-width: 1100px; }
+  .v6-offers li { border-top: 1px solid hsla(48, 30%, 97%, 0.22); }
+  .v6-offers li:last-child { border-bottom: 1px solid hsla(48, 30%, 97%, 0.22); }
+  .v6-offers a { display: flex; align-items: center; gap: 1.5rem; padding: 1.25rem 0.25rem; color: inherit !important; text-decoration: none !important; background: none !important; }
+  .v6-ol { display: flex; flex-direction: column; border-left: 1px solid currentColor; padding-left: 0.6em; line-height: 1.25; flex: 0 0 15rem; font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: 1.05rem; word-spacing: -0.3em; color: hsl(160, 22%, 82%); }
+  .v6-pre { font-weight: 400; opacity: 0.85; }
+  .v6-oh { flex: 1; font-family: 'Inknut Antiqua', serif; font-weight: 600; font-size: clamp(1.25rem, 2.2vw, 1.7rem); line-height: 1.25; color: hsl(48, 38%, 94%); }
+  .v6-oa { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; font-size: 1.4rem; color: hsl(var(--accent-hsl)); transition: transform 0.15s; }
+  .v6-offers a:hover .v6-oa { transform: translateX(0.3rem); }
+  .v6-offers a:hover .v6-oh { text-decoration: underline; text-decoration-color: hsl(var(--accent-hsl)); text-underline-offset: 0.2em; }
+  @media (max-width: 760px) { .v6-offers a { flex-wrap: wrap; gap: 0.35rem 1rem; } .v6-ol { flex: 1 1 100%; } .v6-oh { flex: 1 1 0; } }
   .start-band.start-light { background: hsl(var(--lightAccent-hsl)); color: hsl(var(--darkAccent-hsl)); }
   .start-band.start-light p.start-label, .start-band.start-light h2 { color: hsl(var(--darkAccent-hsl)); }
   .start-band.start-light .start-path > div { background: #fff; border: 1px solid hsla(var(--darkAccent-hsl), 0.14); border-top: 3px solid hsl(var(--darkAccent-hsl)); box-shadow: 0 1px 2px hsla(var(--darkAccent-hsl), 0.06), 0 10px 22px -10px hsla(var(--darkAccent-hsl), 0.22); }
@@ -2129,20 +2141,13 @@ pre code a {
       <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="/offerings/#strategy"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="/offerings/#strategy">Winning Strategy, Operationalized</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="/offerings/#founders"><span class="v2-label-pre">Continuous</span><span>Founder Success</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="/offerings/#founders">A Cool Approach to the Hot Seat</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="/offerings/#leadership"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="/offerings/#leadership">Taste Is Not Enough</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="/offerings/#career"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="/offerings/#career">Ready for the Next Chair</a></h1>
-  <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="/offerings/#incorruptible"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corporations</span></a></h4>
-  <h1 style="text-align:left;white-space:pre-wrap;"><a href="/offerings/#incorruptible">Build a Company That Stays True</a></h1>
+  <ul class="v6-offers">
+   <li><a href="/offerings/#strategy"><span class="v6-ol"><span class="v6-pre">Continuous</span>Strategy &amp; Execution</span><span class="v6-oh">Winning Strategy, Operationalized</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#founders"><span class="v6-ol"><span class="v6-pre">Continuous</span>Founder Success</span><span class="v6-oh">A Cool Approach to the Hot Seat</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#leadership"><span class="v6-ol"><span class="v6-pre">Continuous</span>Product Leadership</span><span class="v6-oh">Taste Is Not Enough</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#career"><span class="v6-ol"><span class="v6-pre">Continuous</span>Career Jumpstart</span><span class="v6-oh">Ready for the Next Chair</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+   <li><a href="/offerings/#incorruptible"><span class="v6-ol"><span class="v6-pre">Continuous</span>Incorruptible Corp</span><span class="v6-oh">Build a Company That Stays True</span><span class="v6-oa" aria-hidden="true">→</span></a></li>
+  </ul>
 
 </div>
 
