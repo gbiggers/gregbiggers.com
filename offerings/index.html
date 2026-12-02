@@ -341,7 +341,7 @@ pre code a {
 .nx-list{margin:0 0 1.25rem;padding-left:1.25rem}.nx-list li{margin:0 0 .45rem;line-height:1.5}.nx-list li::marker{color:var(--nx-green)}
 /* flagship: sticky left column, stacked label, one-word-per-line headline */
 .nx-flagwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4.5rem;align-items:start}
-.nx-flagl{position:sticky;top:calc(var(--v2-hh,8rem) + 1.5rem)}
+@media (min-height:780px){.nx-flagl{position:sticky;top:calc(var(--v2-hh,8rem) + 1.5rem)}}
 .nx-stack{display:flex;flex-direction:column;border-left:1px solid currentColor;padding-left:.6em;line-height:1.25;font-size:1.05rem!important;margin-bottom:1.75rem}
 .nx-pre{font-weight:400;opacity:.85}
 @media (min-width:901px){.nx-stack{font-size:1.4rem!important}}
@@ -356,6 +356,9 @@ pre code a {
 .nx-flagr .nx-step{background:var(--nx-light)}
 .nx-flagr .nx-honest{margin:2rem 0 0}
 .nx-flagr .nx-step{padding-top:1.4rem;padding-bottom:1rem}
+.nx-fquote-l{margin:1.75rem 0 0;max-width:none}
+.nx-fquote-l p{font-size:1.05rem;line-height:1.45}
+@media (max-width:900px){.nx-fquote-l{margin:1.5rem 0 0}}
 @media (min-width:1100px){.nx-flagwrap{grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:3.5rem}.nx-flead,.nx-fquote{max-width:48rem}}
 @media (max-width:900px){.nx-flagwrap{grid-template-columns:1fr;gap:2rem}.nx-flagl{position:static}.nx-flagl .nx-whofor{max-width:none}}
 </style>
@@ -1376,11 +1379,11 @@ pre code a {
    <h2>Strategy&nbsp;&amp; Execution Intensives</h2>
    <p class="nx-whofor">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
    <a class="nx-btn nx-btn-dark" href="https://cal.com/continuous-book/25min">Let’s talk</a>
+   <blockquote class="nx-fquote nx-fquote-l"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><span class="nx-cite">Chief Revenue Officer</span></blockquote>
   </div>
   <div class="nx-flagr">
    <p class="nx-flead">Most companies and products don’t fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</p>
    <p class="nx-flead">Get the strategy right, then ship it.</p>
-   <blockquote class="nx-fquote"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><span class="nx-cite">Chief Revenue Officer</span></blockquote>
    <div class="nx-steps">
     <div class="nx-step"><p class="nx-label"><span class="nx-n">1 ·</span><span>Strategy Intensive</span></p><span class="nx-dur">About a quarter</span>
      <p>We interrogate the market until the answers are written down: where you will win, for whom, and why they’ll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
