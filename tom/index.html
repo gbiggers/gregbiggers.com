@@ -344,11 +344,34 @@ pre code a {
 #about.nx-sec h2{font-size:clamp(1.7rem,2.9vw,2.2rem);margin-bottom:.9rem}
 #about .nx-grid2 p{font-size:1.02rem;line-height:1.55;margin-bottom:.9rem}
 /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
-@media (min-width:901px){#about .nx-in{max-width:1280px}#about .nx-grid2{grid-template-columns:2.4fr 1fr;gap:4rem}#about .nx-photo{justify-self:end;width:100%;max-width:min(300px,32vh)}#about.nx-sec h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}#about .nx-grid2 p{font-size:1.14rem;line-height:1.5}}
+@media (min-width:901px){#about .nx-in{max-width:1280px}#about .nx-grid2{grid-template-columns:2.4fr 1fr;gap:4rem}#about .nx-photo{justify-self:end;width:100%;max-width:min(300px,32vh)}#about.nx-sec h2{font-size:clamp(1.7rem,2.8vw,2.2rem)}#about .nx-grid2 p{font-size:1.14rem;line-height:1.5}}
 @media (min-width:701px) and (max-width:900px){#about .nx-grid2{grid-template-columns:1.7fr 1fr;gap:2rem}#about .nx-photo{aspect-ratio:1/1;max-height:260px}#about .nx-facts{grid-template-columns:repeat(4,1fr);gap:1rem}#about .nx-fact b{font-size:1.05rem}#about .nx-fact span{font-size:.92rem}}
 
 @media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
 @media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+.nx-path>div{text-wrap:balance}
+.nx-lead{text-wrap:pretty}
+/* desktop type scale: a notch smaller */
+@media (min-width:901px){
+.nx{font-size:1rem}
+.nx h1{font-size:clamp(1.9rem,3.8vw,2.7rem)}
+.nx h2{font-size:clamp(1.6rem,2.6vw,2rem)}
+.nx-lead{font-size:1.1rem}
+.nx-sec{padding-top:3.5rem;padding-bottom:3.5rem}
+.nx-quote{font-size:1.05rem}
+.nx-fquote p{font-size:1.1rem}
+.nx-dark .nx-proof p{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+.nx-oh{font-size:clamp(1.15rem,1.8vw,1.35rem)}
+}
+/* proof quote in the hero */
+.nx-dark .nx-proof{margin:4rem 0 0;max-width:46rem;padding:1.4rem 1.75rem 1.3rem 1.5rem;border-left:5px solid var(--nx-lime);background:rgba(255,255,255,.06);border-radius:0 8px 8px 0}
+.nx-dark .nx-proof p{font-family:'Inknut Antiqua',serif;font-weight:600;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.45;color:hsl(48,38%,94%);margin:0 0 .5rem}
+.nx-dark .nx-proof cite{display:block;font-style:normal;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:hsl(160,22%,82%)}
+/* lead offer: three stages */
+.nx-path.nx-stages{grid-template-columns:repeat(3,1fr);margin:2rem 0 1.75rem}
+.nx-stages i{display:block;font-style:normal;font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;opacity:.75;margin-top:.25rem}
+.nx-also{margin-top:3.5rem!important}
+@media (max-width:900px){.nx-path.nx-stages{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header (root and /tom/): links share the top row with the lockup and the button. */
 @media only screen and (min-width: 1100px) {
@@ -1342,6 +1365,7 @@ pre code a {
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="#about">Why Greg</a><a class="nx-btn ghost" href="/tom/offerings/">Offerings</a></div>
+  <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
  </div>
 </section>
 
@@ -1351,16 +1375,16 @@ pre code a {
   <div>
    <p class="nx-label">Why Greg</p>
    <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
-   <p>I know the pressure: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Unexplained friction, breakthrough user growth, hard revenue-based choices, and the receipts in market value.</p>
-   <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
+   <p>I know the pressure: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, lived through breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
+   <p>Today I coach full-time. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
   <div class="nx-photo">Portrait of Greg coming soon</div>
  </div>
  <div class="nx-in nx-facts">
-  <div class="nx-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
-  <div class="nx-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
-  <div class="nx-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
-  <div class="nx-fact"><b>Hands-on with AI</b><span>AI/ML at Airship, AdRoll.<br>CPO at BlueLightAI.<br>AI for teams’ day-to-day.</span></div>
+  <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
+  <div class="nx-fact"><b>Three-time founder</b><span>Experts Exchange, Genomera and Akimbo.</span></div>
+  <div class="nx-fact"><b>Startup advisor</b><span>Earmark, BadgeList and many more under NDA.</span></div>
+  <div class="nx-fact"><b>Hands-on with AI</b><span>AI and ML at Airship and AdRoll. CPO at BlueLight AI.</span></div>
  </div>
  <div class="nx-in nx-logos">
   <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
@@ -1400,13 +1424,21 @@ pre code a {
  </div>
 </section>
 
-<!-- 3 THE OFFERINGS (teaser) -->
+<!-- 3 THE MAIN ENGAGEMENT + OTHERS -->
 <section class="nx-sec nx-dark" id="offerings">
  <div class="nx-in">
-  <p class="nx-label">Offerings</p>
+  <p class="nx-label">Continuous Strategy &amp; Execution</p>
+  <h2>Strategy &amp; Execution Intensives</h2>
+  <p class="nx-lead">Get the strategy right, then ship it.</p>
+  <div class="nx-path nx-stages">
+   <div><b>1 · Strategy Intensive</b><i>About a quarter</i>Where you win, for whom, and why they choose you, written down.</div>
+   <div><b>2 · Execution Intensive</b><i>One to two quarters</i>Every function aligned to deliver, with a cadence and metrics that keep everyone honest.</div>
+   <div><b>3 · Continuous Coaching</b><i>Ongoing</i>Keeps the execution relentless and the strategy current as markets move.</div>
+  </div>
+  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="/tom/offerings/#strategy">How the Intensive works</a></div>
+
+  <p class="nx-label nx-also">I also work with</p>
   <ul class="nx-offers">
-   <li><a href="/tom/offerings/#strategy"><span class="nx-ol"><span class="nx-pre">Continuous</span>Strategy &amp; Execution</span><span class="nx-oh">Winning Strategy, Operationalized</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/tom/offerings/#founders"><span class="nx-ol"><span class="nx-pre">Continuous</span>Founder Success</span><span class="nx-oh">A Cool Approach to the Hot Seat</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/tom/offerings/#leadership"><span class="nx-ol"><span class="nx-pre">Continuous</span>Product Leadership</span><span class="nx-oh">Taste Is Not Enough</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/tom/offerings/#career"><span class="nx-ol"><span class="nx-pre">Continuous</span>Career Jumpstart</span><span class="nx-oh">Ready for the Next Chair</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/tom/offerings/#incorruptible"><span class="nx-ol"><span class="nx-pre">Continuous</span>Incorruptible Corp</span><span class="nx-oh">Build a Company That Stays True</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
@@ -1459,7 +1491,7 @@ pre code a {
       </div>
     </div>
     <nav class="v2-footer-nav" aria-label="Footer"><a href="#about">Why Greg</a><a href="/tom/offerings/">Offerings</a><a href="#start">How we start</a></nav>
-    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="/tom/offerings/#strategy">Strategy &amp; Execution</a><a href="/tom/offerings/#founders">Founder Success</a><a href="/tom/offerings/#leadership">Product Leadership</a><a href="/tom/offerings/#career">Career Jumpstart</a><a href="/tom/offerings/#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="/tom/offerings/#strategy">Strategy &amp; Execution</a><a href="/tom/offerings/#leadership">Product Leadership</a><a href="/tom/offerings/#career">Career Jumpstart</a><a href="/tom/offerings/#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>

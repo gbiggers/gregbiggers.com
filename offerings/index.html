@@ -28,7 +28,7 @@
 
 <meta property="og:site_name" content="Greg Biggers"/>
 <meta property="og:title" content="Greg Biggers · Offerings"/>
-<meta property="og:url" content="https://gregbiggers.com/offerings/"/>
+<meta property="og:url" content="https://gregbiggers.com"/>
 <meta property="og:type" content="website"/>
 <meta itemprop="name" content="Greg Biggers · Coaching Winning Product Strategy and Execution"/>
 <meta itemprop="url" content="https://gregbiggers.com"/>
@@ -47,247 +47,20 @@
   /* ===== Theme: colours ===== */
   /* forest unified, cream headlines, mint-gray labels, lime reserved for accents */
   :root:root { --darkAccent-hsl: 162, 58%, 13%; --white-hsl: 48, 30%, 97%; --black-hsl: 160, 40%, 16%; }
-  .dark-bold h1 { color: hsl(48, 38%, 94%); }
-  .dark-bold h4.v2-label { color: hsl(160, 20%, 72%) !important; }
-  .page-section.dark-bold .sqs-html-content hr { background-color: hsla(48, 38%, 94%, 0.18); }
-  .page-section.dark-bold p span span[style*="Roboto Mono"] { color: hsl(var(--accent-hsl)); }
 
   /* ===== Hero list ===== */
-  /* hero list sized to the viewport height so all five rows fit above the fold (desktop/tablet) */
-  @media (min-width: 768px) {
-    /* tighter top spacing (the header is fixed, so some clearance stays) */
-    .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: 4px !important; }
-    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.066), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
-    .page-section.dark-bold h4.v2-label { font-size: clamp(0.7rem, calc((100vh - var(--v2-hh, 8rem)) * 0.021), 1.5rem) !important; margin-top: clamp(0.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.015), 2rem) !important; margin-bottom: 0 !important; }
-    .page-section.dark-bold .sqs-html-content > h4.v2-label:first-child { margin-top: 0.75rem !important; }
-    .page-section.dark-bold h1 a { padding-bottom: 0.2em; }
-    .page-section.dark-bold .sqs-html-content hr { margin-top: clamp(0.25rem, 1vh, 1.25rem); margin-bottom: 0; }
-  }
 
   /* ===== Closing lines ===== */
-  /* closing lines: space above the first line (below the rule) matches the space below the button (the section's bottom padding) */
-  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 6.6vmax !important; }
-  @media (min-width: 1100px) { .page-section.dark-bold p[style*="padding-top: 1.5rem"] { max-width: 26em; margin-left: auto !important; margin-right: auto !important; text-wrap: balance; } }
-  .page-section.dark-bold p .v2-cc { display: block; margin: 0.1em 0 0; }
-  .page-section.dark-bold p .v2-from { display: block; }
-
-  /* closing lines: larger, scaling down on phones */
-  p[style*="font-size: 1.5rem"] { font-size: clamp(1.25rem, 3.2vw, 1.9rem) !important; line-height: 1.35; }
 
 
   /* ===== Pull quotes ===== */
-  /* pull-quotes */
-  .sqs-html-content p.v2-quote { font-family: 'Inknut Antiqua', serif; font-size: 1.3rem; line-height: 1.5; color: hsl(var(--darkAccent-hsl)); text-align: left; margin: 1.75rem 0 0 0 !important; padding: 0.15rem 0 0.6rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); text-indent: -0.45em; }
-  .sqs-html-content p.v2-quote + p { margin: 0 0 1.75em 0 !important; padding: 0 0 0.15rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); }
-  .sqs-html-content p.v2-quote:first-child { margin-top: 0 !important; }
-  .sqs-html-content p.v2-quote { text-wrap: balance; }
-  /* body copy: avoid one-word last lines (quotes and situation lines already use balance) */
-  .sqs-html-content p:not(.v2-quote):not(.who-for), .sqs-html-content li { text-wrap: pretty; }
-  /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
-  @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
-  /* phones: tighten the gap between an offer headline and its situation line */
-  @media (max-width: 767px) { .sqs-html-content h2:has(+ p.who-for) { margin-bottom: 0.6rem !important; } .sqs-html-content p.who-for { margin-top: 0 !important; padding-bottom: 1.1rem; } }
 
-
-  /* hero list: forest-green breathing room above the first headline (it now follows the Why Greg pane); headings shrink slightly on desktop to keep the list on one screen */
-  @media (min-width: 768px) { .page-section[data-section-id="67ee5a37a696465965e7effd"]:not(:has(.v5-top)) > .content-wrapper { padding-top: clamp(1.75rem, 5vh, 3.25rem) !important; } }
-  @media (min-width: 901px) { .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.057), 3.4rem) !important; } }
-  /* tighten the stack of empty space between the hero list and the first offer (hero tail + two divider rows) */
-  @media (min-width: 768px) {
-    .page-section[data-section-id="67ee5a37a696465965e7effd"]:not(:has(.v5-top)) { margin-bottom: -3.5rem; }
-    .page-section[data-section-id="67f78465e250867b290975b3"], .page-section[data-section-id="67ee6ef4d4a30d2bf9de5be4"] { margin-top: -1.5rem; margin-bottom: -1.5rem; }
-  }
 
   /* ===== Pane layout ===== */
-  /* Sticky pane labels (desktop): the label column stays pinned under the header until the next pane arrives. */
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-row: 5 / -1 !important; align-self: start; position: sticky; top: calc(var(--v2-hh, 5rem) + 1.5rem); }
-  }
-
-  /* the first sub-heading in a pane body shouldn't add top space, so every pane's body starts at the same height */
-  .sqs-html-content > h4:first-child:not(.v2-label) { margin-top: 0 !important; }
-  /* desktop: the pane label's top edge lines up with the top of the pane body (it then pins when scrolling) */
-  @media (min-width: 768px) { .sqs-block-content > h4.v2-label:first-child:not(:has(a)) { margin-top: 0 !important; } }
-
-
-  /* tablets (768-1100px): give the body one more grid column, taken from the label column and the gap, so panels run shorter */
-  @media (min-width: 768px) and (max-width: 1100px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-column: 2 / 11 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-column: 12 / 26 !important; }
-  }
 
   /* ===== Headings ===== */
   /* balanced line breaks for headings, so phones don't strand a single word */
   h1, h2 { text-wrap: balance; }
-
-  /* Strategy & Execution pane: three step cards (from Tom's draft) */
-  .sqs-html-content .step-card { background: hsl(var(--lightAccent-hsl)); border-top: 6px solid hsl(var(--darkAccent-hsl)); border-radius: 8px; padding: 1.4rem 1.75rem 0.4rem; margin: 1.25rem 0; }
-  .sqs-html-content .step-card p { margin: 0 0 1rem; }
-  .sqs-html-content .step-card .step-head { display: flex; flex-direction: column; align-items: flex-start; row-gap: 0; margin: 0 0 0.55rem; }
-  .sqs-html-content .step-card p.step-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.95rem; line-height: 1.2; margin: 0; color: hsl(var(--darkAccent-hsl)); display: flex; white-space: nowrap; }
-  .sqs-html-content .step-card p.step-label .step-n { flex: 0 0 1.7rem; }
-  .sqs-html-content .step-card p.step-dur { font-family: 'Roboto Mono', monospace; font-style: italic; font-weight: 500; text-transform: lowercase; word-spacing: -0.3em; font-size: 0.85rem; line-height: 1.2; margin: 0 0 0 1.7rem; color: hsl(var(--darkAccent-hsl)); }
-  @media (max-width: 480px) { .sqs-html-content .step-card { padding-left: 1.25rem; padding-right: 1.25rem; } }
-  .sqs-html-content .step-honest { background: hsl(var(--darkAccent-hsl)); color: hsl(var(--white-hsl)); padding: 1.5rem 1.75rem 0.6rem; margin: 2.5rem 0 0; border-radius: 0; }
-  .sqs-html-content .step-honest p { margin: 0 0 0.9rem; color: hsl(var(--white-hsl)); }
-  .sqs-html-content .step-honest p.step-honest-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; margin: 0 0 0.6rem; color: hsl(var(--accent-hsl)); display: flex; align-items: center; gap: 0.75rem; }
-  .sqs-html-content .step-honest p.step-honest-label::before { content: ''; width: 2rem; height: 6px; background: hsl(var(--accent-hsl)); }
-  /* ===== Who it's for ===== */
-  .sqs-html-content a.offer-btn { display: inline-block; margin-top: 1.4rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; line-height: 1.2; padding: 0.75rem 1.2rem; border-radius: 6px; background: hsl(var(--darkAccent-hsl)); color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
-  .sqs-html-content a.offer-btn:hover { opacity: 0.88; }
-  /* offer panes (desktop/tablet): pull the label and body up under the top rule (they started 3 grid rows below it) */
-  @media (min-width: 768px) {
-    .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(14, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 3/2/9/10 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 3/11/15/26 !important; }
-    /* Headlines: one word per line ("Strategy &" stays together), sized so the longest word fits the narrower left column. */
-    .fe-block-67ee7183fce371d01d81e4c1 h2 { width: min-content; max-width: 100%; font-size: clamp(1.5rem, 3.9vw, 3.2rem) !important; line-height: 1.12; }
-    .fe-block-67ee71839b13b5d7c08e1c32 p { max-width: 42rem; }
-  }
-  .sqs-html-content p.who-for { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.07rem; font-weight: 500; font-style: italic; line-height: 1.35; letter-spacing: 0.012em; text-wrap: balance; font-kerning: normal; text-rendering: optimizeLegibility; color: hsl(var(--darkAccent-hsl)); margin: 1.5rem 0 0; text-align: left; white-space: normal; }
-
-  /* ===== How we start ===== */
-  .start-band { background: hsl(var(--darkAccent-hsl)); color: hsla(48, 30%, 97%, 0.86); padding: 5.5rem 6vw; scroll-margin-top: calc(var(--v2-hh, 8rem) + 1.5rem); }
-  .start-in { max-width: 1100px; margin: 0 auto; }
-  .start-band p.start-label { font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 1.14rem; margin: 0 0 1rem; color: hsl(160, 20%, 72%); }
-  .start-band h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(48, 38%, 94%); }
-  .start-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0 0; }
-  .start-path { align-items: stretch; }
-  .start-path > div { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; box-sizing: border-box; background: hsla(48, 30%, 97%, 0.03); border: 1px solid hsla(48, 30%, 97%, 0.1); border-top: 3px solid hsl(var(--accent-hsl)); border-radius: 10px; padding: 1.1rem 1.25rem 1.25rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
-  .start-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0; }
-  .start-band p.start-lead { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.3rem; max-width: 720px; margin: 0; }
-  .start-band a.start-btn { display: inline-block; margin-top: auto; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; padding: 0.7rem 1.1rem; border-radius: 6px; background: hsl(var(--accent-hsl)); color: hsl(var(--darkAccent-hsl)) !important; text-decoration: none !important; }
-  .start-band a.start-btn { display: block; box-sizing: border-box; width: 100%; text-align: center; }
-  .start-band a.start-btn:hover { opacity: 0.88; }
-  @media (max-width: 900px) { .start-band { padding: 4rem 6vw; } .start-path { grid-template-columns: 1fr 1fr; } }
-
-  /* V4 hybrid: sections borrowed from Tom's draft */
-  #about.v4-sec { scroll-margin-top: calc(var(--v2-hh, 8rem) - 1px); }
-  .v4-sec { padding: 5.5rem 6vw; scroll-margin-top: calc(var(--v2-hh, 8rem) + 1.5rem); color: hsl(var(--black-hsl)); }
-  .v4-in { max-width: 1100px; margin: 0 auto; }
-  .v4-tint { background: hsl(var(--lightAccent-hsl)); }
-  .v4-dark { background: hsl(var(--darkAccent-hsl)); color: hsla(48, 30%, 97%, 0.86); }
-  .v4-sec p.v4-label, .sqs-html-content .v4-honest p.v4-honest-label { font-family: 'Roboto Mono', monospace; letter-spacing: 0.02em; word-spacing: -0.3em; }
-  .v4-sec .v4-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 1rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-dark .v4-label { color: hsl(160, 20%, 72%); }
-  .v4-sec h2 { font-family: 'Inknut Antiqua', serif; font-weight: 600; line-height: 1.25; font-size: clamp(1.8rem, 3.6vw, 2.7rem); margin: 0 0 1.25rem; text-wrap: balance; color: hsl(var(--darkAccent-hsl)); }
-  .v4-dark h2 { color: hsl(48, 38%, 94%); }
-  .v4-sec p { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.1rem; }
-  .v4-grid2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
-  .v4-photo { box-sizing: border-box; aspect-ratio: 1 / 1; max-height: 340px; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
-  .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
-  @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
-  .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
-  .v4-fact span { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1rem; line-height: 1.45; display: block; }
-  .v4-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0; }
-  .v4-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
-  .v4-path b { display: block; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.02em; color: hsl(var(--accent-hsl)); margin-bottom: 0.5rem; }
-  .v4-sec p.v4-lead { font-size: clamp(1.2rem, 2.2vw, 1.5rem); margin-bottom: 0; }
-  mark.v4-todo { background: #fff3a6; color: #5a4a00; font-family: 'Roboto Mono', monospace; font-size: 0.8em; padding: 0.1em 0.35em; border-radius: 3px; word-spacing: -0.3em; }
-  .sqs-html-content p.v4-dur { font-family: 'Roboto Mono', monospace; font-style: italic; font-weight: 500; text-transform: lowercase; word-spacing: -0.3em; font-size: 0.85rem; line-height: 1.2; margin: 0 0 0.55rem; color: hsl(var(--darkAccent-hsl)); }
-  .sqs-html-content h4:has(+ p.v4-dur) { line-height: 1.2; margin-bottom: 0 !important; }
-  .sqs-html-content .v4-honest { background: hsl(var(--lightAccent-hsl)); border-left: 6px solid hsl(var(--darkAccent-hsl)); padding: 1.1rem 1.4rem 0.3rem; margin: 2rem 0 0; }
-  .sqs-html-content .v4-honest p.v4-honest-label { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 0.5rem; }
-  @media (max-width: 900px) { .v4-sec { padding: 4rem 6vw; } .v4-grid2 { grid-template-columns: 1fr; gap: 2rem; } .v4-photo { aspect-ratio: 3 / 2; } .v4-facts, .v4-path { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 520px) { .v4-facts, .v4-path { grid-template-columns: 1fr; } }
-
-  /* V5: the intro heading and the three closing lines share one pane, laid out like the offer panes (heading left, body right) */
-  .page-section.dark-bold h2.v5-lead { text-align: center; color: hsl(48, 38%, 94%); text-wrap: balance; margin: 0 auto; padding-top: 6.6vmax; max-width: 20em; }
-  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 1.75rem !important; }
-  @media (min-width: 768px) {
-    .page-section.dark-bold section:has(> h2.v5-lead) { display: grid; grid-template-columns: 10fr 12fr; column-gap: 8%; align-items: start; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > hr { grid-column: 1 / -1; }
-    .page-section.dark-bold h2.v5-lead { text-align: left; margin: 0; max-width: none; grid-column: 1; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > p[style*="padding-top: 1.5rem"] { grid-column: 2; text-align: left !important; max-width: none; margin: 0 !important; padding-top: 6.6vmax !important; padding-bottom: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem) !important; }
-  }
-
-    /* V5: closing pane moved to the top of the hero and sized to fill the first screen; the hero list follows below the fold */
-  .page-section.dark-bold section.v5-top { box-sizing: border-box; min-height: calc(100svh - var(--v2-hh, 8rem) - 0.25rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
-  .page-section.dark-bold section.v5-top h2.v5-lead { padding-top: 0; }
-  .page-section.dark-bold section.v5-top.v5-top.v5-top > p[style*="padding-top: 1.5rem"] { padding-top: 0 !important; }
-  .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 2rem; text-align: left; }
-  .v5-cta a.v5-ghost { display: inline-block; margin-left: 1rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.95rem; padding: 0.85rem 1.4rem; border: 2px solid hsl(var(--accent-hsl)); border-radius: 6px; color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
-  .v5-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}
-  .v5-cta a.v5-ghost{margin-left:0}
-  .v5-cta>a{box-sizing:border-box;min-width:12.5rem;min-height:3.2rem;display:inline-flex;align-items:center;justify-content:center;text-align:center;margin:0;font-size:.95rem;line-height:1.2;padding:.85rem 1.4rem;border-width:2px;border-style:solid;border-radius:6px}
-  .v5-cta>a.sqs-block-button-element{border-color:transparent}
-  .v5-cta a.v5-ghost:hover { opacity: 0.88; }
-  @media (min-width: 768px) {
-    .page-section.dark-bold section.v5-top > h2.v5-lead { grid-row: 1 / span 2; }
-    .page-section.dark-bold section.v5-top > p { grid-column: 2; grid-row: 1; padding-bottom: 0 !important; }
-    .page-section.dark-bold section.v5-top > .v5-cta { grid-column: 2; grid-row: 2; }
-  }
-  /* top pane: same stacked, left-aligned layout as /tom/ (headline, intro, buttons) */
-  .page-section.dark-bold section.v5-top { display: flex !important; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 1100px; margin-left: auto; margin-right: auto; text-align: left; }
-  .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; color: hsl(var(--accent-hsl)); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.25; margin: 0 0 1.25rem; max-width: none; }
-  .page-section.dark-bold section.v5-top.v5-top > p { text-align: left !important; font-family: Inter, 'Helvetica Neue', Arial, sans-serif !important; font-size: 1.3rem !important; line-height: 1.6; max-width: 720px !important; margin: 0 !important; padding: 0 !important; }
-  .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 1.75rem; }
-  @media (max-width: 767px) { .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; } .page-section.dark-bold section.v5-top > p { text-align: left !important; } }
-  /* original centered button block now duplicated inside the pane */
-  #block-7efcda88c0d49e50d8c4 { display: none !important; }
-
-    /* scroll cue at the bottom of the lead pane */
-  .page-section.dark-bold section.v5-top { position: relative; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll { position: absolute; left: 50%; top: calc(100svh - var(--v2-hh, 8rem) - 5.25rem); transform: translateX(-50%); font-family: 'Roboto Mono', monospace; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(160, 20%, 72%); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll { color: hsl(var(--accent-hsl)); font-size: 1.75rem; line-height: 1; animation: v5-bob 1.8s ease-in-out infinite; }
-  /* lead pane: arrow sits at the pane's bottom edge and the forest-green section ends right below it (no dead space) */
-  .page-section.dark-bold section.v5-top > a.v5-scroll { top: auto !important; bottom: 0.9rem; }
-  .page-section.dark-bold:has(section.v5-top) > .content-wrapper { padding-bottom: 0 !important; }
-  .page-section.dark-bold:has(section.v5-top) .sqs-block.html-block { padding-bottom: 0 !important; }
-  .page-section.dark-bold section.v5-top > a.v5-scroll:hover { color: hsl(var(--accent-hsl)); }
-  @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
-  @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
-  /* V5: logo wall (stub) */
-  .v5-logos { margin-top: clamp(1rem, 2.2vh, 2rem); }
-  /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
-  #about.v4-sec { padding-top: clamp(2rem, 5vh, 3rem); padding-bottom: clamp(1rem, 3.2vh, 2.5rem); }
-  #about .v4-facts { margin-top: clamp(1rem, 2.2vh, 1.75rem); }
-  #about .v4-fact span { line-height: 1.38; }
-  #about .v4-photo { max-height: min(340px, 34vh); }
-  #about.v4-sec h2 { font-size: clamp(1.7rem, 2.9vw, 2.2rem); margin-bottom: 0.9rem; }
-  #about.v4-sec .v4-grid2 p { font-size: 1rem; line-height: 1.5; margin-bottom: 0.8rem; }
-  /* iPad portrait: the hero list wraps more, so scale it down a bit more */
-  @media (min-width: 768px) and (max-width: 900px) { .page-section.dark-bold h1 { font-size: clamp(1.3rem, calc((100vh - var(--v2-hh, 8rem)) * 0.05), 3rem) !important; } .page-section.dark-bold h4.v2-label { font-size: clamp(0.65rem, calc((100vh - var(--v2-hh, 8rem)) * 0.018), 1.2rem) !important; } }
-  /* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
-  @media (min-width: 901px) {
-    #about .v4-in { max-width: 1280px; }
-    #about .v4-grid2 { grid-template-columns: 2.4fr 1fr; gap: 4rem; }
-    #about .v4-photo { justify-self: end; width: 100%; max-width: min(300px, 32vh); }
-    #about.v4-sec h2 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); }
-    #about.v4-sec .v4-grid2 p { font-size: 1.14rem; line-height: 1.5; }
-  }
-  /* closing 'take some action' pane: shorter rows so it isn't mostly empty space (desktop/tablet) */
-  @media (min-width: 768px) { .page-section .fe-67ee5a37a696465965e7f00a { --row-height-scaling-factor: 0.0155 !important; } }
-  /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
-  @media (min-width: 701px) and (max-width: 900px) { #about .v4-grid2 { grid-template-columns: 1.7fr 1fr; gap: 2rem; } #about .v4-photo { aspect-ratio: 1 / 1; max-height: 260px; } #about .v4-facts { grid-template-columns: repeat(4, 1fr); gap: 1rem; } #about .v4-fact b { font-size: 1.05rem; } #about .v4-fact span { font-size: 0.92rem; } }
-  .v5-logos .v4-label { margin-bottom: 0.4rem; }
-  .v5-tight { letter-spacing: -0.2em; }
-  .v5-tight2 { letter-spacing: -0.04em; }
-  .v5-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-  .v5-track { --k: 1; display: flex; align-items: center; gap: 3.5rem; width: max-content; animation: v5-mq 70s linear infinite; }
-  .v5-mq:hover .v5-track { animation-play-state: paused; }
-  @keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
-  @media (prefers-reduced-motion: reduce) { .v5-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 2rem 2.4rem; --k: 1; } .v5-track .v5-logo.v5-dup { display: none; } .v5-mq { -webkit-mask-image: none; mask-image: none; } }
-  .v5-logo { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
-  .v5-logo img { width: calc(var(--w, 8rem) * var(--k)); max-width: 44vw; height: auto; filter: url(#v5-forest); opacity: 0.92; transition: opacity 0.2s; }
-  .v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
-  /* logo widths tuned once for similar visual weight (rem) */
-  .v5-logo img[data-l="bluelight-ai"] { --w: 9.5rem; }
-  .v5-logo img[data-l="adroll"] { --w: 8.5rem; }
-  .v5-logo img[data-l="airship"] { --w: 10.5rem; }
-  .v5-logo img[data-l="akimbo"] { --w: 8.5rem; }
-  .v5-logo img[data-l="general-assembly"] { --w: 7.5rem; }
-  .v5-logo img[data-l="senselabs"] { --w: 9.5rem; }
-  .v5-logo img[data-l="genomera"] { --w: 6.5rem; }
-  .v5-logo img[data-l="apple"] { --w: 2.4rem; }
-  .v5-logo img[data-l="pega"] { --w: 8.5rem; }
-  .v5-logo img[data-l="oracle-responsys"] { --w: 6.8rem; }
-  .v5-logo img[data-l="vantive"] { --w: 8rem; }
-  .v5-logo img[data-l="experts-exchange"] { --w: 7rem; }
-  .v5-logo img[data-l="earmark"] { --w: 8.5rem; }
-  .v5-logo img[data-l="badgelist"] { --w: 10rem; }
-  @media (max-width: 600px) { .v5-track { --k: 0.85; gap: 2.5rem; } }
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -312,45 +85,6 @@
 .sqs-button-element--primary,
 .sqs-block-button-element {
   border-radius: 8px !important;
-}
-.sqs-block-button-element--medium.sqs-button-element--primary {
-  display: inline-block !important;
-  padding: 12px 24px !important;
-  text-decoration: none !important;
-  border: none !important;
-  cursor: pointer !important;
-  transition: all 0.3s ease !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
-}
-.sqs-block-button-container--center {
-  text-align: center !important;
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  width: 100% !important;
-}
-.sqs-block-button-container--center .sqs-block-button-element {
-  margin: 0 auto !important;
-  display: inline-block !important;
-  float: none !important;
-}
-
-/* "I help bold, ambitious builders..." section uses Squarespace's older
-   classic grid-12 layout instead of Fluid Engine (like every section below
-   it), so it never gets the page gutter Fluid Engine applies via its own
-   CSS grid template. Match that gutter directly using the same site-wide
-   variable Squarespace uses everywhere else.
-
-   Every classic grid-12 section has the same problem: .sqs-layout > .sqs-row
-   carries -17px side margins that only cancel out if the section has side
-   padding. Without it the row sticks out 17px past the right edge on
-   phones (iOS Safari then zooms the page out, leaving a white strip) and
-   the content sits flush against the left edge. So apply the gutter to all
-   of them, not just one section. */
-.sqs-layout.sqs-grid-12[data-type="page-section"] {
-  padding-left: var(--sqs-site-gutter);
-  padding-right: var(--sqs-site-gutter);
-  box-sizing: border-box;
 }
 
 /* The "CONTINUOUS|..." monospace section labels render a space at the
@@ -397,9 +131,8 @@ pre code a {
     text-align: left;
     border-top: 1px solid rgba(255,255,255,0.25);
   }
-  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; }
   .header-display-desktop .header-nav-item:not(:first-child):not(.header-actions-action--cart) { margin-left: 0; }
-  .header-display-desktop .header-nav-list { column-gap: 0.75rem; }
+  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; column-gap: 0.75rem; }
   .header-display-desktop .header-nav-item { font-size: clamp(0.66rem, 1.35vw, 1rem); letter-spacing: 0.01em; white-space: nowrap; }
   .header-display-desktop .header-nav-item a {
     padding: 0.35rem 0;
@@ -493,39 +226,20 @@ pre code a {
 @media only screen and (pointer: coarse) and (max-width: 1024px), screen and (max-width: 799px) {
   .v2-footer { padding: 2rem 6vw 1.75rem; }
   .v2-foot-lockup { display: none; }
-  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); }
   .v2-foot-lockup-phone .v2-sub { display: flex; flex-direction: column; margin-left: 0.3em; font-family: 'Roboto Mono', monospace; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.15; }
   .v2-foot-lockup-phone .v2-sub i { font-style: normal; margin-right: 0.45em; }
   .v2-footer-inner { display: flex; flex-direction: column; }
   .v2-footer-top { display: contents; }
-  .v2-foot-lockup-phone { order: 1; }
+  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); order: 1; }
   .v2-footer-nav { order: 2; flex-direction: column; gap: 0.4rem; }
   .v2-footer-actions { order: 3; margin-top: 1.5rem; }
-  .v2-footer-bottom { order: 4; }
   .v2-footer-nav a { font-size: 1rem; }
-  .v2-footer-bottom { flex-direction: column; align-items: flex-start; }
+  .v2-footer-bottom { order: 4; flex-direction: column; align-items: flex-start; }
 }
-/* Stacked section label: CONTINUOUS on its own line above the label, with a bar down the left
-   (echoes the header lockup). Never wraps mid-label and never needs to shrink. */
-.v2-label { display: flex; flex-direction: column; border-left: 1px solid currentColor; padding-left: 0.6em; line-height: 1.25; }
-.v2-label-pre { font-weight: 400; opacity: 0.85; }
-/* In the dark green hero list, CONTINUOUS matches the bold weight of the label; the lighter treatment is for the sections below. */
-.dark-bold .v2-label-pre { font-weight: 700; opacity: 1; }
-/* On the green sections, "CONTINUOUS |" and the heading words share one line; if the heading is too long,
-   only the heading wraps, staying to the right of the pipe. */
-.dark-bold .v2-label { flex-direction: row; align-items: stretch; border-left: 0; padding-left: 0; }
-/* The divider is a rule, not a "|" character, so it spans both lines when the heading wraps. */
-.dark-bold .v2-label-pre { white-space: nowrap; flex: none; padding-right: 0.6em; border-right: 2px solid currentColor; }
-.dark-bold .v2-label-pre + span { padding-left: 0.6em; }
-/* Hero list: rules run the full content width and are one solid 2px line (colour set in the theme block), not the browser's default double stroke; the serif headlines are a little smaller (size 4 -> 3.4 on the site's heading scale). */
-.dark-bold h1 { --heading-1-size-value: 3.4; }
-.dark-bold .sqs-html-content hr { border: 0; }
 /* Hero headlines link to their sections: keep the lime, no underline until hover/focus. */
 /* The headline underline is a background line at the bottom of the link's box, not text-decoration, so it sits below the descenders (g, p, y) instead of cutting through them. */
-.dark-bold h1 a { color: inherit; text-decoration: none; display: inline-block; line-height: 1.15; padding-bottom: 0.32em; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0 2px; transition: background-size 0.15s ease; }
 .dark-bold h1 a:hover, .dark-bold h1 a:focus-visible { background-size: 100% 2px; }
 /* Hero labels link too: the <a> carries the label's row layout (name | section), inherits the white, underlines on hover/focus. */
-.dark-bold .v2-label > a { display: flex; flex-direction: row; align-items: stretch; color: inherit; text-decoration: none; }
 .dark-bold .v2-label > a:hover span:not(.v2-label-pre), .dark-bold .v2-label > a:focus-visible span:not(.v2-label-pre) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 /* Hamburger menu: keep the header dark green but make the link list white with dark green links,
    and show "Let's talk" as a compact dark green button with lime text. */
@@ -557,22 +271,108 @@ pre code a {
   word-spacing: 0;
 }
 </style>
-<style>.page-section.dark-bold section.v5-top.off-intro{min-height:0!important;padding:1.5rem 0 2.5rem!important}</style>
-<style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
-<style>/* First offer pane sits right under the intro: no rule and no extra gap above the label. */
-#strategy .fe-block-67ee7183c4fe6ff84abefba0 { display: none !important; }
-#strategy .content-wrapper { padding-top: clamp(1.5rem, 3.5vw, 2.75rem) !important; }
-@media (min-width: 768px) {
-  #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(12, minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto)) !important; }
-  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/7/10 !important; }
-  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 1/11/13/26 !important; }
+
+<style id="nx-draft">
+:root{--nx-green:hsl(var(--darkAccent-hsl));--nx-lime:hsl(var(--accent-hsl));--nx-light:hsl(var(--lightAccent-hsl));--nx-ink:#111;}
+.nx{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:rgba(17,17,17,.82);font-size:1.15rem;line-height:1.65}
+.nx *{box-sizing:border-box}
+.nx-sec,.nx-card{scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem)}.nx-sec{padding:5.5rem 6vw}
+.nx-in{max-width:1100px;margin:0 auto}
+.nx-narrow{max-width:760px}
+.nx-dark{background:var(--nx-green);color:rgba(255,255,255,.86)}
+.nx-tint{background:var(--nx-light)}
+.nx-label{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0 0 1rem;color:var(--nx-green)}
+.nx-dark .nx-label{color:#fff}
+.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua Amp','Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
+.nx-dark h1,.nx-dark h2,.nx-dark h3{color:var(--nx-lime)}
+.nx h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.nx h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+.nx h3{font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.6rem}
+.nx p{margin:0 0 1.1rem}
+.nx-lead{font-size:1.3rem;max-width:720px}
+.nx-btn{display:inline-block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem;padding:.9rem 1.5rem;border-radius:6px;background:var(--nx-lime);color:var(--nx-green)!important;text-decoration:none!important;margin:.5rem 1rem .5rem 0}
+.nx-btn.ghost{background:transparent;border:2px solid currentColor;color:inherit!important}
+.nx-btn:hover{opacity:.88}.nx-offers a:hover .nx-oa{transform:translateX(.3rem)}.nx-offers a:hover .nx-oh{text-decoration:underline;text-underline-offset:.2em}
+.nx-grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+.nx-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+@font-face{font-family:'Inknut Lining';font-style:normal;font-weight:600;size-adjust:110%;src:url(fonts/bitter-600-latin.woff2) format('woff2');unicode-range:U+0030-0039}
+.nx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.5rem 0}
+.nx-step{background:#fff;border-radius:8px;padding:2rem;border-top:6px solid var(--nx-green)}
+.nx-step .nx-label{margin:0;line-height:1.2;display:flex;white-space:nowrap}
+.nx-step .nx-n{flex:0 0 1.7rem}
+.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-style:italic;font-weight:500;text-transform:lowercase;font-size:.85rem;line-height:1.2;color:var(--nx-green);margin:0 0 .55rem 1.7rem;display:block}
+.nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
+.nx-card{border-top:6px solid var(--nx-lime);padding-top:1.25rem}
+.nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.5rem;font-style:italic}
+.nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:0;padding:1.25rem 0 .6rem;margin:2rem 0 .4rem;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat}
+.nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:0;border-left:0;margin:0 0 1rem;display:block}
+.nx-whofor{font-style:italic;font-weight:500;font-size:1.07rem;line-height:1.35;color:var(--nx-green);margin:1.5rem 0 0}
+.nx-split{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:center}
+.nx-split>div:first-child{grid-column:span 2}
+.nx-split .nx-quote{margin:0;padding-bottom:.6rem}
+.nx-split .nx-cite{margin:0}
+.nx-grid3>.nx-card>p:not(.nx-quote){margin-bottom:.9rem}
+.nx-grid3>.nx-card h3{margin-bottom:.1rem;line-height:1.2}
+.nx-grid3>.nx-card{ display: flex; flex-direction: column; padding-top: 1rem; }
+#coaching.nx-sec{padding-top:4rem;padding-bottom:4rem}
+.nx-card .nx-quote{margin:auto 0 0;padding:1rem 0 .45rem;border-left:0;border-top:0;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-size:1.08rem}
+.nx-card .nx-cite{margin:0;padding-left:0;border-left:0}
+.nx-honest{background:var(--nx-green);color:#fff;padding:1.5rem 1.75rem 1.1rem;margin:2.5rem 0 2rem}
+.nx-honest p{color:#fff}
+.nx-honest .nx-label{color:var(--nx-lime);display:flex;align-items:center;gap:.75rem}
+.nx-honest .nx-label::before{content:'';width:2rem;height:6px;background:var(--nx-lime)}
+.nx-path{ display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; margin: 2.5rem 0; align-items: stretch; }
+.nx-path>div{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-top:6px solid var(--nx-lime);border-radius:10px;padding:1.1rem 1.25rem 1.25rem}
+.nx-path .nx-btn{display:block;box-sizing:border-box;width:100%;text-align:center;margin:auto 0 0;font-size:.85rem;padding:.7rem 1.1rem}
+.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:0}
+.v5-mq:hover .v5-track { animation-play-state: paused; }
+@keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
+.v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
+/* section labels match the 'Why Greg' label size (desktop) */
+@media (min-width:901px){.nx-in:not(.nx-logos)>.nx-label,.nx-split>div>.nx-label{font-size:1.14rem}}
+/* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
+
+@media (max-width:900px){.nx-split{grid-template-columns:1fr;gap:1.5rem}.nx-split>div:first-child{grid-column:auto}.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}}
+@media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+.nx-path>div{text-wrap:balance}
+/* desktop type scale: a notch smaller */
+@media (min-width:901px){
+.nx{font-size:1rem}
+.nx h1{font-size:clamp(1.9rem,3.8vw,2.7rem)}
+.nx h2{font-size:clamp(1.6rem,2.6vw,2rem)}
+.nx-lead{font-size:1.1rem}
+.nx-sec{padding-top:3.5rem;padding-bottom:3.5rem}
+.nx-quote{font-size:1.05rem}
+.nx-fquote p{font-size:1.1rem}
+.nx-dark .nx-proof p{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+.nx-oh{font-size:clamp(1.15rem,1.8vw,1.35rem)}
 }
-@media (max-width: 767px) {
-  #strategy .fe-67ee7183394e07153b84874f { grid-template-rows: repeat(26, minmax(24px, auto)) !important; }
-  #strategy .fe-block-67ee7183fce371d01d81e4c1 { grid-area: 1/2/5/10 !important; }
-  #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 5/2/27/10 !important; }
-}
+/* fuller coaching blocks */
+@media (min-width:901px){.nx-grid2.nx-eq{grid-template-columns:1fr 1fr}}
+.nx-pain{font-style:italic;font-weight:500;color:var(--nx-green);margin:.9rem 0 .9rem}
+.nx-with{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-green);margin:1.1rem 0 .4rem!important}
+.nx-list{margin:0 0 1.25rem;padding-left:1.25rem}.nx-list li{margin:0 0 .45rem;line-height:1.5}.nx-list li::marker{color:var(--nx-green)}
+/* flagship: sticky left column, stacked label, one-word-per-line headline */
+.nx-flagwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4.5rem;align-items:start}
+@media (min-height:780px){.nx-flagl{position:sticky;top:calc(var(--v2-hh,8rem) + 1.5rem)}}
+.nx-stack{display:flex;flex-direction:column;border-left:1px solid currentColor;padding-left:.6em;line-height:1.25;font-size:1.05rem!important;margin-bottom:1.75rem}
+.nx-pre{font-weight:400;opacity:.85}
+@media (min-width:901px){.nx-stack{font-size:1.15rem!important}}
+.nx-flagr .nx-step p:last-child{margin-bottom:0}
+.nx-flagl h2{width:min-content;max-width:100%;font-size:clamp(1.7rem,2.8vw,2.2rem);line-height:1.12}
+.nx-flagl .nx-whofor{max-width:17rem;margin:1.75rem 0 1.5rem}
+.nx-btn-dark{background:var(--nx-green);color:var(--nx-lime)!important;margin-left:0}
+.nx-flead{font-weight:600;font-size:1.2rem;line-height:1.55;color:hsla(var(--darkAccent-hsl),.72);margin:0 0 1rem;max-width:42rem}
+.nx-fquote{margin:2rem 0 0;padding:.2rem 0 .2rem 1.25rem;border-left:5px solid var(--nx-lime);max-width:42rem}
+.nx-fquote p{font-family:'Inknut Antiqua',serif;font-weight:600;font-size:1.3rem;line-height:1.45;color:var(--nx-green);margin:0 0 .5rem}
+.nx-flagr .nx-steps{grid-template-columns:1fr;gap:1.25rem;margin:2rem 0}
+.nx-flagr .nx-step{background:var(--nx-light)}
+.nx-flagr .nx-honest{margin:2rem 0 0}
+.nx-flagr .nx-step{padding-top:1.4rem;padding-bottom:1rem}
+@media (min-width:1100px){.nx-flagwrap{grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:3.5rem}.nx-flead,.nx-fquote{max-width:48rem}}
+@media (max-width:900px){.nx-flagwrap{grid-template-columns:1fr;gap:2rem}.nx-flagl{position:static}.nx-flagl .nx-whofor{max-width:none}}
 </style>
+<style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
 </head>
 
   <body
@@ -913,12 +713,6 @@ pre code a {
 
 
 <style>
-    @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        .header-blur-background {
-            
-            
-        }
-    }
 </style>
       <div
         class="header-border"
@@ -1028,17 +822,6 @@ pre code a {
         
       >
         Strategy &amp; Execution
-      </a>
-    </div>
-  
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#founders"
-        data-animation-role="header-element"
-        
-      >
-        Founder Success
       </a>
     </div>
   
@@ -1509,16 +1292,6 @@ pre code a {
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#founders"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Founder Success
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
                 href="#leadership"
                 
               >
@@ -1596,1938 +1369,94 @@ pre code a {
 
 
           
-<article class="sections" id="sections" data-page-sections="67ee5a37a696465965e7effa">
-  
-  
-    
-    
 
+<article class="sections nx" id="sections">
 
-  
-  
-
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="dark-bold"
-  class='page-section 
-    
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--medium
-    
-    
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    dark-bold'
-  
-  data-section-id="67ee5a37a696465965e7effd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--medium&quot;,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--custom&quot;,
-                    &quot;customContentWidth&quot;: 63,
-                    &quot;sectionTheme&quot;: &quot;dark-bold&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;,
-                    &quot;generative&quot;: {
-                      &quot;type&quot;: &quot;gradient&quot;,
-                      &quot;seed&quot;: 0,
-                      &quot;count&quot;: 0,
-                      &quot;size&quot;: 0,
-                      &quot;speed&quot;: 0,
-                      &quot;startColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;lightAccent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;endColor&quot;: {
-                        &quot;type&quot;: &quot;SITE_PALETTE_COLOR&quot;,
-                        &quot;sitePaletteColor&quot;: {
-                          &quot;id&quot;: &quot;accent&quot;,
-                          &quot;alpha&quot;: 1.0
-                        }
-                      },
-                      &quot;invertColors&quot;: false,
-                      &quot;noiseIntensity&quot;: 0,
-                      &quot;noiseScale&quot;: 0,
-                      &quot;distortionScaleX&quot;: 0,
-                      &quot;distortionScaleY&quot;: 0,
-                      &quot;distortionSpeed&quot;: 5,
-                      &quot;distortionIntensity&quot;: 50,
-                      &quot;lightIntensity&quot;: 0,
-                      &quot;lightX&quot;: 0,
-                      &quot;bevelRotation&quot;: 0,
-                      &quot;bevelSize&quot;: 0,
-                      &quot;bevelStrength&quot;: 0,
-                      &quot;complexity&quot;: 0,
-                      &quot;cutoff&quot;: 0,
-                      &quot;isBevelEnabled&quot;: false,
-                      &quot;isBlurEnabled&quot;: false,
-                      &quot;scale&quot;: 0,
-                      &quot;speedMorph&quot;: 0,
-                      &quot;speedTravel&quot;: 0,
-                      &quot;steps&quot;: 0,
-                      &quot;travelDirection&quot;: 0,
-                      &quot;gradientType&quot;: &quot;radial&quot;,
-                      &quot;noiseBias&quot;: -50,
-                      &quot;animateNoise&quot;: false,
-                      &quot;distortionComplexity&quot;: 8,
-                      &quot;distortionDirection&quot;: 270,
-                      &quot;distortionMorphSpeed&quot;: 25,
-                      &quot;distortionSeed&quot;: 50,
-                      &quot;distortionSmoothness&quot;: 100,
-                      &quot;linearGradientStartColorDistance&quot;: 0,
-                      &quot;linearGradientEndColorDistance&quot;: 0,
-                      &quot;linearGradientAngle&quot;: 0,
-                      &quot;linearGradientAngleMotion&quot;: 0,
-                      &quot;linearGradientRepeat&quot;: 0,
-                      &quot;radialGradientRadius&quot;: 70,
-                      &quot;radialGradientPositionX&quot;: 50,
-                      &quot;radialGradientPositionY&quot;: 50,
-                      &quot;radialGradientFollowCursor&quot;: true,
-                      &quot;radialGradientFollowSpeed&quot;: 100,
-                      &quot;imageScale&quot;: 0,
-                      &quot;imageCount&quot;: 0,
-                      &quot;patternEnabled&quot;: false,
-                      &quot;patternSize&quot;: 0,
-                      &quot;patternOffsetX&quot;: 0,
-                      &quot;patternOffsetY&quot;: 0,
-                      &quot;patternSpaceX&quot;: 0,
-                      &quot;patternSpaceY&quot;: 0,
-                      &quot;waveEnabled&quot;: false,
-                      &quot;waveSpeed&quot;: 0,
-                      &quot;waveComplexity&quot;: 0,
-                      &quot;waveDepth&quot;: 0,
-                      &quot;waveShadowDepth&quot;: 0,
-                      &quot;boxSize&quot;: 0.0,
-                      &quot;scaleX&quot;: 0,
-                      &quot;scaleY&quot;: 0,
-                      &quot;scaleZ&quot;: 0,
-                      &quot;isMorphEnabled&quot;: false,
-                      &quot;lightY&quot;: 0,
-                      &quot;lightZ&quot;: 0,
-                      &quot;noiseRange&quot;: 0,
-                      &quot;positionFactor&quot;: 0,
-                      &quot;scaleFactor&quot;: 0,
-                      &quot;colorFactor&quot;: 0,
-                      &quot;sizeVariance&quot;: 0,
-                      &quot;wobble&quot;: 0,
-                      &quot;morph&quot;: 0,
-                      &quot;scrollMovement&quot;: 0,
-                      &quot;patternScaleX&quot;: 0,
-                      &quot;patternScaleY&quot;: 0,
-                      &quot;patternPowerX&quot;: 0,
-                      &quot;patternPowerY&quot;: 0,
-                      &quot;patternAmount&quot;: 0,
-                      &quot;surfaceHeight&quot;: 0,
-                      &quot;colorStop1&quot;: 0,
-                      &quot;colorStop2&quot;: 0,
-                      &quot;colorStop3&quot;: 0,
-                      &quot;colorStop4&quot;: 0,
-                      &quot;gradientDistortionX&quot;: 0,
-                      &quot;gradientDistortionY&quot;: 0,
-                      &quot;curveX&quot;: 0,
-                      &quot;curveY&quot;: 0,
-                      &quot;curveFunnel&quot;: 0,
-                      &quot;fogIntensity&quot;: 0,
-                      &quot;repeat&quot;: 0,
-                      &quot;rotation&quot;: 0,
-                      &quot;rotationSpeed&quot;: 0,
-                      &quot;blur&quot;: 0,
-                      &quot;complexityY&quot;: 0,
-                      &quot;complexityZ&quot;: 0,
-                      &quot;amplitudeY&quot;: 0,
-                      &quot;amplitudeZ&quot;: 0,
-                      &quot;offset&quot;: 0,
-                      &quot;lightAngle&quot;: 0,
-                      &quot;alpha&quot;: 0
-                    }
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 2,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  
-   
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-       style="width: 100%;" 
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div class="sqs-layout sqs-grid-12 columns-12" data-type="page-section" id="page-section-67ee5a37a696465965e7effd"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-c522a388e616a4bb95b2"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-
-<section class="v5-top off-intro">
-  <h2 class="v5-lead">Where we can work together.</h2>
-
-<p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;">Which one fits where you are right now? Every engagement starts with the same short conversation.</p>
-</section>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div><div class="sqs-block button-block sqs-block-button" data-block-type="53" data-sqsp-block="button" id="block-7efcda88c0d49e50d8c4"><div class="sqs-block-content">
-
-<div
-  class="sqs-block-button-container sqs-block-button-container--center"
-  data-animation-role="button"
-  data-alignment="center"
-  data-button-size="medium"
-  data-button-type="primary"
->
-  <a
-    href="https://cal.com/continuous-book/25min"
-    class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
-    data-sqsp-button
-    
-  >
-    Let’s talk
-  </a>
-</div>
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
+<!-- 1 INTRO -->
+<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:4.5rem">
+ <div class="nx-in">
+  <h1>Where we can work together.</h1>
+  <p class="nx-lead">Which one fits where you are right now? Every engagement starts with the same short conversation.</p>
+ </div>
 </section>
 
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="strategy"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
+<!-- 3 STRATEGY & EXECUTION -->
+<section class="nx-sec nx-flag" id="strategy">
+ <span id="founders"></span>
+ <div class="nx-in nx-flagwrap">
+  <div class="nx-flagl">
+   <p class="nx-label nx-stack"><span class="nx-pre">Continuous</span>Strategy &amp; Execution</p>
+   <h2>Strategy&nbsp;&amp; Execution Intensives</h2>
+   <p class="nx-whofor">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
+   <a class="nx-btn nx-btn-dark" href="https://cal.com/continuous-book/25min">Let’s talk</a>
   </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Strategy&nbsp;&amp; Execution Intensives</h2>
-  <p class="who-for">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Most companies don’t fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</strong></p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Get the strategy right, then ship it.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Chief Revenue Officer</p>
-  <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">1 ·</span><span>Strategy Intensive</span></p><p class="step-dur">About a quarter</p></div>
-    <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">We interrogate the market until the answers are written down: where you will win, for whom, and why they’ll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
-  <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">2 ·</span><span>Execution Intensive</span></p><p class="step-dur">One to two quarters</p></div>
-    <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Strategy only pays off when it ships. We align your functions around it: go-to-market, product sequencing, pricing rollout, messaging, sales enablement, onboarding, and the operating cadence and metrics that keep everyone honest.</p></div>
-  <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">3 ·</span><span>Continuous Coaching</span></p><p class="step-dur">Ongoing</p></div>
-    <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the strategy current and the execution relentless.</p></div>
-  <div class="step-honest"><p class="step-honest-label">Honest expectations</p><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You’ll see evidence that it’s working well before that.</p></div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
+  <div class="nx-flagr">
+   <p class="nx-flead">Most companies and products don’t fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</p>
+   <p class="nx-flead">Get the strategy right, then ship it.</p>
+   <div class="nx-steps">
+    <div class="nx-step"><p class="nx-label"><span class="nx-n">1 ·</span><span>Strategy Intensive</span></p><span class="nx-dur">About a quarter</span>
+     <p>We interrogate the market until the answers are written down: where you will win, for whom, and why they’ll choose you. Markets and segments, problems to solve, ideal customer profile, competitive advantage, pricing, sales and distribution.</p></div>
+    <div class="nx-step"><p class="nx-label"><span class="nx-n">2 ·</span><span>Execution Intensive</span></p><span class="nx-dur">One to two quarters</span>
+     <p>Strategy only pays off when it ships. We align your functions around it: go-to-market, product sequencing, pricing rollout, messaging, sales enablement, onboarding, and the operating cadence and metrics that keep everyone honest.</p></div>
+    <div class="nx-step"><p class="nx-label"><span class="nx-n">3 ·</span><span>Continuous Coaching</span></p><span class="nx-dur">Ongoing</span>
+     <p>Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the execution relentless and the strategy current.</p></div>
+   </div>
+   <div class="nx-honest"><p class="nx-label" style="margin-bottom:.4rem">Honest expectations</p><p style="margin:0">For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You’ll see evidence that it’s working well before that.</p></div>
+   <blockquote class="nx-fquote"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><span class="nx-cite">Chief Revenue Officer</span></blockquote>
   </div>
-  
+ </div>
 </section>
 
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="founders"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
+<!-- 4 ONGOING COACHING -->
+<section class="nx-sec nx-tint" id="coaching">
+ <div class="nx-in">
+  <p class="nx-label">Ongoing coaching</p>
+  <h2>Coaching for where you are right now</h2>
+  <p class="nx-lead">Not every challenge needs a full Intensive. These are ongoing one-on-one engagements: a fortnightly deep call, with texts in between, focused on whatever is holding you back.</p>
+  <div class="nx-grid2 nx-eq" style="margin-top:1.75rem">
+   <div class="nx-card" id="leadership"><h3>Product Leadership</h3><span class="nx-tag">Taste is not enough</span>
+    <p class="nx-pain">Your team ships, but it’s not moving the numbers. And AI is making every call harder.</p>
+    <p class="nx-with">Together, we work on:</p>
+    <ul class="nx-list"><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul>
+    <p class="nx-quote">“Greg helps us collaborate with executive stakeholders better than anyone I<span class="ap">’</span>ve seen.”</p><span class="nx-cite">Founder, VP Engineering</span></div>
+   <div class="nx-card" id="career"><h3>Career Jumpstart</h3><span class="nx-tag">Ready for the next chair</span>
+    <p class="nx-pain">You’re a senior PM, EM, or director who can see the next chair, but not yet how to earn it.</p>
+    <p class="nx-with">Together, we work on:</p>
+    <ul class="nx-list"><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul>
+    <p class="nx-quote">“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p><span class="nx-cite">VP Product</span></div>
   </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Founder Success</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Founder Success Coaching</h2>
-  <p class="who-for">You’re carrying the company, the board, and a hundred urgent decisions. And there’s no one you can think out loud with.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Founders don’t need more advice—they need a partner who has sat in their chair. A cool approach to the hot seat.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VC Coach</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Ongoing coaching for founders from Seed to Series C: a fortnightly deep call, with texts in between, focused on whatever is holding the company back.</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Together, we work on things like:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Product-Market Fit: who has the most pressing need, why they buy, and how to find more of them</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Scaling: growing repeatable sales and distribution motions</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Opening the founder bottleneck: decision making, velocity, and growing who owns what</p></li>
-  </ul>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Time to reset the strategy? We add an Intensive.</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
+ </div>
 </section>
 
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="leadership"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Product Leadership Coaching</h2>
-  <p class="who-for">Your team ships, but it’s not moving the numbers. And AI is making every call harder.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-<p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Taste is not enough—in the age of AI, the difference is judgment.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“Greg helps us collaborate with executive stakeholders better than anyone I<span class="ap">’</span>ve seen.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Founder, VP Engineering</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">AI can make building faster and options endless. Taste can help us get attractiveness and desirability right. But deciding what to ship, what to stop, and what will actually move customer and business outcomes requires judgment honed by experience. Clarity, speed, and new kinds of collaboration between Product, Design, and Engineering are the currency of results.</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Moving from outputs to outcomes is the supporting work. Starting with the executives, and quickly proving it with pilot teams, I coach product leaders and lead growth-stage companies through the transformation to the product operating model. For most product leaders, we work on:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">The fundamentals: Judgment, Clarity, and Speed</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">New ways of collaborating with Design and Engineering</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Outputs to outcomes: changing how the organization measures success</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Leading the transformation: pilot teams first</p></li>
-  </ul>
-  <h4 style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;margin:2rem 0 0.5rem;">Interim / Fractional Chief Product Officer</h4>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Need product leadership without another full-time executive? I can help on a fractional or interim basis: try a CPO before you commit, cover a gap while yours is out, or add strategic oversight without the disruption of a new hire.</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
+<!-- 5 INCORRUPTIBLE -->
+<section class="nx-sec" id="incorruptible">
+ <div class="nx-in nx-narrow">
+  <p class="nx-label">Incorruptible</p>
+  <h2>Building a company that stays true</h2>
+  <p class="nx-pain">You’re building something you believe in, and you want to be sure no investor, successor, or exit can hollow it out.</p>
+  <p>The Eric Ries book, <em>Incorruptible</em>, has started a real conversation about how companies can protect their mission. Eric is an old friend, and his ideas match how I’ve always thought about building companies. We now have insights and patterns applicable to any venture. If you want to make mission-lock part of your foundation, let’s talk about what that looks like for you.</p>
+  <p class="nx-with">For most companies, that includes:</p>
+  <ul class="nx-list"><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul>
+  <a class="nx-btn ghost" href="https://cal.com/continuous-book/25min" style="color:var(--nx-green)!important">Start the conversation</a>
+ </div>
 </section>
 
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="career"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Product Career Jumpstart</h2>
-  <p class="who-for">You’re a senior PM, EM, or director who can see the next chair, but not yet how to earn it.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>The jump to VP or Chief is a different job—not a bigger version of the old one. Are you ready for the next chair?</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VP Product</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Product Career Jumpstart is for senior PMs, EMs, and directors preparing for VP or CXO: how to lead leaders, own strategy, and earn the room. High-value topics covered usually (tailored to the coachee) include:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Leading through other leaders, not around them</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Owning product strategy, not just the roadmap</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Partnering with the CEO, the board, and peers in sales, marketing, and engineering</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Positioning yourself for the next role</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Your first 90 days in the new role</p></li>
-  </ul>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">You know you have more leadership potential—you just need help unlocking it.</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="incorruptible"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corp</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Incorruptible Corporate Governance</h2>
-  <p class="who-for">You’re building something you believe in, and you want to be sure no investor, successor, or exit can hollow it out.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Everyone wants a company that stays true to its mission—few build the structures that make it last.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“I taught people how to build something worth <span style="white-space: nowrap;">protecting—but</span> not how to protect it.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;word-spacing:-0.4em;">—Eric Ries, <em>Incorruptible</em></p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Enthusiasm for the Eric Ries book, <em>Incorruptible</em>, is widespread and growing. We harness that enthusiasm and guide it into execution.</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Together we design the governance and corporate structures that fit your mission and your business. For most companies, that includes:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Mission-Lock: The purpose of the endeavor, and codifying the mission</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Spiritual Holding Company: The heart of the constellation</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</p></li>
-  </ul>
-  <p class="v2-quote" style="white-space: pre-wrap;">“Do only what you have to do. But do all of it.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Todd Park</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-<section class="start-band" id="start">
- <div class="start-in">
-  <p class="start-label">How we start</p>
+<!-- 7 HOW WE START -->
+<section class="nx-sec nx-dark" id="start">
+ <div class="nx-in">
+  <p class="nx-label">How we start</p>
   <h2>No pitch deck, no pressure.</h2>
-  <p class="start-lead">Just an honest conversation about growing your business and your leadership.</p>
-  <div class="start-path">
-   <div><b>1 · Book</b>Pick a time that works for you.<a class="start-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
+  <p class="nx-lead">Just an honest conversation about growing your business and your leadership.</p>
+  <div class="nx-path">
+   <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
    <div><b>2 · Prepare</b>You’ll get a short page with a few questions to think through.</div>
    <div><b>3 · Talk</b>25 minutes on where you are, where you want to go, and what’s in the way.</div>
    <div><b>4 · Decide</b>If there’s a fit, I’ll send you a written proposal with clear options.</div>
   </div>
  </div>
 </section>
-
 </article>
+
 
 
           
@@ -3557,7 +1486,7 @@ pre code a {
       </div>
     </div>
     <nav class="v2-footer-nav" aria-label="Footer"><a href="/#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
-    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="#strategy">Strategy &amp; Execution</a><a href="#founders">Founder Success</a><a href="#leadership">Product Leadership</a><a href="#career">Career Jumpstart</a><a href="#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="#strategy">Strategy &amp; Execution</a><a href="#leadership">Product Leadership</a><a href="#career">Career Jumpstart</a><a href="#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
