@@ -193,18 +193,18 @@
   @media (max-width: 520px) { .v4-facts, .v4-path { grid-template-columns: 1fr; } }
 
   /* V5: the intro heading and the three closing lines share one pane, laid out like the offer panes (heading left, body right) */
-  .page-section.dark-bold h2.v5-lead { text-align: center; color: hsl(48, 38%, 94%); text-wrap: balance; margin: 0 auto; padding-top: 6.6vmax; max-width: 20em; }
+  .page-section.dark-bold .v5-lead { text-align: center; color: hsl(48, 38%, 94%); text-wrap: balance; margin: 0 auto; padding-top: 6.6vmax; max-width: 20em; }
   .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 1.75rem !important; }
   @media (min-width: 768px) {
-    .page-section.dark-bold section:has(> h2.v5-lead) { display: grid; grid-template-columns: 10fr 12fr; column-gap: 8%; align-items: start; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > hr { grid-column: 1 / -1; }
-    .page-section.dark-bold h2.v5-lead { text-align: left; margin: 0; max-width: none; grid-column: 1; }
-    .page-section.dark-bold section:has(> h2.v5-lead) > p[style*="padding-top: 1.5rem"] { grid-column: 2; text-align: left !important; max-width: none; margin: 0 !important; padding-top: 6.6vmax !important; padding-bottom: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem) !important; }
+    .page-section.dark-bold section:has(> .v5-lead) { display: grid; grid-template-columns: 10fr 12fr; column-gap: 8%; align-items: start; }
+    .page-section.dark-bold section:has(> .v5-lead) > hr { grid-column: 1 / -1; }
+    .page-section.dark-bold .v5-lead { text-align: left; margin: 0; max-width: none; grid-column: 1; }
+    .page-section.dark-bold section:has(> .v5-lead) > p[style*="padding-top: 1.5rem"] { grid-column: 2; text-align: left !important; max-width: none; margin: 0 !important; padding-top: 6.6vmax !important; padding-bottom: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem) !important; }
   }
 
     /* V5: closing pane moved to the top of the hero and sized to fill the first screen; the hero list follows below the fold */
   .page-section.dark-bold section.v5-top { box-sizing: border-box; min-height: calc(100svh - var(--v2-hh, 8rem) - 0.25rem); display: grid; align-content: center; align-items: start; padding: 2rem 0; }
-  .page-section.dark-bold section.v5-top h2.v5-lead { padding-top: 0; }
+  .page-section.dark-bold section.v5-top .v5-lead { padding-top: 0; }
   .page-section.dark-bold section.v5-top.v5-top.v5-top > p[style*="padding-top: 1.5rem"] { padding-top: 0 !important; }
   .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 2rem; text-align: left; }
   .v5-cta a.v5-ghost { display: inline-block; margin-left: 1rem; font-family: 'Roboto Mono', monospace; font-weight: 700; word-spacing: -0.3em; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.95rem; padding: 0.85rem 1.4rem; border: 2px solid hsl(var(--accent-hsl)); border-radius: 6px; color: hsl(var(--accent-hsl)) !important; text-decoration: none !important; }
@@ -214,16 +214,16 @@
   .v5-cta>a.sqs-block-button-element{border-color:transparent}
   .v5-cta a.v5-ghost:hover { opacity: 0.88; }
   @media (min-width: 768px) {
-    .page-section.dark-bold section.v5-top > h2.v5-lead { grid-row: 1 / span 2; }
+    .page-section.dark-bold section.v5-top > .v5-lead { grid-row: 1 / span 2; }
     .page-section.dark-bold section.v5-top > p { grid-column: 2; grid-row: 1; padding-bottom: 0 !important; }
     .page-section.dark-bold section.v5-top > .v5-cta { grid-column: 2; grid-row: 2; }
   }
   /* top pane: same stacked, left-aligned layout as /tom/ (headline, intro, buttons) */
   .page-section.dark-bold section.v5-top { display: flex !important; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 1100px; margin-left: auto; margin-right: auto; text-align: left; }
-  .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; color: hsl(var(--accent-hsl)); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.25; margin: 0 0 1.25rem; max-width: none; }
+  .page-section.dark-bold section.v5-top > .v5-lead { text-align: left; color: hsl(var(--accent-hsl)); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.25; margin: 0 0 1.25rem; max-width: none; }
   .page-section.dark-bold section.v5-top.v5-top > p { text-align: left !important; font-family: Inter, 'Helvetica Neue', Arial, sans-serif !important; font-size: 1.3rem !important; line-height: 1.6; max-width: 720px !important; margin: 0 !important; padding: 0 !important; }
   .page-section.dark-bold section.v5-top > .v5-cta { margin-top: 1.75rem; }
-  @media (max-width: 767px) { .page-section.dark-bold section.v5-top > h2.v5-lead { text-align: left; } .page-section.dark-bold section.v5-top > p { text-align: left !important; } }
+  @media (max-width: 767px) { .page-section.dark-bold section.v5-top > .v5-lead { text-align: left; } .page-section.dark-bold section.v5-top > p { text-align: left !important; } }
   /* original centered button block now duplicated inside the pane */
   #block-7efcda88c0d49e50d8c4 { display: none !important; }
 
@@ -573,6 +573,7 @@ pre code a {
   #strategy .fe-block-67ee71839b13b5d7c08e1c32 { grid-area: 5/2/27/10 !important; }
 }
 </style>
+<script>(function(){var m={"#founders":"#strategy","#career":"#leadership","#incorruptible":""},h=location.hash;if(!(h in m))return;if(m[h])location.replace(m[h]);else history.replaceState(null,"",location.pathname);})();</script>
 </head>
 
   <body
@@ -1032,15 +1033,6 @@ pre code a {
     </div>
   
   
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#founders"
-        data-animation-role="header-element"
-        
-      >
-        Founder Success
-      </a>
-    </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
@@ -1054,24 +1046,15 @@ pre code a {
     </div>
   
   
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#career"
-        data-animation-role="header-element"
-        
-      >
-        Career Jumpstart
-      </a>
-    </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#incorruptible"
+        href="#fractional"
         data-animation-role="header-element"
         
       >
-        Incorruptible Corp
+        Fractional CPO
       </a>
     </div>
   
@@ -1509,16 +1492,6 @@ pre code a {
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#founders"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Founder Success
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
                 href="#leadership"
                 
               >
@@ -1529,21 +1502,11 @@ pre code a {
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#career"
+                href="#fractional"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Career Jumpstart
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="#incorruptible"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Incorruptible Corp
+                  Fractional CPO
                 </div>
               </a>
             </div>
@@ -1818,9 +1781,9 @@ pre code a {
 <div class="sqs-html-content">
 
 <section class="v5-top off-intro">
-  <h2 class="v5-lead">Where we can work together.</h2>
+  <h1 class="v5-lead">Where we can work together.</h1>
 
-<p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;">Which one fits where you are right now? Every engagement starts with the same short conversation.</p>
+<p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;">Most engagements start with the Strategy &amp; Execution Intensive. Every one starts with the same short conversation.</p>
 </section>
 </div>
 
@@ -2135,8 +2098,8 @@ pre code a {
 </style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Strategy &amp; Execution</span></h4>
 <div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Strategy&nbsp;&amp; Execution Intensives</h2>
-  <p class="who-for">You have some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
+  <h2 style="white-space:pre-wrap;">The Strategy&nbsp;&amp; Execution Intensive</h2>
+  <p class="who-for">For founders, and the product leaders who own strategy, at companies with some traction and funding. Getting to the next stage needs a real strategy, not just more effort.</p>
   <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
 </div>
 
@@ -2157,6 +2120,7 @@ pre code a {
 <div class="sqs-html-content">
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Most companies don’t fail for lack of ideas. They fail because the strategy is fuzzy and the execution drifts.</strong></p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Get the strategy right, then ship it.</strong></p>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>What you walk away with:</strong> a strategy that’s written down, not just discussed: where you’ll win, for whom, and why they’ll choose you. A team aligned to ship it. And an operating cadence and metrics that show, early, whether it’s working.</p>
   <p class="v2-quote" style="white-space: pre-wrap;">“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p>
   <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Chief Revenue Officer</p>
   <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">1 ·</span><span>Strategy Intensive</span></p><p class="step-dur">About a quarter</p></div>
@@ -2164,335 +2128,9 @@ pre code a {
   <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">2 ·</span><span>Execution Intensive</span></p><p class="step-dur">One to two quarters</p></div>
     <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Strategy only pays off when it ships. We align your functions around it: go-to-market, product sequencing, pricing rollout, messaging, sales enablement, onboarding, and the operating cadence and metrics that keep everyone honest.</p></div>
   <div class="step-card"><div class="step-head"><p class="step-label"><span class="step-n">3 ·</span><span>Continuous Coaching</span></p><p class="step-dur">Ongoing</p></div>
-    <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Markets move and plans meet reality. A fortnightly deep call, with texts in between, keeps the strategy current and the execution relentless.</p></div>
+    <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Markets move and plans meet reality. Ongoing coaching keeps the strategy current and the execution relentless. Founders who want a thinking partner without a full reset can start here.</p></div>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>How we work:</strong> a fortnightly deep call, with texts in between when something can’t wait.</p>
   <div class="step-honest"><p class="step-honest-label">Honest expectations</p><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You’ll see evidence that it’s working well before that.</p></div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="founders"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Founder Success</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Founder Success Coaching</h2>
-  <p class="who-for">You’re carrying the company, the board, and a hundred urgent decisions. And there’s no one you can think out loud with.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Founders don’t need more advice—they need a partner who has sat in their chair. A cool approach to the hot seat.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VC Coach</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Ongoing coaching for founders from Seed to Series C: a fortnightly deep call, with texts in between, focused on whatever is holding the company back.</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Together, we work on things like:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Product-Market Fit: who has the most pressing need, why they buy, and how to find more of them</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Scaling: growing repeatable sales and distribution motions</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Opening the founder bottleneck: decision making, velocity, and growing who owns what</p></li>
-  </ul>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Time to reset the strategy? We add an Intensive.</p>
 </div>
 
 
@@ -2790,7 +2428,7 @@ pre code a {
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></h4>
 <div class="sqs-html-content">
   <h2 style="white-space:pre-wrap;">Product Leadership Coaching</h2>
-  <p class="who-for">Your team ships, but it’s not moving the numbers. And AI is making every call harder.</p>
+  <p class="who-for">For heads of product whose teams ship but don’t move the numbers, and for senior PMs, EMs and directors preparing for the VP or Chief chair.</p>
   <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
 </div>
 
@@ -2820,665 +2458,15 @@ pre code a {
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Outputs to outcomes: changing how the organization measures success</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Leading the transformation: pilot teams first</p></li>
   </ul>
-  <h4 style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;margin:2rem 0 0.5rem;">Interim / Fractional Chief Product Officer</h4>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Need product leadership without another full-time executive? I can help on a fractional or interim basis: try a CPO before you commit, cover a gap while yours is out, or add strategic oversight without the disruption of a new hire.</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="career"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Product Career Jumpstart</h2>
-  <p class="who-for">You’re a senior PM, EM, or director who can see the next chair, but not yet how to earn it.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>The jump to VP or Chief is a different job—not a bigger version of the old one. Are you ready for the next chair?</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VP Product</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Product Career Jumpstart is for senior PMs, EMs, and directors preparing for VP or CXO: how to lead leaders, own strategy, and earn the room. High-value topics covered usually (tailored to the coachee) include:</p>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">For leaders aiming at the next chair, VP or Chief, we work on:</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Leading through other leaders, not around them</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Owning product strategy, not just the roadmap</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Partnering with the CEO, the board, and peers in sales, marketing, and engineering</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Positioning yourself for the next role</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Your first 90 days in the new role</p></li>
   </ul>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">You know you have more leadership potential—you just need help unlocking it.</p>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-</div></div></div></div></div>
-    </div>
-  
-  </div>
-  
-</section>
-
-<section
-  data-test="page-section"
-  
-  data-section-theme="white"
-  class='page-section 
-    
-      full-bleed-section
-      layout-engine-section
-    
-    background-width--full-bleed
-    
-      section-height--small
-    
-    
-      content-width--wide
-    
-    horizontal-alignment--center
-    vertical-alignment--middle
-    
-      
-    
-    
-    white'
-  
-  data-section-id="67ee71838c907cc7bdb86ecd"
-  
-  data-controller="SectionWrapperController"
-  data-current-styles="{
-                    &quot;imageOverlayOpacity&quot;: 0.15,
-                    &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;,
-                    &quot;sectionHeight&quot;: &quot;section-height--small&quot;,
-                    &quot;customSectionHeight&quot;: 10,
-                    &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;,
-                    &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;,
-                    &quot;contentWidth&quot;: &quot;content-width--wide&quot;,
-                    &quot;customContentWidth&quot;: 50,
-                    &quot;sectionTheme&quot;: &quot;white&quot;,
-                    &quot;sectionAnimation&quot;: &quot;none&quot;,
-                    &quot;backgroundMode&quot;: &quot;image&quot;
-                  }"
-  data-current-context="{
-                    &quot;video&quot;: {
-                      &quot;playbackSpeed&quot;: 0.5,
-                      &quot;filter&quot;: 1,
-                      &quot;filterStrength&quot;: 0,
-                      &quot;zoom&quot;: 0,
-                      &quot;videoSourceProvider&quot;: &quot;none&quot;
-                    },
-                    &quot;backgroundImageId&quot;: null,
-                    &quot;backgroundMediaEffect&quot;: {
-                      &quot;type&quot;: &quot;none&quot;
-                    },
-                    &quot;divider&quot;: {
-                      &quot;enabled&quot;: false
-                    },
-                    &quot;typeName&quot;: &quot;page&quot;
-                  }"
-  data-animation="none"
-  data-fluid-engine-section
-   
-  
-  id="incorruptible"  
-  
-  
->
-  <div
-    class="section-border"
-    
-  >
-    <div class="section-background">
-    
-      
-    
-    </div>
-  </div>
-  <div
-    class='content-wrapper'
-    style='
-      
-        
-      
-    '
-  >
-    <div
-      class="content"
-      
-    >
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      <div data-fluid-engine="true"><style>
-
-.fe-67ee7183394e07153b84874f {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(29,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-}
-
-@media (min-width: 768px) {
-  .background-width--inset .fe-67ee7183394e07153b84874f {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-
-  .fe-67ee7183394e07153b84874f {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-
-    grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-
-
-  .fe-block-67ee7183c4fe6ff84abefba0 {
-    grid-area: 1/2/2/10;
-    z-index: 0;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-    justify-content: center;
-  }
-
-  .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183c4fe6ff84abefba0 {
-      grid-area: 1/2/2/26;
-      z-index: 0;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee7183c4fe6ff84abefba0 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 {
-    grid-area: 3/2/7/10;
-    z-index: 1;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 {
-      grid-area: 5/2/11/12;
-      z-index: 1;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block {
-      justify-content: flex-start;
-    }
-
-    .fe-block-67ee7183fce371d01d81e4c1 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 {
-    grid-area: 7/2/29/10;
-    z-index: 2;
-
-    @media (max-width: 767px) {
-      
-        
-      
-      
-    }
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-    justify-content: flex-start;
-  }
-
-  .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-
-  @media (min-width: 768px) {
-    .fe-block-67ee71839b13b5d7c08e1c32 {
-      grid-area: 5/14/17/26;
-      z-index: 2;
-
-      
-        
-      
-
-      
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block {
-      justify-content: center;
-    }
-
-    .fe-block-67ee71839b13b5d7c08e1c32 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-
-</style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corp</span></h4>
-<div class="sqs-html-content">
-  <h2 style="white-space:pre-wrap;">Incorruptible Corporate Governance</h2>
-  <p class="who-for">You’re building something you believe in, and you want to be sure no investor, successor, or exit can hollow it out.</p>
-  <a class="offer-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
-
-<div class="sqs-html-content">
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Everyone wants a company that stays true to its mission—few build the structures that make it last.</strong></p>
-  <p class="v2-quote" style="white-space: pre-wrap;">“I taught people how to build something worth <span style="white-space: nowrap;">protecting—but</span> not how to protect it.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;word-spacing:-0.4em;">—Eric Ries, <em>Incorruptible</em></p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Enthusiasm for the Eric Ries book, <em>Incorruptible</em>, is widespread and growing. We harness that enthusiasm and guide it into execution.</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Together we design the governance and corporate structures that fit your mission and your business. For most companies, that includes:</p>
-  <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Mission-Lock: The purpose of the endeavor, and codifying the mission</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Spiritual Holding Company: The heart of the constellation</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</p></li>
-  </ul>
-  <p class="v2-quote" style="white-space: pre-wrap;">“Do only what you have to do. But do all of it.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Todd Park</p>
+  <h4 id="fractional" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;margin:2rem 0 0.5rem;scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem);">Interim / Fractional Chief Product Officer</h4>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Need product leadership without another full-time executive? I can help on a fractional or interim basis: try a CPO before you commit, cover a gap while yours is out, or add strategic oversight without the disruption of a new hire.</p>
 </div>
 
 
@@ -3557,7 +2545,7 @@ pre code a {
       </div>
     </div>
     <nav class="v2-footer-nav" aria-label="Footer"><a href="/#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
-    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="#strategy">Strategy &amp; Execution</a><a href="#founders">Founder Success</a><a href="#leadership">Product Leadership</a><a href="#career">Career Jumpstart</a><a href="#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="#strategy">Strategy &amp; Execution</a><a href="#leadership">Product Leadership</a><a href="#fractional">Fractional CPO</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
