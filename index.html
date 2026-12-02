@@ -348,6 +348,16 @@ pre code a {
 
 @media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
 @media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+/* proof quote under the hero */
+.nx-sec.nx-proof{padding-top:2.75rem;padding-bottom:2.75rem;background:var(--nx-light)}
+.nx-proof blockquote{margin:0;max-width:900px}
+.nx-proof blockquote p{font-family:'Inknut Antiqua',serif;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.45;color:var(--nx-green);margin:0 0 .6rem}
+.nx-proof cite{font-style:normal;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-green)}
+/* lead offer: three stages */
+.nx-path.nx-stages{grid-template-columns:repeat(3,1fr);margin:2rem 0 1.75rem}
+.nx-stages i{display:block;font-style:normal;font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;opacity:.75;margin-top:.25rem}
+.nx-also{margin-top:3.5rem!important}
+@media (max-width:900px){.nx-path.nx-stages{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
 @media only screen and (min-width: 1100px) {
@@ -1345,6 +1355,13 @@ pre code a {
  </div>
 </section>
 
+<!-- 1b PROOF -->
+<section class="nx-sec nx-proof" aria-label="What clients say">
+ <div class="nx-in">
+  <blockquote><p>“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p><cite>VP Product</cite></blockquote>
+ </div>
+</section>
+
 <!-- 2 WHY GREG -->
 <section class="nx-sec" id="about">
  <div class="nx-in nx-grid2">
@@ -1400,13 +1417,21 @@ pre code a {
  </div>
 </section>
 
-<!-- 3 THE OFFERINGS (teaser) -->
+<!-- 3 THE MAIN ENGAGEMENT + OTHERS -->
 <section class="nx-sec nx-dark" id="offerings">
  <div class="nx-in">
-  <p class="nx-label">Offerings</p>
+  <p class="nx-label">The main engagement</p>
+  <h2>Strategy &amp; Execution Intensives</h2>
+  <p class="nx-lead">Get the strategy right, then ship it.</p>
+  <div class="nx-path nx-stages">
+   <div><b>1 · Strategy Intensive</b><i>About a quarter</i></div>
+   <div><b>2 · Execution Intensive</b><i>One to two quarters</i></div>
+   <div><b>3 · Continuous Coaching</b><i>Ongoing</i></div>
+  </div>
+  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="/offerings/#strategy">How the Intensive works</a></div>
+
+  <p class="nx-label nx-also">I also work with</p>
   <ul class="nx-offers">
-   <li><a href="/offerings/#strategy"><span class="nx-ol"><span class="nx-pre">Continuous</span>Strategy &amp; Execution</span><span class="nx-oh">Winning Strategy, Operationalized</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#founders"><span class="nx-ol"><span class="nx-pre">Continuous</span>Founder Success</span><span class="nx-oh">A Cool Approach to the Hot Seat</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/offerings/#leadership"><span class="nx-ol"><span class="nx-pre">Continuous</span>Product Leadership</span><span class="nx-oh">Taste Is Not Enough</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/offerings/#career"><span class="nx-ol"><span class="nx-pre">Continuous</span>Career Jumpstart</span><span class="nx-oh">Ready for the Next Chair</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
    <li><a href="/offerings/#incorruptible"><span class="nx-ol"><span class="nx-pre">Continuous</span>Incorruptible Corp</span><span class="nx-oh">Build a Company That Stays True</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
@@ -1459,7 +1484,7 @@ pre code a {
       </div>
     </div>
     <nav class="v2-footer-nav" aria-label="Footer"><a href="#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
-    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="/offerings/#strategy">Strategy &amp; Execution</a><a href="/offerings/#founders">Founder Success</a><a href="/offerings/#leadership">Product Leadership</a><a href="/offerings/#career">Career Jumpstart</a><a href="/offerings/#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav v2-footer-nav-offers" aria-label="Offerings"><a href="/offerings/#strategy">Strategy &amp; Execution</a><a href="/offerings/#leadership">Product Leadership</a><a href="/offerings/#career">Career Jumpstart</a><a href="/offerings/#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
