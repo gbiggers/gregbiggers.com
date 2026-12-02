@@ -374,6 +374,15 @@ pre code a {
 @media (max-width:900px){.nx-flagwrap{grid-template-columns:1fr;gap:2rem}.nx-flagl{position:static}.nx-flagl .nx-whofor{max-width:none}}
 </style>
 <style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
+<style>/* Three-link header : links share the top row with the lockup and the button. */
+@media only screen and (min-width: 800px) {
+  .header-display-desktop { grid-template-columns: auto 1fr auto; grid-template-areas: "title nav cta"; column-gap: 2rem; row-gap: 0; }
+  .header-display-desktop .header-nav { padding: 0; border-top: 0; }
+  .header-display-desktop .header-nav-list { justify-content: flex-end; column-gap: clamp(1rem, 2.6vw, 2.75rem); }
+  .header-display-desktop .header-nav-item { font-size: clamp(.8rem, 1.5vw, 1rem); }
+  .header-display-desktop .header-cta { white-space: nowrap; }
+}
+</style>
 </head>
 
   <body
@@ -815,52 +824,40 @@ pre code a {
                 <!-- Nav -->
                 <div class="header-nav">
                   <div class="header-nav-wrapper">
-                    <nav class="header-nav-list">  
-     <div class="header-nav-item header-nav-item--collection">
+                    <nav class="header-nav-list">
+    <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#strategy"
+        href="/#about"
         data-animation-role="header-element"
         
       >
-        Strategy &amp; Execution
+        Why Greg
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#leadership"
+        href="/offerings/" aria-current="page"
         data-animation-role="header-element"
         
       >
-        Product Leadership
+        Offerings
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#career"
+        href="#start"
         data-animation-role="header-element"
         
       >
-        Career Jumpstart
+        How we start
       </a>
     </div>
   
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#incorruptible"
-        data-animation-role="header-element"
-        
-      >
-        Incorruptible Corp
-      </a>
-    </div>
-  
-  
-                    </nav>
+                      </nav>
                   </div>
                 </div>
               
@@ -1283,41 +1280,31 @@ pre code a {
               <!-- Menu Navigation -->
 <div class="header-menu-nav-wrapper">            <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#strategy"
+                href="/#about"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Strategy &amp; Execution
+                  Why Greg
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#leadership"
+                href="/offerings/" aria-current="page"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Product Leadership
+                  Offerings
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#career"
+                href="#start"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Career Jumpstart
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="#incorruptible"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Incorruptible Corp
+                  How we start
                 </div>
               </a>
             </div>

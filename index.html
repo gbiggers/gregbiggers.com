@@ -374,11 +374,12 @@ pre code a {
 @media (max-width:900px){.nx-path.nx-stages{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
-@media only screen and (min-width: 1100px) {
+@media only screen and (min-width: 800px) {
   .header-display-desktop { grid-template-columns: auto 1fr auto; grid-template-areas: "title nav cta"; column-gap: 2rem; row-gap: 0; }
   .header-display-desktop .header-nav { padding: 0; border-top: 0; }
-  .header-display-desktop .header-nav-list { justify-content: flex-end; column-gap: clamp(1.5rem, 2.6vw, 2.75rem); }
-  .header-display-desktop .header-nav-item { font-size: 1rem; }
+  .header-display-desktop .header-nav-list { justify-content: flex-end; column-gap: clamp(1rem, 2.6vw, 2.75rem); }
+  .header-display-desktop .header-nav-item { font-size: clamp(.8rem, 1.5vw, 1rem); }
+  .header-display-desktop .header-cta { white-space: nowrap; }
 }
 </style>
 <script>(function(){if(/^#(strategy|founders|leadership|career|incorruptible)$/.test(location.hash))location.replace("/offerings/"+location.hash)})();</script>
