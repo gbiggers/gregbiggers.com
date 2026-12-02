@@ -348,11 +348,10 @@ pre code a {
 
 @media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
 @media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
-/* proof quote under the hero */
-.nx-sec.nx-proof{padding-top:2.75rem;padding-bottom:2.75rem;background:var(--nx-light)}
-.nx-proof blockquote{margin:0;max-width:900px}
-.nx-proof blockquote p{font-family:'Inknut Antiqua',serif;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.45;color:var(--nx-green);margin:0 0 .6rem}
-.nx-proof cite{font-style:normal;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-green)}
+/* proof quote in the hero */
+.nx-dark .nx-proof{margin:2.5rem 0 0;max-width:46rem;padding:.2rem 0 .2rem 1.25rem;border-left:5px solid var(--nx-lime)}
+.nx-dark .nx-proof p{font-family:'Inknut Antiqua',serif;font-weight:600;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.45;color:hsl(48,38%,94%);margin:0 0 .5rem}
+.nx-dark .nx-proof cite{display:block;font-style:normal;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:hsl(160,22%,82%)}
 /* lead offer: three stages */
 .nx-path.nx-stages{grid-template-columns:repeat(3,1fr);margin:2rem 0 1.75rem}
 .nx-stages i{display:block;font-style:normal;font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;opacity:.75;margin-top:.25rem}
@@ -1352,13 +1351,7 @@ pre code a {
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="#about">Why Greg</a><a class="nx-btn ghost" href="/offerings/">Offerings</a></div>
- </div>
-</section>
-
-<!-- 1b PROOF -->
-<section class="nx-sec nx-proof" aria-label="What clients say">
- <div class="nx-in">
-  <blockquote><p>“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p><cite>VP Product</cite></blockquote>
+  <blockquote class="nx-proof"><p>“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p><cite>VP Product</cite></blockquote>
  </div>
 </section>
 
