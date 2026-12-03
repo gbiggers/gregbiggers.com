@@ -912,6 +912,10 @@ pre code a {
 /* Greg photo (tom-draft): hero on phones/tablets, Why Greg on desktop */
 .nx-hero-photo{display:none}
 img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%;display:block}
+.nx-start-head{display:flex;align-items:center;gap:1.5rem}
+.nx-start-head h2{margin:0}
+.nx-avatar{width:96px;height:96px!important;flex:0 0 96px;border-radius:50%;object-fit:cover;object-position:50% 35%;border:3px solid var(--nx-lime)}
+@media (max-width:600px){.nx-avatar{width:72px;height:72px!important;flex-basis:72px}.nx-start-head{gap:1rem}}
 @media (max-width:900px){.nx-hero-photo{display:block;width:180px;height:180px!important;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:0 0 2rem}#about img.nx-photo{display:none}}
 
 </style>
@@ -1425,7 +1429,7 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
 <section class="nx-sec nx-dark" id="start">
  <div class="nx-in">
   <p class="nx-label">How we start</p>
-  <h2>Let’s grow your product, your business, and yourself.</h2>
+  <div class="nx-start-head"><img class="nx-avatar" src="/assets/photos/greg-smile-wide.webp" alt="" width="1616" height="1080" loading="lazy"><h2>Let’s grow your product, your business, and yourself.</h2></div>
   <p class="nx-lead">No pitch deck, no pressure. Just an honest conversation about where you are and where you want to go.</p>
   <div class="nx-path">
    <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
@@ -1460,7 +1464,6 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
       <div class="v2-footer-actions">
         <a class="v2-foot-cta" href="https://cal.com/continuous-book/25min">Let’s talk</a>
         <div class="v2-footer-contact">
-          <a class="v2-footer-icon" href="https://twitter.com/bigs" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#twitter-unauth-icon"></use></svg></a>
           <a class="v2-footer-icon" href="https://www.linkedin.com/in/gregbiggers/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#linkedin-unauth-icon"></use></svg></a>
         </div>
       </div>
