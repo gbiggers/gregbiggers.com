@@ -326,6 +326,21 @@ pre code a {
   .header-display-desktop .header-cta { white-space: nowrap; }
 }
 </style>
+<style>/* Desktop type scale: a notch smaller, matching home and /offerings/. Sign-off and back link styled here, not inline. */
+.nx-sec.nx-hero{padding-top:calc(var(--v2-hh, 8rem) + 3rem)}
+.nx-signoff{font-size:1.3rem}
+.nx-sig{font-family:'Inknut Antiqua',serif;color:var(--nx-green)}
+.nx-btn.ghost.nx-back{color:var(--nx-green)!important}
+h1+.nx-lead{font-weight:500}
+@media (min-width:901px){
+.nx{font-size:1rem}
+.nx h1{font-size:clamp(1.9rem,3.8vw,2.7rem)}
+.nx-lead{font-size:1.1rem}
+.nx-sec{padding-top:3.5rem;padding-bottom:3.5rem}
+.nx-qs li{font-size:1.05rem}
+.nx-signoff{font-size:1.1rem}
+}
+</style>
 <style>/* Runt control: avoid one-word last lines in running text. */
 .nx p,.nx li,.nx blockquote{text-wrap:pretty}
 .nx-oh{text-wrap:balance}
@@ -1260,7 +1275,7 @@ pre code a {
           
 
 <article class="sections nx" id="sections">
-<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 3rem)">
+<section class="nx-sec nx-dark nx-hero">
  <div class="nx-in nx-narrow">
   <div class="nx-progress"><span class="done">1 · Book ✓</span><span class="on">2 · Prepare</span><span>3 · Talk</span><span>4 · Decide</span></div>
   <h1>You’re booked. Here’s how to make the most of it.</h1>
@@ -1278,8 +1293,8 @@ pre code a {
    <li>Where does execution stall: strategy, team, or time?</li>
    <li>Who else needs to be part of a decision like this?</li>
   </ol>
-  <p style="font-size:1.3rem">Looking forward to it.<br><span style="font-family:'Inknut Antiqua',serif;color:var(--nx-green)">Greg</span></p>
-  <a class="nx-btn ghost" href="/" style="color:var(--nx-green)!important">Back to the site</a>
+  <p class="nx-signoff">Looking forward to it.<br><span class="nx-sig">Greg</span></p>
+  <a class="nx-btn ghost nx-back" href="/">Back to the site</a>
  </div>
 </section>
 </article>
