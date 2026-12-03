@@ -909,14 +909,25 @@ pre code a {
     height: 3px;
   }
 
-/* Greg photo (tom-draft): hero on phones/tablets, Why Greg on desktop */
-.nx-hero-photo{display:none}
-img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%;display:block}
+/* How we start avatar (tom-draft) */
 .nx-start-head{display:flex;align-items:center;gap:1.5rem}
 .nx-start-head h2{margin:0}
 .nx-avatar{width:96px;height:96px!important;flex:0 0 96px;border-radius:50%;object-fit:cover;object-position:50% 35%;border:3px solid var(--nx-lime)}
 @media (max-width:600px){.nx-avatar{width:72px;height:72px!important;flex-basis:72px}.nx-start-head{gap:1rem}}
-@media (max-width:900px){.nx-hero-photo{display:block;width:180px;height:180px!important;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:0 0 2rem}#about img.nx-photo{display:none}}
+/* Hero with photo and logos, Why Greg photo on phones (tom-draft) */
+.nx-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:3.5rem;align-items:stretch}
+.nx-hero-grid>*{min-width:0}
+.nx-hero-photo{width:100%;height:100%!important;max-height:none!important;object-fit:cover;object-position:50% 30%;border-radius:8px;display:block}
+.nx-hero-text>:last-child{margin-bottom:0}
+.nx-logos-hero{margin-top:3.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
+.nx-logos-hero .nx-label{color:hsl(160,22%,82%)!important}
+.nx-logos-hero .v5-logo img{filter:url(#v5-mint);opacity:.9}
+.nx-logos-hero .v5-logo:hover img{filter:url(#v5-mint);mix-blend-mode:normal;opacity:1}
+#about .nx-grid2{grid-template-columns:minmax(0,1fr)!important}
+#about .nx-grid2>div{max-width:62rem}
+#about img.nx-photo{display:none;height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%}
+@media (max-width:900px){.nx-hero-grid{grid-template-columns:minmax(0,1fr);gap:0}.nx-hero-photo{display:none}.nx-logos-hero{margin-top:3rem}
+#about img.nx-photo{display:block;width:220px;max-width:100%;aspect-ratio:1/1;border-radius:8px;margin:0 0 1.2rem}}
 
 </style>
 
@@ -1334,35 +1345,18 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
 <article class="sections nx" id="sections">
 
 <!-- 1 HERO -->
-<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem">
- <div class="nx-in">
-  <img class="nx-hero-photo" src="/assets/photos/greg-calm-square.webp" alt="Greg Biggers" width="1237" height="1026">
+<section class="nx-sec nx-dark nx-hero" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:4.5rem">
+ <div class="nx-in nx-hero-grid">
+  <div class="nx-hero-text">
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="/offerings/#strategy">See how it works</a></div>
-  <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
- </div>
-</section>
-
-<!-- 2 WHY GREG -->
-<section class="nx-sec" id="about">
- <div class="nx-in nx-grid2">
-  <div>
-   <p class="nx-label">Why Greg</p>
-   <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
-   <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
-   <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
   </div>
-  <img class="nx-photo" src="/assets/photos/greg-calm-square.webp" alt="Portrait of Greg Biggers" width="1237" height="1026" loading="lazy">
+  <img class="nx-hero-photo" src="/assets/photos/greg-calm-square.webp" alt="Greg Biggers" width="1237" height="1026" fetchpriority="high">
  </div>
- <div class="nx-in nx-facts">
-  <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
-  <div class="nx-fact"><b>Three-time founder</b><span>Experts Exchange, Genomera and Akimbo.</span></div>
-  <div class="nx-fact"><b>Hands-on with AI</b><span>AI and ML at Airship and AdRoll. CPO at BlueLight AI.</span></div>
- </div>
- <div class="nx-in nx-logos">
+ <div class="nx-in nx-logos nx-logos-hero">
   <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter><filter id="v5-mint" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.80  0 0 0 0 0.88  0 0 0 0 0.84  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
   <div class="v5-mq">
    <div class="v5-track">
     <div class="v5-logo"><img src="/5/logos/bluelight-ai.png" alt="Bluelight AI" loading="lazy" data-l="bluelight-ai"></div>
@@ -1395,6 +1389,24 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
     <div class="v5-logo v5-dup"><img src="/5/logos/badgelist.png" alt="" loading="lazy" data-l="badgelist"></div>
    </div>
   </div>
+ </div>
+</section>
+
+<!-- 2 WHY GREG -->
+<section class="nx-sec" id="about">
+ <div class="nx-in nx-grid2">
+  <div>
+   <p class="nx-label">Why Greg</p>
+   <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
+   <img class="nx-photo" src="/assets/photos/greg-calm-square.webp" alt="Portrait of Greg Biggers" width="1237" height="1026" loading="lazy">
+   <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
+   <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
+  </div>
+ </div>
+ <div class="nx-in nx-facts">
+  <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
+  <div class="nx-fact"><b>Three-time founder</b><span>Experts Exchange, Genomera and Akimbo.</span></div>
+  <div class="nx-fact"><b>Hands-on with AI</b><span>AI and ML at Airship and AdRoll. CPO at BlueLight AI.</span></div>
  </div>
 </section>
 
