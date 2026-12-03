@@ -203,6 +203,8 @@ pre code a {
 .v2-foot-lockup span { font-family: 'Roboto Mono', monospace; font-weight: 400; letter-spacing: 0.02em; word-spacing: -0.3em; text-transform: uppercase; }
 .v2-foot-lockup-phone { display: none; }
 .v2-footer .v2-foot-lockup a, .v2-footer .v2-foot-lockup-phone a { color: hsl(var(--accent-hsl)); }
+.v2-foot-lockup, .v2-foot-lockup-phone { position: relative; }
+.v2-foot-lockup a::after, .v2-foot-lockup-phone a::after { content: ""; position: absolute; inset: -.4em -.2em; }
 .v2-foot-cta {
   display: inline-block; font-family: 'Roboto Mono', monospace; font-weight: 700; letter-spacing: 0.02em;
   text-transform: uppercase; word-spacing: -0.3em; font-size: 1rem; line-height: 1.2; padding: 0.55rem 1.2rem; border-radius: 7px;
