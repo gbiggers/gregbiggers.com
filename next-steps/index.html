@@ -18,12 +18,13 @@
 <base href="">
 <meta charset="utf-8" />
 <meta name="theme-color" content="#014c40" />
-<title>You're booked · Greg Biggers</title>
-<link rel="canonical" href="https://gregbiggers.com/"/>
+<title>You’re booked · Greg Biggers</title>
+<meta name="robots" content="noindex"/>
+<link rel="canonical" href="https://gregbiggers.com/next-steps/"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@600;700&family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@600;700&family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,500;1,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 
 
 <meta property="og:site_name" content="Greg Biggers"/>
@@ -47,63 +48,29 @@
   /* ===== Theme: colours ===== */
   /* forest unified, cream headlines, mint-gray labels, lime reserved for accents */
   :root:root { --darkAccent-hsl: 162, 58%, 13%; --white-hsl: 48, 30%, 97%; --black-hsl: 160, 40%, 16%; }
-  .dark-bold h1 { color: hsl(48, 38%, 94%); }
-  .dark-bold h4.v2-label { color: hsl(160, 20%, 72%) !important; }
-  .page-section.dark-bold .sqs-html-content hr { background-color: hsla(48, 38%, 94%, 0.18); }
-  .page-section.dark-bold p span span[style*="Roboto Mono"] { color: hsl(var(--accent-hsl)); }
 
   /* ===== Hero list ===== */
-  /* hero list sized to the viewport height so all five rows fit above the fold (desktop/tablet) */
-  @media (min-width: 768px) {
-    /* tighter top spacing (the header is fixed, so some clearance stays) */
-    .page-section[data-section-id="67ee5a37a696465965e7effd"] > .content-wrapper { padding-top: 4px !important; }
-    .page-section.dark-bold h1 { font-size: clamp(1.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.072), 3.4rem) !important; margin-top: clamp(0.25rem, calc((100vh - var(--v2-hh, 8rem)) * 0.012), 2rem) !important; margin-bottom: clamp(0.35rem, calc((100vh - var(--v2-hh, 8rem)) * 0.019), 2rem) !important; }
-    .page-section.dark-bold h4.v2-label { font-size: clamp(0.7rem, calc((100vh - var(--v2-hh, 8rem)) * 0.021), 1.5rem) !important; margin-top: clamp(0.4rem, calc((100vh - var(--v2-hh, 8rem)) * 0.015), 2rem) !important; margin-bottom: 0 !important; }
-    .page-section.dark-bold .sqs-html-content > h4.v2-label:first-child { margin-top: 0.75rem !important; }
-    .page-section.dark-bold h1 a { padding-bottom: 0.2em; }
-    .page-section.dark-bold .sqs-html-content hr { margin-top: clamp(0.25rem, 1vh, 1.25rem); margin-bottom: 0; }
-  }
 
   /* ===== Closing lines ===== */
-  /* closing lines: space above the first line (below the rule) matches the space below the button (the section's bottom padding) */
-  .page-section.dark-bold p[style*="padding-top: 1.5rem"] { padding-top: 6.6vmax !important; }
-  @media (min-width: 1100px) { .page-section.dark-bold p[style*="padding-top: 1.5rem"] { max-width: 26em; margin-left: auto !important; margin-right: auto !important; text-wrap: balance; } }
-  .page-section.dark-bold p .v2-cc { display: block; margin: 0.1em 0 0; }
-  .page-section.dark-bold p .v2-from { display: block; }
-
-  /* closing lines: larger, scaling down on phones */
-  p[style*="font-size: 1.5rem"] { font-size: clamp(1.25rem, 3.2vw, 1.9rem) !important; line-height: 1.35; }
 
 
   /* ===== Pull quotes ===== */
-  /* pull-quotes */
-  .sqs-html-content p.v2-quote { font-family: 'Inknut Antiqua', serif; font-size: 1.3rem; line-height: 1.5; color: hsl(var(--darkAccent-hsl)); text-align: left; margin: 1.75rem 0 0 0 !important; padding: 0.15rem 0 0.6rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); text-indent: -0.45em; }
-  .sqs-html-content p.v2-quote + p { margin: 0 0 1.75em 0 !important; padding: 0 0 0.15rem 1.4rem; border-left: 6px solid hsl(var(--accent-hsl)); }
-  .sqs-html-content p.v2-quote:first-child { margin-top: 0 !important; }
-  .sqs-html-content p.v2-quote { text-wrap: balance; }
-  /* phones: the label/heading stack sits right above the body, so give a top-of-body quote some air */
-  @media (max-width: 767px) { .sqs-html-content p.v2-quote:first-child { margin-top: 1.5rem !important; } }
 
 
   /* ===== Pane layout ===== */
-  /* Sticky pane labels (desktop): the label column stays pinned under the header until the next pane arrives. */
-  @media (min-width: 768px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-row: 5 / -1 !important; align-self: start; position: sticky; top: calc(var(--v2-hh, 5rem) + 1.5rem); }
-  }
-
-  /* the first sub-heading in a pane body shouldn't add top space, so every pane's body starts at the same height */
-  .sqs-html-content > h4:first-child:not(.v2-label) { margin-top: 0 !important; }
-
-
-  /* tablets (768-1100px): give the body one more grid column, taken from the label column and the gap, so panels run shorter */
-  @media (min-width: 768px) and (max-width: 1100px) {
-    .fe-block-67ee7183fce371d01d81e4c1 { grid-column: 2 / 11 !important; }
-    .fe-block-67ee71839b13b5d7c08e1c32 { grid-column: 12 / 26 !important; }
-  }
 
   /* ===== Headings ===== */
   /* balanced line breaks for headings, so phones don't strand a single word */
   h1, h2 { text-wrap: balance; }
+.nx-narrow{max-width:760px}
+.nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
+.nx-progress span{font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
+.nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
+.nx-progress span.done{opacity:.6}
+.nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
+.nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
+.nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
+.nx-when{font-family:'Roboto Mono',monospace;font-weight:700;font-size:1.05rem;color:var(--nx-lime);margin:0 0 1.5rem;word-spacing:-.15em}
 </style>
 <script type="text/javascript" crossorigin="anonymous" defer="true" nomodule="nomodule" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/legacy.js"></script>
 <script type="text/javascript" crossorigin="anonymous" defer="true" src="https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js"></script>
@@ -128,45 +95,6 @@
 .sqs-button-element--primary,
 .sqs-block-button-element {
   border-radius: 8px !important;
-}
-.sqs-block-button-element--medium.sqs-button-element--primary {
-  display: inline-block !important;
-  padding: 12px 24px !important;
-  text-decoration: none !important;
-  border: none !important;
-  cursor: pointer !important;
-  transition: all 0.3s ease !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
-}
-.sqs-block-button-container--center {
-  text-align: center !important;
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  width: 100% !important;
-}
-.sqs-block-button-container--center .sqs-block-button-element {
-  margin: 0 auto !important;
-  display: inline-block !important;
-  float: none !important;
-}
-
-/* "I help bold, ambitious builders..." section uses Squarespace's older
-   classic grid-12 layout instead of Fluid Engine (like every section below
-   it), so it never gets the page gutter Fluid Engine applies via its own
-   CSS grid template. Match that gutter directly using the same site-wide
-   variable Squarespace uses everywhere else.
-
-   Every classic grid-12 section has the same problem: .sqs-layout > .sqs-row
-   carries -17px side margins that only cancel out if the section has side
-   padding. Without it the row sticks out 17px past the right edge on
-   phones (iOS Safari then zooms the page out, leaving a white strip) and
-   the content sits flush against the left edge. So apply the gutter to all
-   of them, not just one section. */
-.sqs-layout.sqs-grid-12[data-type="page-section"] {
-  padding-left: var(--sqs-site-gutter);
-  padding-right: var(--sqs-site-gutter);
-  box-sizing: border-box;
 }
 
 /* The "CONTINUOUS|..." monospace section labels render a space at the
@@ -213,9 +141,8 @@ pre code a {
     text-align: left;
     border-top: 1px solid rgba(255,255,255,0.25);
   }
-  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; }
   .header-display-desktop .header-nav-item:not(:first-child):not(.header-actions-action--cart) { margin-left: 0; }
-  .header-display-desktop .header-nav-list { column-gap: 0.75rem; }
+  .header-display-desktop .header-nav-list { justify-content: space-between; display: flex; flex-wrap: nowrap; column-gap: 0.75rem; }
   .header-display-desktop .header-nav-item { font-size: clamp(0.66rem, 1.35vw, 1rem); letter-spacing: 0.01em; white-space: nowrap; }
   .header-display-desktop .header-nav-item a {
     padding: 0.35rem 0;
@@ -242,6 +169,7 @@ pre code a {
 /* Phone/small-tablet header title: "Greg Biggers" centered against two lines, each with its own "|" divider. */
 .header-display-mobile .header-title-text { font-size: min(5.2vw, 1.26rem); display: flex; align-items: center; }
 .header-display-mobile .header-title-text a { white-space: nowrap; }
+.header-title .header-title-text{position:relative}.header-title .header-title-text a::after{content:"";position:absolute;inset:-.4em -.2em}
 .header-display-mobile .v2-sub {
   display: flex; flex-direction: column;
   margin-left: 0.3em;
@@ -308,39 +236,20 @@ pre code a {
 @media only screen and (pointer: coarse) and (max-width: 1024px), screen and (max-width: 799px) {
   .v2-footer { padding: 2rem 6vw 1.75rem; }
   .v2-foot-lockup { display: none; }
-  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); }
   .v2-foot-lockup-phone .v2-sub { display: flex; flex-direction: column; margin-left: 0.3em; font-family: 'Roboto Mono', monospace; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.15; }
   .v2-foot-lockup-phone .v2-sub i { font-style: normal; margin-right: 0.45em; }
   .v2-footer-inner { display: flex; flex-direction: column; }
   .v2-footer-top { display: contents; }
-  .v2-foot-lockup-phone { order: 1; }
+  .v2-foot-lockup-phone { display: flex; align-items: center; font-size: min(5.2vw, 1.26rem); order: 1; }
   .v2-footer-nav { order: 2; flex-direction: column; gap: 0.4rem; }
   .v2-footer-actions { order: 3; margin-top: 1.5rem; }
-  .v2-footer-bottom { order: 4; }
   .v2-footer-nav a { font-size: 1rem; }
-  .v2-footer-bottom { flex-direction: column; align-items: flex-start; }
+  .v2-footer-bottom { order: 4; flex-direction: column; align-items: flex-start; }
 }
-/* Stacked section label: CONTINUOUS on its own line above the label, with a bar down the left
-   (echoes the header lockup). Never wraps mid-label and never needs to shrink. */
-.v2-label { display: flex; flex-direction: column; border-left: 1px solid currentColor; padding-left: 0.6em; line-height: 1.25; }
-.v2-label-pre { font-weight: 400; opacity: 0.85; }
-/* In the dark green hero list, CONTINUOUS matches the bold weight of the label; the lighter treatment is for the sections below. */
-.dark-bold .v2-label-pre { font-weight: 700; opacity: 1; }
-/* On the green sections, "CONTINUOUS |" and the heading words share one line; if the heading is too long,
-   only the heading wraps, staying to the right of the pipe. */
-.dark-bold .v2-label { flex-direction: row; align-items: stretch; border-left: 0; padding-left: 0; }
-/* The divider is a rule, not a "|" character, so it spans both lines when the heading wraps. */
-.dark-bold .v2-label-pre { white-space: nowrap; flex: none; padding-right: 0.6em; border-right: 2px solid currentColor; }
-.dark-bold .v2-label-pre + span { padding-left: 0.6em; }
-/* Hero list: rules run the full content width and are one solid 2px line (colour set in the theme block), not the browser's default double stroke; the serif headlines are a little smaller (size 4 -> 3.4 on the site's heading scale). */
-.dark-bold h1 { --heading-1-size-value: 3.4; }
-.dark-bold .sqs-html-content hr { border: 0; }
 /* Hero headlines link to their sections: keep the lime, no underline until hover/focus. */
 /* The headline underline is a background line at the bottom of the link's box, not text-decoration, so it sits below the descenders (g, p, y) instead of cutting through them. */
-.dark-bold h1 a { color: inherit; text-decoration: none; display: inline-block; line-height: 1.15; padding-bottom: 0.32em; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0 2px; transition: background-size 0.15s ease; }
 .dark-bold h1 a:hover, .dark-bold h1 a:focus-visible { background-size: 100% 2px; }
 /* Hero labels link too: the <a> carries the label's row layout (name | section), inherits the white, underlines on hover/focus. */
-.dark-bold .v2-label > a { display: flex; flex-direction: row; align-items: stretch; color: inherit; text-decoration: none; }
 .dark-bold .v2-label > a:hover span:not(.v2-label-pre), .dark-bold .v2-label > a:focus-visible span:not(.v2-label-pre) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 /* Hamburger menu: keep the header dark green but make the link list white with dark green links,
    and show "Let's talk" as a compact dark green button with lime text. */
@@ -378,57 +287,50 @@ pre code a {
 .nx{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:rgba(17,17,17,.82);font-size:1.15rem;line-height:1.65}
 .nx *{box-sizing:border-box}
 .nx-sec,.nx-card{scroll-margin-top:calc(var(--v2-hh, 8rem) + 1.5rem)}.nx-sec{padding:5.5rem 6vw}
+.nx-lead a{color:var(--nx-lime);text-decoration:underline;text-underline-offset:.2em}
 .nx-in{max-width:1100px;margin:0 auto}
 .nx-narrow{max-width:760px}
 .nx-dark{background:var(--nx-green);color:rgba(255,255,255,.86)}
-.nx-tint{background:var(--nx-light)}
 .nx-label{font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0 0 1rem;color:var(--nx-green)}
-.nx-dark .nx-label{color:#fff}
-.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
+@media (min-width:901px){.nx-in:not(.nx-logos)>.nx-label{font-size:1.14rem}}
+.nx h1,.nx h2,.nx h3{font-family:'Inknut Antiqua Amp','Inknut Antiqua',serif;font-weight:600;line-height:1.25;margin:0 0 1.25rem;color:var(--nx-green)}
 .nx-dark h1,.nx-dark h2,.nx-dark h3{color:var(--nx-lime)}
 .nx h1{font-size:clamp(2.2rem,5vw,3.6rem)}
-.nx h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
-.nx h3{font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.6rem}
 .nx p{margin:0 0 1.1rem}
 .nx-lead{font-size:1.3rem;max-width:720px}
 .nx-btn{display:inline-block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem;padding:.9rem 1.5rem;border-radius:6px;background:var(--nx-lime);color:var(--nx-green)!important;text-decoration:none!important;margin:.5rem 1rem .5rem 0}
 .nx-btn.ghost{background:transparent;border:2px solid currentColor;color:inherit!important}
-.nx-dark .nx-btn.ghost{color:var(--nx-lime)!important}
 .nx-btn:hover{opacity:.88}
-.nx-grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
-.nx-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.nx-photo{aspect-ratio:4/5;border-radius:8px;background:var(--nx-light);border:2px dashed var(--nx-green);display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green)}
-.nx-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3rem}
-.nx-fact{border-top:6px solid var(--nx-lime);padding-top:1rem}
-.nx-fact b{display:block;font-family:'Inknut Antiqua',serif;font-weight:600;font-size:1.35rem;color:var(--nx-green);line-height:1.3;margin-bottom:.3rem}
-.nx-fact span{font-size:.95rem}
-.nx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.5rem 0}
-.nx-step{background:#fff;border-radius:8px;padding:2rem;border-top:6px solid var(--nx-green)}
-.nx-step .nx-label{margin-bottom:.5rem}
-.nx-step .nx-dur{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);margin-bottom:.8rem;display:block}
-.nx-card{border-top:6px solid var(--nx-lime);padding-top:1.25rem}
-.nx-card .nx-tag{font-family:'Roboto Mono',monospace;font-size:.85rem;color:var(--nx-green);display:block;margin-bottom:.8rem;font-style:italic}
-.nx-quote{font-family:'Inknut Antiqua',serif;font-size:1.25rem;line-height:1.55;color:var(--nx-green);border-left:6px solid var(--nx-lime);padding:.2rem 0 .2rem 1.4rem;margin:2rem 0 .4rem}
-.nx-cite{font-family:'Roboto Mono',monospace;font-size:.85rem;text-transform:uppercase;padding-left:1.4rem;border-left:6px solid var(--nx-lime);margin:0 0 1rem;display:block}
-.nx-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.nx-quotes .nx-quote{margin-top:0}
-.nx-dark .nx-quote{color:#fff}
-.nx-honest{background:#fff;border-left:6px solid var(--nx-green);padding:1.25rem 1.5rem;margin:2rem 0}
-.nx-path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
-.nx-path div{border-top:6px solid var(--nx-lime);padding-top:1rem}
-.nx-path b{font-family:'Roboto Mono',monospace;text-transform:uppercase;color:var(--nx-lime);display:block;margin-bottom:.4rem}
+@font-face{font-family:'Inknut Lining';font-style:normal;font-weight:600;size-adjust:110%;src:url(fonts/bitter-600-latin.woff2) format('woff2');unicode-range:U+0030-0039}
+.nx-label,.nx-dur,.nx-tag,.nx-cite,.nx-path b,.nx-btn,.nx-progress span{word-spacing:-.3em}
 .nx-progress{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
-.nx-progress span{font-family:'Roboto Mono',monospace;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
+.nx-progress span{font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px;border:2px solid var(--nx-lime);color:var(--nx-lime)}
 .nx-progress span.on{background:var(--nx-lime);color:var(--nx-green)}
 .nx-progress span.done{opacity:.6}
 .nx-qs{counter-reset:q;list-style:none;padding:0;margin:2rem 0}
 .nx-qs li{counter-increment:q;position:relative;padding:1.1rem 0 1.1rem 3.2rem;border-bottom:1px solid rgba(1,76,64,.15);font-size:1.2rem}
 .nx-qs li:before{content:counter(q);position:absolute;left:0;top:1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--nx-green);color:var(--nx-lime);font-family:'Roboto Mono',monospace;font-weight:700;display:flex;align-items:center;justify-content:center}
-mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospace;font-size:.8em;padding:.1em .35em;border-radius:3px}
-.nx-draftbar{position:fixed;bottom:12px;left:12px;z-index:9999;background:#111;color:#fff;font-family:'Roboto Mono',monospace;font-size:12px;padding:6px 10px;border-radius:4px;opacity:.85}
-@media (max-width:900px){.nx-grid2,.nx-grid3,.nx-steps,.nx-quotes{grid-template-columns:1fr}.nx-facts,.nx-path{grid-template-columns:1fr 1fr}.nx-sec{padding:4rem 6vw}.nx-photo{aspect-ratio:3/2}}
-@media (max-width:520px){.nx-facts,.nx-path{grid-template-columns:1fr}}
+.v5-mq:hover .v5-track { animation-play-state: paused; }
+@keyframes v5-mq { to { transform: translateX(calc(-50% - 1.75rem)); } }
+.v5-logo:hover img { filter: none; mix-blend-mode: multiply; opacity: 1; }
+/* Why Greg (desktop): wider text column, larger type, portrait pushed to the right edge */
+
+@media (max-width:900px){.nx-sec{padding:4rem 6vw}}
 </style>
+<style>/* Three-link header : links share the top row with the lockup and the button. */
+@media only screen and (min-width: 800px) {
+  .header-display-desktop { grid-template-columns: auto 1fr auto; grid-template-areas: "title nav cta"; column-gap: 2rem; row-gap: 0; }
+  .header-display-desktop .header-nav { padding: 0; border-top: 0; }
+  .header-display-desktop .header-nav-list { justify-content: flex-end; column-gap: clamp(1rem, 2.6vw, 2.75rem); }
+  .header-display-desktop .header-nav-item { font-size: clamp(.8rem, 1.5vw, 1rem); }
+  .header-display-desktop .header-cta { white-space: nowrap; }
+}
+</style>
+<style>/* Runt control: avoid one-word last lines in running text. */
+.nx p,.nx li,.nx blockquote{text-wrap:pretty}
+.nx-oh{text-wrap:balance}
+</style>
+<style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
 </head>
 
   <body
@@ -769,12 +671,6 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
 
 
 <style>
-    @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        .header-blur-background {
-            
-            
-        }
-    }
 </style>
       <div
         class="header-border"
@@ -876,67 +772,40 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
                 <!-- Nav -->
                 <div class="header-nav">
                   <div class="header-nav-wrapper">
-                    <nav class="header-nav-list">  
+                    <nav class="header-nav-list">
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#strategy"
+        href="/#about"
         data-animation-role="header-element"
         
       >
-        Strategy &amp; Execution
+        Why Greg
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#founders"
+        href="/offerings/"
         data-animation-role="header-element"
         
       >
-        Founder Success
+        Offerings
       </a>
     </div>
   
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="#leadership"
+        href="/offerings/#start"
         data-animation-role="header-element"
         
       >
-        Product Leadership
+        How we start
       </a>
     </div>
   
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#career"
-        data-animation-role="header-element"
-        
-      >
-        Product Career
-      </a>
-    </div>
-  
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="#incorruptible"
-        data-animation-role="header-element"
-        
-      >
-        Incorruptible Corp
-      </a>
-    </div>
-  
-  
-  
-
-
-
-                    </nav>
+                      </nav>
                   </div>
                 </div>
               
@@ -946,7 +815,7 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
             
             <!-- Actions -->
             <div class="header-actions header-actions--right">
-              <a class="header-cta sqs-button-element--primary" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" data-animation-role="header-element">Let's talk</a>
+              <a class="header-cta sqs-button-element--primary" href="/" data-animation-role="header-element">Back to site</a>
               
               
 
@@ -1047,62 +916,15 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
                 <div class="header-nav">
                   <div class="header-nav-wrapper">
                     <nav class="header-nav-list">
-                      
 
 
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="https://gregbiggers.com/coaching"
-        data-animation-role="header-element"
-        
-      >
-        Coaching
-      </a>
-    </div>
-  
-  
-  
-
-
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="https://gregbiggers.com/transformation"
-        data-animation-role="header-element"
-        
-      >
-        Transformation
-      </a>
-    </div>
-  
-  
-  
-
-
-  
-    <div class="header-nav-item header-nav-item--collection">
-      <a
-        href="https://gregbiggers.com/product-leadership"
-        data-animation-role="header-element"
-        
-      >
-        Product Leadership
-      </a>
-    </div>
-  
-  
-  
-
-
-  
-    <div class="header-nav-item header-nav-item--collection">
+<div class="header-nav-item header-nav-item--collection">
               <a
-        href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+        href="/"
         data-animation-role="header-element"
         
       >
-        Let's talk
+        Back to site
       </a>
     </div>
   
@@ -1196,8 +1018,8 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
       data-current-styles="{
                     &quot;layout&quot;: &quot;navRight&quot;,
                     &quot;action&quot;: {
-                      &quot;href&quot;: &quot;https://calendar.app.google/NNuYgKcXm4qLWgr1A&quot;,
-                      &quot;buttonText&quot;: &quot;Let's talk&quot;,
+                      &quot;href&quot;: &quot;/&quot;,
+                      &quot;buttonText&quot;: &quot;Back to site&quot;,
                       &quot;newWindow&quot;: false
                     },
                     &quot;showSocial&quot;: false,
@@ -1359,51 +1181,31 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
               <!-- Menu Navigation -->
 <div class="header-menu-nav-wrapper">            <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#strategy"
+                href="/#about"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Strategy &amp; Execution
+                  Why Greg
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#founders"
+                href="/offerings/"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Founder Success
+                  Offerings
                 </div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="#leadership"
+                href="/offerings/#start"
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Product Leadership
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="#career"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Product Career
-                </div>
-              </a>
-            </div>
-            <div class="container header-menu-nav-item header-menu-nav-item--collection">
-              <a
-                href="#incorruptible"
-                
-              >
-                <div class="header-menu-nav-item-content">
-                  Incorruptible Corp
+                  How we start
                 </div>
               </a>
             </div>
@@ -1417,10 +1219,10 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
                 class="btn v2-menu-cta"
-                href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+                href="/"
               >
                 <div class="header-menu-nav-item-content">
-                  Let's talk
+                  Back to site
                 </div>
               </a>
             </div>
@@ -1458,21 +1260,21 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
           
 
 <article class="sections nx" id="sections">
-<div class="nx-draftbar">DRAFT · Tom's proposal · not linked from the homepage</div>
 <section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 3rem)">
  <div class="nx-in nx-narrow">
   <div class="nx-progress"><span class="done">1 · Book ✓</span><span class="on">2 · Prepare</span><span>3 · Talk</span><span>4 · Decide</span></div>
-  <h1>You're booked. Here's how to make the most of it.</h1>
-  <p class="nx-lead">Thanks for booking. Before we talk, take ten minutes with the questions below. You don't need to send me anything. Just come with your answers in mind, and we'll get much further in our time together.</p>
+  <h1>You’re booked. Here’s how to make the most of it.</h1>
+  <p class="nx-when" id="nx-when" hidden></p>
+  <p class="nx-lead">Thanks for booking. Before we talk, take ten minutes with <a href="#questions">the questions below</a>. You don’t need to send me anything. Just come with your answers in mind, and we’ll get much further in our time together.</p>
  </div>
 </section>
-<section class="nx-sec">
+<section class="nx-sec" id="questions">
  <div class="nx-in nx-narrow">
   <p class="nx-label">Before our call</p>
   <ol class="nx-qs">
    <li>What would have to be true in 90 days for you to call this a great quarter?</li>
    <li>Who is your best customer today, and why did they buy?</li>
-   <li>What's the one decision you keep putting off?</li>
+   <li>What’s the one decision you keep putting off?</li>
    <li>Where does execution stall: strategy, team, or time?</li>
    <li>Who else needs to be part of a decision like this?</li>
   </ol>
@@ -1503,14 +1305,14 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
         <a href="/">Greg Biggers</a><span class="v2-sub"><span><i aria-hidden="true">|</i>continuous</span><span><i aria-hidden="true">|</i>coaching</span></span>
       </div>
       <div class="v2-footer-actions">
-        <a class="v2-foot-cta" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Let's talk</a>
+        <a class="v2-foot-cta" href="/">Back to site</a>
         <div class="v2-footer-contact">
           <a class="v2-footer-icon" href="https://twitter.com/bigs" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#twitter-unauth-icon"></use></svg></a>
           <a class="v2-footer-icon" href="https://www.linkedin.com/in/gregbiggers/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#linkedin-unauth-icon"></use></svg></a>
         </div>
       </div>
     </div>
-    <nav class="v2-footer-nav" aria-label="Footer"><a href="#strategy">Strategy &amp; Execution</a><a href="#founders">Founder Success</a><a href="#leadership">Product Leadership</a><a href="#career">Product Career</a><a href="#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav" aria-label="Footer"><a href="/offerings/#strategy">Strategy &amp; Execution</a><a href="/offerings/#leadership">Product Leadership</a><a href="/offerings/#career">Career Jumpstart</a><a href="/offerings/#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
@@ -1543,14 +1345,32 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   window.addEventListener('scroll', compact, { passive: true });
   compact();
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.header-nav-list a[href^="#"]'));
-  var pairs = links.map(function (a) { return { a: a, el: document.querySelector(a.getAttribute('href')) }; })
-                   .filter(function (p) { return p.el; });
+  var path = location.pathname.replace(/index\.html$/, '');
+  var SPEC = {
+    '/': [['#about', ['about']], ['#start', ['start']]],
+    '/offerings/': [['/offerings/', null], ['#start', ['start']]]
+  }[path] || [];
+  var items = SPEC.map(function (s) {
+    var as = Array.prototype.slice.call(document.querySelectorAll('.header-nav-list a[href="' + s[0] + '"]'));
+    as.forEach(function (a) { a.dataset.cur0 = a.getAttribute('aria-current') || ''; });
+    return { as: as, els: s[1] && s[1].map(function (id) { return document.getElementById(id); }).filter(Boolean) };
+  });
   function update() {
-    var line = (header ? header.offsetHeight : 0) + 24, current = null;
-    pairs.forEach(function (p) { if (p.el.getBoundingClientRect().top <= line) current = p; });
-    pairs.forEach(function (p) {
-      if (p === current) p.a.setAttribute('aria-current', 'true'); else p.a.removeAttribute('aria-current');
+    var line = (header ? header.offsetHeight : 0) + 24, current = -1;
+    items.forEach(function (it, i) {
+      var hit = !it.els, last = i === items.length - 1;
+      (it.els || []).forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if ((r.top <= line || (last && r.top <= window.innerHeight * 0.5)) && r.bottom > line) hit = true;
+      });
+      if (hit) current = i;
+    });
+    items.forEach(function (it, i) {
+      it.as.forEach(function (a) {
+        if (i === current) a.setAttribute('aria-current', 'true');
+        else if (a.dataset.cur0) a.setAttribute('aria-current', a.dataset.cur0);
+        else a.removeAttribute('aria-current');
+      });
     });
   }
   window.addEventListener('scroll', update, { passive: true });
@@ -1558,5 +1378,22 @@ mark.nx-todo{background:#fff3a6;color:#5a4a00;font-family:'Roboto Mono',monospac
   update();
 })();
 </script>
+<script>
+(function () {
+  try {
+    var p = new URLSearchParams(location.search);
+    if (!p.get("start")) return;
+    var s = new Date(p.get("start")), e = p.get("end") ? new Date(p.get("end")) : null;
+    if (isNaN(s)) return;
+    var day = new Intl.DateTimeFormat(undefined, { weekday: "long", month: "long", day: "numeric" }).format(s);
+    var t = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" });
+    var tz = new Intl.DateTimeFormat(undefined, { timeZoneName: "short" }).formatToParts(s).filter(function (x) { return x.type === "timeZoneName"; })[0];
+    var el = document.getElementById("nx-when");
+    el.textContent = day + " · " + t.format(s) + (e && !isNaN(e) ? "–" + t.format(e) : "") + (tz ? " " + tz.value : "");
+    el.hidden = false;
+  } catch (err) {}
+})();
+</script>
+<script src="/cal.js" defer></script>
 </body>
 </html>

@@ -118,10 +118,11 @@
   .v4-dark h2 { color: hsl(48, 38%, 94%); }
   .v4-sec p { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.1rem; }
   .v4-grid2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
-  .v4-photo { aspect-ratio: 4 / 5; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
-  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+  .v4-photo { box-sizing: border-box; aspect-ratio: 1 / 1; max-height: 340px; border: 2px dashed hsl(var(--darkAccent-hsl)); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: 'Roboto Mono', monospace; word-spacing: -0.3em; font-size: 0.85rem; color: hsl(var(--darkAccent-hsl)); }
+  .v4-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
   .v4-fact { border-top: 6px solid hsl(var(--accent-hsl)); padding-top: 1rem; }
-  .v4-fact b { display: block; font-family: 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
+  @font-face { font-family: 'Inknut Lining'; font-style: normal; font-weight: 600; size-adjust: 110%; src: url(/fonts/bitter-600-latin.woff2) format('woff2'); unicode-range: U+0030-0039; }
+  .v4-fact b { display: block; font-family: 'Inknut Lining', 'Inknut Antiqua', serif; font-weight: 600; font-size: 1.15rem; color: hsl(var(--darkAccent-hsl)); margin-bottom: 0.35rem; }
   .v4-fact span { font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1rem; line-height: 1.45; display: block; }
   .v4-path { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2.5rem 0; }
   .v4-path > div { border-top: 3px solid hsl(var(--accent-hsl)); padding-top: 1rem; font-family: 'Helvetica Neue', Inter, Arial, sans-serif; font-size: 1.05rem; line-height: 1.5; }
@@ -167,7 +168,13 @@
   @keyframes v5-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
   @media (prefers-reduced-motion: reduce) { .page-section.dark-bold section.v5-top > a.v5-scroll { animation: none; } }
   /* V5: logo wall (stub) */
-  .v5-logos { margin-top: 3.5rem; }
+  .v5-logos { margin-top: 2rem; }
+  /* Why Greg: compact so the whole pane (incl. logos) fits one screen on desktop */
+  #about.v4-sec { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  #about.v4-sec h2 { font-size: clamp(1.7rem, 2.9vw, 2.2rem); margin-bottom: 0.9rem; }
+  #about.v4-sec .v4-grid2 p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 0.9rem; }
+  /* tablets (portrait): keep text and portrait side by side and the four facts in one row */
+  @media (min-width: 701px) and (max-width: 900px) { #about .v4-grid2 { grid-template-columns: 1.7fr 1fr; gap: 2rem; } #about .v4-photo { aspect-ratio: 1 / 1; max-height: 260px; } #about .v4-facts { grid-template-columns: repeat(4, 1fr); gap: 1rem; } #about .v4-fact b { font-size: 1.05rem; } #about .v4-fact span { font-size: 0.92rem; } }
   .v5-logos .v4-label { margin-bottom: 1.25rem; }
   .v5-tight { letter-spacing: -0.2em; }
   .v5-tight2 { letter-spacing: -0.04em; }
@@ -959,7 +966,7 @@ pre code a {
         data-animation-role="header-element"
         
       >
-        Product Career
+        Career Jumpstart
       </a>
     </div>
   
@@ -989,7 +996,7 @@ pre code a {
             
             <!-- Actions -->
             <div class="header-actions header-actions--right">
-              <a class="header-cta sqs-button-element--primary" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" data-animation-role="header-element">Let's talk</a>
+              <a class="header-cta sqs-button-element--primary" href="https://cal.com/continuous-book/25min" data-animation-role="header-element">Let’s talk</a>
               
               
 
@@ -1141,11 +1148,11 @@ pre code a {
   
     <div class="header-nav-item header-nav-item--collection">
               <a
-        href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+        href="https://cal.com/continuous-book/25min"
         data-animation-role="header-element"
         
       >
-        Let's talk
+        Let’s talk
       </a>
     </div>
   
@@ -1239,7 +1246,7 @@ pre code a {
       data-current-styles="{
                     &quot;layout&quot;: &quot;navRight&quot;,
                     &quot;action&quot;: {
-                      &quot;href&quot;: &quot;https://calendar.app.google/NNuYgKcXm4qLWgr1A&quot;,
+                      &quot;href&quot;: &quot;https://cal.com/continuous-book/25min&quot;,
                       &quot;buttonText&quot;: &quot;Let's talk&quot;,
                       &quot;newWindow&quot;: false
                     },
@@ -1436,7 +1443,7 @@ pre code a {
                 
               >
                 <div class="header-menu-nav-item-content">
-                  Product Career
+                  Career Jumpstart
                 </div>
               </a>
             </div>
@@ -1460,10 +1467,10 @@ pre code a {
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
                 class="btn v2-menu-cta"
-                href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+                href="https://cal.com/continuous-book/25min"
               >
                 <div class="header-menu-nav-item-content">
-                  Let's talk
+                  Let’s talk
                 </div>
               </a>
             </div>
@@ -1728,7 +1735,7 @@ pre code a {
 <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: center; white-space: pre-wrap; font-size: 1.5rem; padding-top: 1.5rem;"><span style="display:block;">To win, you need someone who has sat where you sit, and can take you <span style="white-space: nowrap;">further.</span></span><span style="display:block; margin-top:0.9em;">We work together to get the strategy right, then help you execute relentlessly.</span><span style="display:block; margin-top:0.9em;">Succeed faster with <span class="v2-cc" style="font-family: 'Roboto Mono', monospace; text-transform: uppercase; font-weight: 500; letter-spacing: 0.02em; word-spacing: -0.3em; font-size: 0.92em; white-space: nowrap;">continuous coaching</span><span class="v2-from" style="white-space: nowrap;">from Greg Biggers.</span></span></p>
 
 
-<div class="v5-cta"><a href="https://calendar.app.google/NNuYgKcXm4qLWgr1A" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let's talk</a></div>
+<div class="v5-cta"><a href="https://cal.com/continuous-book/25min" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">Let’s talk</a></div>
 <a class="v5-scroll" href="#about" aria-label="Scroll down">↓</a>
 </section>
 </div>
@@ -1767,12 +1774,12 @@ pre code a {
   data-button-type="primary"
 >
   <a
-    href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+    href="https://cal.com/continuous-book/25min"
     class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
     data-sqsp-button
     
   >
-    Let's talk
+    Let’s talk
   </a>
 </div>
 </div></div></div></div></div>
@@ -1786,20 +1793,20 @@ pre code a {
  <div class="v4-in v4-grid2">
   <div>
    <p class="v4-label">Why Greg</p>
-   <h2>I’ve been exactly where you are.</h2>
-   <p>I know the early-stage founder’s math: one big deal that’s supposed to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as a founder. <mark class="v4-todo">GREG: 1 to 2 sentences: which company, which role, what came of it</mark></p>
-   <p>I’ve also sat on the other side of the table, advising startups (BadgeList about ten years ago, <mark class="v4-todo">GREG: further examples</mark>) and leading teams whose people still introduce me to theirs. Today, coaching is my full-time work.</p>
+   <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
+   <p>I know the pressure: one big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. Unexplained friction, breakthrough user growth, hard revenue-based choices, and the receipts in market value.</p>
+   <p>Today, coaching growth is my full-time work. I focus on the moments where a talented team has the signal but not yet the strategy and execution to win.</p>
   </div>
-  <div class="v4-photo">Portrait of Greg</div>
+  <div class="v4-photo">Portrait of Greg coming soon</div>
  </div>
  <div class="v4-in v4-facts">
-  <div class="v4-fact"><b>27 years</b><span>in product and company leadership</span></div>
-  <div class="v4-fact"><b>Founder</b><span>Experts Exchange, Genomera, Akimbo</span></div>
-  <div class="v4-fact"><b>Startup advisor</b><span>Earmark, BadgeList, and other confidential engagements</span></div>
-  <div class="v4-fact"><b>Hands-on with AI</b><span><mark class="v4-todo">GREG: context</mark></span></div>
+  <div class="v4-fact"><b>27 Years of Growth</b><span>Product success.<br>Revenue growth.<br>Company value.</span></div>
+  <div class="v4-fact"><b>3X Founder</b><span>Experts Exchange<br>Genomera<br>Akimbo</span></div>
+  <div class="v4-fact"><b>Startup Advisor</b><span>Earmark<br>BadgeList<br>Many more (NDA)</span></div>
+  <div class="v4-fact"><b>Hands-on with AI</b><span>AI/ML at Airship, AdRoll.<br>CPO at BlueLightAI.<br>AI for teams’ day-to-day.</span></div>
  </div>
  <div class="v4-in v5-logos">
-  <p class="v4-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped <mark class="v4-todo">GREG: logos, with permission</mark></p>
+  <p class="v4-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="v5-forest" x="0" y="0" width="1" height="1" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feFlood flood-color="#ffffff" result="w"/><feMerge result="flat"><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge><feColorMatrix in="flat" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.204  0 0 0 0 0.157  -0.2445 -0.8225 -0.083 0 1.15"/></filter></svg>
   <div class="v5-mq">
    <div class="v5-track">
@@ -2054,7 +2061,7 @@ pre code a {
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#leadership"><span class="v2-label-pre">Continuous</span><span>Product Leadership</span></a></h4>
   <h1 style="text-align:left;white-space:pre-wrap;"><a href="#leadership">Taste Is Not Enough</a></h1>
   <hr />
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#career"><span class="v2-label-pre">Continuous</span><span>Product Career</span></a></h4>
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#career"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></a></h4>
   <h1 style="text-align:left;white-space:pre-wrap;"><a href="#career">Ready for the Next Chair</a></h1>
   <hr />
   <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;color:#fff;"><a href="#incorruptible"><span class="v2-label-pre">Continuous</span><span>Incorruptible Corporations</span></a></h4>
@@ -2096,12 +2103,12 @@ pre code a {
   data-button-type="primary"
 >
   <a
-    href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+    href="https://cal.com/continuous-book/25min"
     class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
     data-sqsp-button
     
   >
-    Let's talk
+    Let’s talk
   </a>
 </div>
 </div></div></div></div></div>
@@ -2653,12 +2660,12 @@ pre code a {
 </div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Get the strategy right, then ship it.</strong></p>
   <p class="v2-quote" style="white-space: pre-wrap;">“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p>
   <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Chief Revenue Officer</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Get the strategy right, then ship it.</strong></p>
   <h4 style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;white-space:pre-wrap;margin:2rem 0 0.5rem;">Strategy</h4>
   <p class="v4-dur">About a quarter</p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">We interrogate the team and the market until your answers to the fundamental questions are written down:</p>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">We interrogate the market until your answers to the fundamental questions are written down:</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Markets and Market Segments</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Ideal Customer Profile</p></li>
@@ -2994,13 +3001,12 @@ pre code a {
 </div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <p class="v2-quote" style="white-space: pre-wrap;">“A great founder coach who really delivers. I would follow Greg into the darkness.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VC Coach</p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Founders don’t need more advice—they need a partner who has sat in the chair.</strong></p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Ongoing coaching from seed to Series C: a fortnightly deep call, with texts in between, on whatever is holding the company back.</p>
+  <p class="v2-quote" style="white-space: pre-wrap;">“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p>
+  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VC Coach</p>
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Ongoing coaching from Seed to Series C: a fortnightly deep call, with texts in between, on whatever is holding the company back.</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Product-Market Fit: who needs you most, and how to find more of them</p></li>
-    <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">ICP: an ideal customer profile built on evidence, not hope</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Scaling: repeatable sales and distribution</p></li>
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0;">Opening the founder bottleneck: decisions, velocity, and who owns what</p></li>
   </ul>
@@ -3319,9 +3325,9 @@ pre code a {
 </div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <p class="v2-quote" style="white-space: pre-wrap;">“Greg helps us collaborate with executive stakeholders better than anyone I’ve seen.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Founder, VP Engineering</p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Taste is not enough—in the age of AI, the difference is judgment.</strong></p>
+  <p class="v2-quote" style="white-space: pre-wrap;">“Greg helps us collaborate with executive stakeholders better than anyone I<span class="ap">’</span>ve seen.”</p>
+  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—Founder, VP Engineering</p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">AI makes building faster and options endless. Deciding what to ship, what to stop, and what will change outcomes takes judgment, and new ways of working across Product, Design, and Engineering.</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Judgment: deciding what to build, and what not to</p></li>
@@ -3624,7 +3630,7 @@ pre code a {
   }
 
 </style><div class="fluid-engine fe-67ee7183394e07153b84874f"><div class="fe-block fe-block-67ee7183c4fe6ff84abefba0"><div class="sqs-block horizontalrule-block sqs-block-horizontalrule" data-block-type="47" id="block-67ee7183c4fe6ff84abefba0"><div class="sqs-block-content"><hr /></div></div></div><div class="fe-block fe-block-67ee7183fce371d01d81e4c1"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee7183fce371d01d81e4c1"><div class="sqs-block-content">
-  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Product Career</span></h4>
+  <h4 class="v2-label" style="text-align:left;white-space:pre-wrap;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;"><span class="v2-label-pre">Continuous</span><span>Career Jumpstart</span></h4>
 <div class="sqs-html-content">
   <h2 style="white-space:pre-wrap;">Product Career Jumpstart</h2>
 </div>
@@ -3644,9 +3650,9 @@ pre code a {
 </div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <p class="v2-quote" style="white-space: pre-wrap;">“Greg is the best coach I’ve ever seen. Totally upgraded my personal firmware.”</p>
-  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VP Product</p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>The jump to VP or CPO is a different job—not a bigger version of the old one.</strong></p>
+  <p class="v2-quote" style="white-space: pre-wrap;">“Greg is the best coach I<span class="ap">’</span>ve ever seen. Totally upgraded my personal firmware.”</p>
+  <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;">—VP Product</p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">For senior product managers and directors preparing to step up: how to lead leaders, own strategy, and earn the room.</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Leading through other leaders, not around them</p></li>
@@ -3968,9 +3974,9 @@ pre code a {
 </div></div></div><div class="fe-block fe-block-67ee71839b13b5d7c08e1c32"><div class="sqs-block html-block sqs-block-html" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" id="block-67ee71839b13b5d7c08e1c32"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
+  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Everyone wants a company that stays true to its mission—few build the structures that make it last.</strong></p>
   <p class="v2-quote" style="white-space: pre-wrap;">“I taught people how to build something worth <span style="white-space: nowrap;">protecting—but</span> not how to protect it.”</p>
   <p style="text-align:left;font-family:'Roboto Mono', monospace;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;font-size:0.85rem;margin:0 0 1.5em;word-spacing:-0.4em;">—Eric Ries, <em>Incorruptible</em></p>
-  <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;"><strong>Everyone wants a company that stays true to its mission—few build the structures that make it last.</strong></p>
   <p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap;">Enthusiasm for Eric Ries’s <em>Incorruptible</em> is growing. We guide it into execution, designing the governance and corporate structures that fit your mission and your business:</p>
   <ul style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; margin: 0 0 1em; padding: 1rem 1.5rem 1rem 2.75rem; background: hsla(var(--accent-hsl), 0.3); border-radius: 20px;">
     <li><p style="font-family: 'Helvetica Neue', Inter, Arial, sans-serif; text-align: left; white-space: pre-wrap; margin: 0 0 0.45em;">Mission-Lock: the purpose, and codifying the mission</p></li>
@@ -4174,7 +4180,7 @@ pre code a {
   <div class="v4-path">
    <div><b>1 · Book</b>Pick a time.</div>
    <div><b>2 · Prepare</b>A few questions to think through.</div>
-   <div><b>3 · Talk</b>30 minutes <mark class="v4-todo">GREG: confirm length</mark> on where you are and what’s in the way.</div>
+   <div><b>3 · Talk</b>25 minutes on where you are and what’s in the way.</div>
    <div><b>4 · Decide</b>If there’s a fit, a written proposal.</div>
   </div>
  </div>
@@ -4397,7 +4403,7 @@ pre code a {
 </style><div class="fluid-engine fe-67ee5a37a696465965e7f00a"><div class="fe-block fe-block-909ab9fcdf938fd078ba"><div class="sqs-block html-block sqs-block-html sqs-background-enabled" data-blend-mode="NORMAL" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:20.0&#125;&#125;" id="block-909ab9fcdf938fd078ba"><div class="sqs-block-content">
 
 <div class="sqs-html-content">
-  <pre style="text-align:center;"><code>take some action</code></pre><h2 style="text-align:center;white-space:pre-wrap;">Let’s grow yourself and your business together.</h2><br>
+  <pre style="text-align:center;"><code>take some action</code></pre><h2 style="text-align:center;white-space:pre-wrap;">Let<span class="ap">’</span>s grow your product, your business, and yourself.</h2><br>
 </div>
 
 
@@ -4452,12 +4458,12 @@ pre code a {
   data-button-type="primary"
 >
   <a
-    href="https://calendar.app.google/NNuYgKcXm4qLWgr1A"
+    href="https://cal.com/continuous-book/25min"
     class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"
     data-sqsp-button
     
   >
-    Let's talk
+    Let’s talk
   </a>
 </div>
 </div></div></div></div></div>
@@ -4666,14 +4672,14 @@ pre code a {
         <a href="/">Greg Biggers</a><span class="v2-sub"><span><i aria-hidden="true">|</i>continuous</span><span><i aria-hidden="true">|</i>coaching</span></span>
       </div>
       <div class="v2-footer-actions">
-        <a class="v2-foot-cta" href="https://calendar.app.google/NNuYgKcXm4qLWgr1A">Let's talk</a>
+        <a class="v2-foot-cta" href="https://cal.com/continuous-book/25min">Let’s talk</a>
         <div class="v2-footer-contact">
           <a class="v2-footer-icon" href="https://twitter.com/bigs" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#twitter-unauth-icon"></use></svg></a>
           <a class="v2-footer-icon" href="https://www.linkedin.com/in/gregbiggers/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 64 64" aria-hidden="true"><use xlink:href="#linkedin-unauth-icon"></use></svg></a>
         </div>
       </div>
     </div>
-    <nav class="v2-footer-nav" aria-label="Footer"><a href="#strategy">Strategy &amp; Execution</a><a href="#founders">Founder Success</a><a href="#leadership">Product Leadership</a><a href="#career">Product Career</a><a href="#incorruptible">Incorruptible Corp</a></nav>
+    <nav class="v2-footer-nav" aria-label="Footer"><a href="#strategy">Strategy &amp; Execution</a><a href="#founders">Founder Success</a><a href="#leadership">Product Leadership</a><a href="#career">Career Jumpstart</a><a href="#incorruptible">Incorruptible Corp</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
@@ -4721,5 +4727,6 @@ pre code a {
   update();
 })();
 </script>
+<script src="/cal.js" defer></script>
 </body>
 </html>
