@@ -914,30 +914,26 @@ pre code a {
 .nx-start-head h2{margin:0}
 .nx-avatar{width:96px;height:96px!important;flex:0 0 96px;border-radius:50%;object-fit:cover;object-position:50% 35%;border:3px solid var(--nx-lime)}
 @media (max-width:600px){.nx-avatar{width:72px;height:72px!important;flex-basis:72px}.nx-start-head{gap:1rem}}
-/* Hero with photo and logos, Why Greg photo on phones (tom-draft) */
-.nx-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:3.5rem;align-items:stretch}
-.nx-hero-grid>*{min-width:0}
-.nx-hero-photo{width:100%;height:100%!important;max-height:none!important;object-fit:cover;object-position:50% 30%;border-radius:8px;display:block}
-.nx-hero-text>:last-child{margin-bottom:0}
+/* Hero: centered text and logos; Why Greg photo right on desktop, under the heading on phones (tom-draft) */
 .nx-logos-hero{margin-top:3.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
 .nx-logos-hero .nx-label{color:hsl(160,22%,82%)!important}
 .nx-logos-hero .v5-logo img{filter:url(#v5-mint);opacity:.9}
 .nx-logos-hero .v5-logo:hover img{filter:url(#v5-mint);mix-blend-mode:normal;opacity:1}
-@media (min-width:901px){.nx-hero.nx-sec{padding-top:calc(var(--v2-hh, 8rem) + 6rem)!important;padding-bottom:5.5rem!important}
-.nx-hero-grid{grid-template-columns:minmax(0,1fr) 340px;gap:5rem;align-items:center}
-.nx-hero-photo{height:auto!important;aspect-ratio:4/5}
-.nx-logos-hero{margin-top:5rem}}
-@media (max-width:900px){.nx-hero.nx-sec{padding-top:calc(var(--v2-hh, 8rem) + 1rem)!important;padding-bottom:2.5rem!important}
+#about img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%;display:none}
+@media (min-width:901px){
+.nx-hero.nx-sec{padding-top:calc(var(--v2-hh, 8rem) + 6rem)!important;padding-bottom:5rem!important}
+.nx-hero h1{font-size:clamp(2.8rem,5.4vw,4.3rem)}
+.nx-hero .nx-lead{max-width:720px;font-size:1.2rem}
+.nx-logos-hero{margin-top:5rem}
+.nx-logos-hero .nx-label{margin-bottom:1rem}
+#about img.nx-photo-desk{display:block;aspect-ratio:1/1;border-radius:8px}}
+@media (max-width:900px){
+.nx-hero.nx-sec{padding-top:calc(var(--v2-hh, 8rem) + 1rem)!important;padding-bottom:2.5rem!important}
 .nx-hero h1{text-wrap:pretty;max-width:none;margin-bottom:1rem}
 .nx-hero .nx-lead{max-width:none;margin-bottom:1.4rem}
 .nx-hero .nx-cta>.nx-btn{width:100%}
-.nx-logos-hero{margin-top:2.25rem;padding-top:1.5rem}}
-#about .nx-grid2{grid-template-columns:minmax(0,1fr)!important}
-#about .nx-grid2>div{max-width:62rem}
-#about img.nx-photo{display:none;height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%}
-@media (max-width:900px){.nx-hero-grid{grid-template-columns:minmax(0,1fr);gap:0}.nx-hero-photo{display:none}.nx-logos-hero{margin-top:3rem}
-#about img.nx-photo{display:block;width:220px;max-width:100%;aspect-ratio:1/1;border-radius:8px;margin:0 0 1.2rem}}
-
+.nx-logos-hero{margin-top:2.25rem;padding-top:1.5rem}
+#about img.nx-photo-mob{display:block;width:220px;max-width:100%;aspect-ratio:1/1;border-radius:8px;margin:0 0 1.2rem}}
 </style>
 
 <!-- Burger -->
@@ -1361,7 +1357,6 @@ pre code a {
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="/offerings/#strategy">See how it works</a></div>
   </div>
-  <img class="nx-hero-photo" src="/assets/photos/greg-calm-square.webp" alt="Greg Biggers" width="1237" height="1026" fetchpriority="high">
  </div>
  <div class="nx-in nx-logos nx-logos-hero">
   <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
@@ -1407,10 +1402,11 @@ pre code a {
   <div>
    <p class="nx-label">Why Greg</p>
    <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
-   <img class="nx-photo" src="/assets/photos/greg-calm-square.webp" alt="Portrait of Greg Biggers" width="1237" height="1026" loading="lazy">
+   <img class="nx-photo nx-photo-mob" src="/assets/photos/greg-calm-square.webp" alt="Portrait of Greg Biggers" width="1237" height="1026" loading="lazy">
    <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
    <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
   </div>
+  <img class="nx-photo nx-photo-desk" src="/assets/photos/greg-calm-square.webp" alt="" width="1237" height="1026" loading="lazy">
  </div>
  <div class="nx-in nx-facts">
   <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
