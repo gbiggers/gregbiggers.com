@@ -1344,14 +1344,32 @@ pre code a {
   window.addEventListener('scroll', compact, { passive: true });
   compact();
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.header-nav-list a[href^="#"]'));
-  var pairs = links.map(function (a) { return { a: a, el: document.querySelector(a.getAttribute('href')) }; })
-                   .filter(function (p) { return p.el; });
+  var path = location.pathname.replace(/index\.html$/, '');
+  var SPEC = {
+    '/': [['#about', ['about']], ['/offerings/', ['offerings', 'more']], ['#start', ['start']]],
+    '/offerings/': [['/offerings/', null], ['#start', ['start']]]
+  }[path] || [];
+  var items = SPEC.map(function (s) {
+    var as = Array.prototype.slice.call(document.querySelectorAll('.header-nav-list a[href="' + s[0] + '"]'));
+    as.forEach(function (a) { a.dataset.cur0 = a.getAttribute('aria-current') || ''; });
+    return { as: as, els: s[1] && s[1].map(function (id) { return document.getElementById(id); }).filter(Boolean) };
+  });
   function update() {
-    var line = (header ? header.offsetHeight : 0) + 24, current = null;
-    pairs.forEach(function (p, i) { var r = p.el.getBoundingClientRect(), last = i === pairs.length - 1; if ((r.top <= line || (last && r.top <= window.innerHeight * 0.5)) && r.bottom > line) current = p; });
-    pairs.forEach(function (p) {
-      if (p === current) p.a.setAttribute('aria-current', 'true'); else p.a.removeAttribute('aria-current');
+    var line = (header ? header.offsetHeight : 0) + 24, current = -1;
+    items.forEach(function (it, i) {
+      var hit = !it.els, last = i === items.length - 1;
+      (it.els || []).forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if ((r.top <= line || (last && r.top <= window.innerHeight * 0.5)) && r.bottom > line) hit = true;
+      });
+      if (hit) current = i;
+    });
+    items.forEach(function (it, i) {
+      it.as.forEach(function (a) {
+        if (i === current) a.setAttribute('aria-current', 'true');
+        else if (a.dataset.cur0) a.setAttribute('aria-current', a.dataset.cur0);
+        else a.removeAttribute('aria-current');
+      });
     });
   }
   window.addEventListener('scroll', update, { passive: true });
