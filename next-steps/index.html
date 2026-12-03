@@ -1346,7 +1346,7 @@ pre code a {
 
   var path = location.pathname.replace(/index\.html$/, '');
   var SPEC = {
-    '/': [['#about', ['about']], ['/offerings/', ['offerings', 'more']], ['#start', ['start']]],
+    '/': [['#about', ['about']], ['#start', ['start']]],
     '/offerings/': [['/offerings/', null], ['#start', ['start']]]
   }[path] || [];
   var items = SPEC.map(function (s) {
