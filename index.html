@@ -909,15 +909,10 @@ pre code a {
     height: 3px;
   }
 
-/* Greg photos (tom-draft) */
-.nx-hero-grid{display:grid;grid-template-columns:1fr 300px;gap:4rem;align-items:center}
-.nx-hero-photo{width:100%;height:auto!important;max-height:none!important;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:8px;display:block}
-img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%;display:block;height:auto}
-.nx-start-head{display:flex;align-items:center;gap:1.5rem}
-.nx-start-head h2{margin:0}
-.nx-avatar{width:96px;height:96px!important;flex:0 0 96px;border-radius:50%;object-fit:cover;object-position:50% 35%;border:3px solid var(--nx-lime)}
-@media (max-width:900px){.nx-hero-grid{grid-template-columns:1fr;gap:2rem}.nx-hero-photo{order:-1;max-width:220px;aspect-ratio:1/1;border-radius:50%}img.nx-photo{aspect-ratio:1/1;max-width:260px;max-height:none}}
-@media (max-width:600px){.nx-avatar{width:72px;height:72px!important;flex-basis:72px}.nx-start-head{gap:1rem}}
+/* Greg photo (tom-draft): hero on phones/tablets, Why Greg on desktop */
+.nx-hero-photo{display:none}
+img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit:cover;object-position:50% 30%;display:block}
+@media (max-width:900px){.nx-hero-photo{display:block;width:180px;height:180px!important;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:0 0 2rem}#about img.nx-photo{display:none}}
 
 </style>
 
@@ -1336,14 +1331,12 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
 
 <!-- 1 HERO -->
 <section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem">
- <div class="nx-in nx-hero-grid">
-  <div>
+ <div class="nx-in">
+  <img class="nx-hero-photo" src="/assets/photos/greg-calm-square.webp" alt="Greg Biggers" width="1237" height="1026">
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Let’s talk</a><a class="nx-btn ghost" href="/offerings/#strategy">See how it works</a></div>
   <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
-  </div>
-  <img class="nx-hero-photo" src="/assets/photos/greg-smile-square.webp" alt="Greg Biggers" width="1302" height="1080" fetchpriority="high">
  </div>
 </section>
 
@@ -1432,7 +1425,7 @@ img.nx-photo{height:auto!important;padding:0;border:0;background:none;object-fit
 <section class="nx-sec nx-dark" id="start">
  <div class="nx-in">
   <p class="nx-label">How we start</p>
-  <div class="nx-start-head"><img class="nx-avatar" src="/assets/photos/greg-smile-wide.webp" alt="" width="1616" height="1080" loading="lazy"><h2>Let’s grow your product, your business, and yourself.</h2></div>
+  <h2>Let’s grow your product, your business, and yourself.</h2>
   <p class="nx-lead">No pitch deck, no pressure. Just an honest conversation about where you are and where you want to go.</p>
   <div class="nx-path">
    <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
