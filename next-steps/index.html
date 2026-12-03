@@ -1349,7 +1349,7 @@ pre code a {
                    .filter(function (p) { return p.el; });
   function update() {
     var line = (header ? header.offsetHeight : 0) + 24, current = null;
-    pairs.forEach(function (p) { if (p.el.getBoundingClientRect().top <= line) current = p; });
+    pairs.forEach(function (p, i) { var r = p.el.getBoundingClientRect(), last = i === pairs.length - 1; if ((r.top <= line || (last && r.top <= window.innerHeight * 0.5)) && r.bottom > line) current = p; });
     pairs.forEach(function (p) {
       if (p === current) p.a.setAttribute('aria-current', 'true'); else p.a.removeAttribute('aria-current');
     });
