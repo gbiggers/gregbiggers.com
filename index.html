@@ -389,6 +389,10 @@ pre code a {
 }
 </style>
 <script>(function(){if(/^#(strategy|founders|leadership|career|incorruptible)$/.test(location.hash))location.replace("/offerings/"+location.hash)})();</script>
+<style>/* Home portrait: a real photo in the placeholder slot. Square at every width. */
+.nx-photo.nx-photo-img{display:block;padding:0;border:0;background:none;object-fit:cover;aspect-ratio:1/1;height:auto}
+@media (max-width:900px){.nx-photo.nx-photo-img{aspect-ratio:1/1;max-width:360px;width:100%}}
+</style>
 <style>/* Runt control: avoid one-word last lines in running text. */
 .nx p,.nx li,.nx blockquote{text-wrap:pretty}
 .nx-oh,.nx-dark .nx-proof p{text-wrap:balance}
@@ -1344,7 +1348,7 @@ pre code a {
    <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
    <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
   </div>
-  <div class="nx-photo">Portrait of Greg coming soon</div>
+  <img class="nx-photo nx-photo-img" src="/images/greg-portrait-1200.jpg" srcset="/images/greg-portrait-600.jpg 600w, /images/greg-portrait-1200.jpg 1200w" sizes="(min-width: 901px) 300px, 360px" width="1200" height="1200" alt="Greg Biggers" loading="lazy" decoding="async">
  </div>
  <div class="nx-in nx-facts">
   <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
