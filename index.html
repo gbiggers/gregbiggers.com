@@ -389,6 +389,16 @@ pre code a {
 }
 </style>
 <script>(function(){if(/^#(strategy|founders|leadership|career|incorruptible)$/.test(location.hash))location.replace("/offerings/"+location.hash)})();</script>
+<style>/* Desktop header, narrowed window: once "Greg Biggers | CONTINUOUS COACHING" no longer fits on one line, stack it like the footer and phone header ("continuous" over "coaching", sharing the name and a "|" on each line). */
+.header-display-desktop .v2-hdr-stack{display:none}
+@media only screen and (min-width: 800px) and (max-width: 1100px) {
+  .header-display-desktop .header-title-text:not(.v2-hdr-stack){display:none}
+  .header-display-desktop .v2-hdr-stack{display:flex;align-items:center;font-size:1.26rem}
+  .header-display-desktop .v2-hdr-stack a{white-space:nowrap}
+  .header-display-desktop .v2-hdr-stack .v2-sub{display:flex;flex-direction:column;margin-left:.3em;font-family:'Roboto Mono',monospace;font-weight:400;letter-spacing:.02em;text-transform:uppercase;line-height:1.15;color:hsl(var(--accent-hsl))}
+  .header-display-desktop .v2-hdr-stack .v2-sub i{font-style:normal;font-weight:400;margin-right:.45em;color:inherit}
+}
+</style>
 <style>/* Runt control: avoid one-word last lines in running text. */
 .nx p,.nx li,.nx blockquote{text-wrap:pretty}
 .nx-oh,.nx-dark .nx-proof p{text-wrap:balance}
@@ -825,6 +835,9 @@ pre code a {
 
 
 
+                      </div>
+                      <div class="header-title-text v2-hdr-stack">
+                        <a href="/" data-animation-role="header-element">Greg Biggers</a><span class="v2-sub"><span><i aria-hidden="true">|</i>continuous</span><span><i aria-hidden="true">|</i>coaching</span></span>
                       </div>
                     
                     
