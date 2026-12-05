@@ -401,6 +401,7 @@ pre code a {
 </style>
 <style>/* Home portrait: a real photo in the placeholder slot. Square at every width. */
 .nx-photo.nx-photo-img{display:block;padding:0;border:0;background:none;object-fit:cover;aspect-ratio:1/1;height:auto}
+.nx-pbg{background-image:linear-gradient(hsla(162,58%,13%,var(--ov,.6)),hsla(162,58%,13%,var(--ov,.6))),var(--bg);background-size:cover;background-position:var(--pos,50% 50%)}
 @media (max-width:900px){.nx-photo.nx-photo-img{aspect-ratio:1/1;max-width:360px;width:100%}}
 </style>
 <style>/* Runt control: avoid one-word last lines in running text. */
@@ -1343,7 +1344,7 @@ pre code a {
 <article class="sections nx" id="sections">
 
 <!-- 1 HERO -->
-<section class="nx-sec nx-dark" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem">
+<section class="nx-sec nx-dark nx-pbg" style="padding-top:calc(var(--v2-hh, 8rem) + 4rem);padding-bottom:7rem;--bg:url(/images/bg-lookout.jpg);--pos:50% 40%">
  <div class="nx-in">
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">I help founders and product leaders get the strategy right, then execute relentlessly. Not with a playbook from the sidelines, but with help from someone who has sat in your chair.</p>
@@ -1407,7 +1408,7 @@ pre code a {
 </section>
 
 <!-- 3 THE MAIN ENGAGEMENT + OTHERS -->
-<section class="nx-sec nx-dark" id="offerings">
+<section class="nx-sec nx-dark nx-pbg" style="--bg:url(/images/bg-hikers.jpg);--pos:50% 60%" id="offerings">
  <div class="nx-in">
   <p class="nx-label nx-stack"><span class="nx-pre">Flagship</span>Strategy &amp; Execution</p>
   <h2>Strategy &amp; Execution Intensives</h2>
@@ -1434,7 +1435,7 @@ pre code a {
 </section>
 
 <!-- 7 HOW WE START -->
-<section class="nx-sec nx-dark" id="start">
+<section class="nx-sec nx-dark nx-pbg" style="--bg:url(/images/bg-boardwalk.jpg);--pos:50% 70%" id="start">
  <div class="nx-in">
   <p class="nx-label">How we start</p>
   <h2>Let’s grow your product, your business, and yourself.</h2>
