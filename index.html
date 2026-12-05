@@ -401,6 +401,8 @@ pre code a {
 </style>
 <style>/* Home portrait: a real photo in the placeholder slot. Square at every width. */
 .nx-photo.nx-photo-img{display:block;padding:0;border:0;background:none;object-fit:cover;aspect-ratio:1/1;height:auto}
+.nx-photos{display:grid;gap:1rem;justify-self:end;width:100%;max-width:min(300px,32vh)}.nx-photos .nx-photo{max-width:none;width:100%}.nx-photos .nx-photo-wide{aspect-ratio:4/3}
+@media (max-width:900px){.nx-photos{max-width:360px;justify-self:start}}
 @media (max-width:900px){.nx-photo.nx-photo-img{aspect-ratio:1/1;max-width:360px;width:100%}}
 </style>
 <style>/* Runt control: avoid one-word last lines in running text. */
@@ -1360,13 +1362,16 @@ pre code a {
    <h2>I<span class="ap">’</span>ve been exactly where you are.</h2>
    <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
    <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
+   <div class="nx-facts">
+    <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
+    <div class="nx-fact"><b>Three-time founder</b><span>Experts Exchange, Genomera and Akimbo.</span></div>
+    <div class="nx-fact"><b>Hands-on with AI</b><span>AI and ML at Airship and AdRoll. CPO at BlueLight AI.</span></div>
+   </div>
   </div>
-  <img class="nx-photo nx-photo-img" src="/images/greg-portrait-1200.jpg" srcset="/images/greg-portrait-600.jpg 600w, /images/greg-portrait-1200.jpg 1200w" sizes="(min-width: 901px) 300px, 360px" width="1200" height="1200" alt="Greg Biggers" loading="lazy" decoding="async">
- </div>
- <div class="nx-in nx-facts">
-  <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
-  <div class="nx-fact"><b>Three-time founder</b><span>Experts Exchange, Genomera and Akimbo.</span></div>
-  <div class="nx-fact"><b>Hands-on with AI</b><span>AI and ML at Airship and AdRoll. CPO at BlueLight AI.</span></div>
+  <div class="nx-photos">
+   <img class="nx-photo nx-photo-img" src="/images/greg-portrait-1200.jpg" srcset="/images/greg-portrait-600.jpg 600w, /images/greg-portrait-1200.jpg 1200w" sizes="(min-width: 901px) 300px, 360px" width="1200" height="1200" alt="Greg Biggers" loading="lazy" decoding="async">
+   <img class="nx-photo nx-photo-img nx-photo-wide" src="/images/greg-wheel-1200.jpg" srcset="/images/greg-wheel-600.jpg 600w, /images/greg-wheel-1200.jpg 1200w" sizes="300px" width="1200" height="900" alt="Greg at the helm of a sailboat on San Francisco Bay, laughing" loading="lazy" decoding="async">
+  </div>
  </div>
  <div class="nx-in nx-logos">
   <p class="nx-label">Teams <span class="v5-tight">I</span><span class="v5-tight2">’</span>ve helped</p>
