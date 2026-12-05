@@ -401,6 +401,10 @@ pre code a {
 </style>
 <style>/* Home portrait: a real photo in the placeholder slot. Square at every width. */
 .nx-photo.nx-photo-img{display:block;padding:0;border:0;background:none;object-fit:cover;aspect-ratio:1/1;height:auto}
+.nx-band{margin:0;line-height:0;background:var(--nx-green)}.nx-band img{display:block;width:100%;height:clamp(220px,34vw,460px);object-fit:cover}
+.nx-photos{display:grid;gap:1rem;justify-self:end;width:100%;max-width:min(300px,32vh)}.nx-photos .nx-photo{max-width:none;width:100%}.nx-photos .nx-photo-wide{aspect-ratio:4/3}
+.nx-startrow{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}.nx-startrow .nx-photo{width:260px;max-width:none;aspect-ratio:1/1}
+@media (max-width:900px){.nx-photos{max-width:360px;justify-self:start}.nx-startrow{grid-template-columns:1fr;gap:1.5rem}.nx-startrow .nx-photo{width:200px;order:-1}}
 @media (max-width:900px){.nx-photo.nx-photo-img{aspect-ratio:1/1;max-width:360px;width:100%}}
 </style>
 <style>/* Runt control: avoid one-word last lines in running text. */
@@ -1361,7 +1365,10 @@ pre code a {
    <p>I know the pressure: a big deal that needs to close, a runway that keeps getting shorter, and a hundred decisions that all feel urgent. I’ve lived it as an operator. I’ve pushed through friction nobody could explain, created breakthrough user growth, made hard calls about revenue, and seen the results show up in company value.</p>
    <p>Today I coach full time. I help founders, product leaders, and teams create explicit strategy and the execution to win.</p>
   </div>
-  <img class="nx-photo nx-photo-img" src="/images/greg-portrait-1200.jpg" srcset="/images/greg-portrait-600.jpg 600w, /images/greg-portrait-1200.jpg 1200w" sizes="(min-width: 901px) 300px, 360px" width="1200" height="1200" alt="Greg Biggers" loading="lazy" decoding="async">
+  <div class="nx-photos">
+   <img class="nx-photo nx-photo-img" src="/images/greg-portrait-1200.jpg" srcset="/images/greg-portrait-600.jpg 600w, /images/greg-portrait-1200.jpg 1200w" sizes="(min-width: 901px) 300px, 360px" width="1200" height="1200" alt="Greg Biggers" loading="lazy" decoding="async">
+   <img class="nx-photo nx-photo-img nx-photo-wide" src="/images/greg-wheel-1200.jpg" srcset="/images/greg-wheel-600.jpg 600w, /images/greg-wheel-1200.jpg 1200w" sizes="300px" width="1200" height="900" alt="Greg at the helm of a sailboat on San Francisco Bay, laughing" loading="lazy" decoding="async">
+  </div>
  </div>
  <div class="nx-in nx-facts">
   <div class="nx-fact"><b>27 years of growth</b><span>Product success, revenue growth and company value.</span></div>
@@ -1407,6 +1414,8 @@ pre code a {
 </section>
 
 <!-- 3 THE MAIN ENGAGEMENT + OTHERS -->
+<figure class="nx-band"><img src="/images/greg-sailing-band.jpg" alt="Greg at the helm on San Francisco Bay, the Golden Gate Bridge behind him" style="object-position:50% 50%" width="1800" height="600" loading="lazy" decoding="async"></figure>
+
 <section class="nx-sec nx-dark" id="offerings">
  <div class="nx-in">
   <p class="nx-label nx-stack"><span class="nx-pre">Flagship</span>Strategy &amp; Execution</p>
@@ -1436,9 +1445,14 @@ pre code a {
 <!-- 7 HOW WE START -->
 <section class="nx-sec nx-dark" id="start">
  <div class="nx-in">
-  <p class="nx-label">How we start</p>
-  <h2>Let’s grow your product, your business, and yourself.</h2>
-  <p class="nx-lead">No pitch deck, no pressure. Just an honest conversation about where you are and where you want to go.</p>
+  <div class="nx-startrow">
+   <div>
+    <p class="nx-label">How we start</p>
+    <h2>Let’s grow your product, your business, and yourself.</h2>
+    <p class="nx-lead">No pitch deck, no pressure. Just an honest conversation about where you are and where you want to go.</p>
+   </div>
+   <img class="nx-photo nx-photo-img" src="/images/greg-bridge-450.jpg" width="450" height="450" alt="Greg smiling on a sailboat with the Bay Bridge behind him" loading="lazy" decoding="async">
+  </div>
   <div class="nx-path">
    <div><b>1 · Book</b>Pick a time that works for you.<a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a time</a></div>
    <div><b>2 · Prepare</b>You’ll get a short page with a few questions to think through.</div>
