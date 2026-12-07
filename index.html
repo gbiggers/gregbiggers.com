@@ -396,12 +396,8 @@ pre code a {
 <style>/* Runt control: avoid one-word last lines in running text. */
 .nx p,.nx li,.nx blockquote{text-wrap:pretty}
 .nx-oh,.nx-dark .nx-proof p{text-wrap:balance}
-.nx-cta-note{margin:.9rem 0 0;max-width:34rem;font-size:.95rem;line-height:1.45;color:hsl(160,22%,82%)}
-.nx-creds{display:flex;flex-wrap:wrap;gap:.3rem 0;margin:2.25rem 0 0;font-family:'Roboto Mono',monospace;font-weight:500;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:hsl(160,22%,82%)}
-.nx-creds span{white-space:nowrap}
-.nx-creds span+span::before{content:"\00b7";margin:0 .8rem;opacity:.7}
-.nx-creds+.nx-proof{margin-top:1.75rem}
-@media (max-width:640px){.nx-creds span+span::before{display:none}}
+.nx-cta-wrap{display:flex;flex-direction:column;width:fit-content;max-width:100%}
+.nx-cta-note{width:0;min-width:100%;margin:.9rem 0 0;font-size:.95rem;line-height:1.45;color:hsl(160,22%,82%);text-wrap:balance}
 </style>
 <style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
 </head>
@@ -1343,9 +1339,10 @@ pre code a {
  <div class="nx-in">
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">Pressure-test the hard decisions before they reach your board and team. Private, frank, and on your side.</p>
-  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="/offerings/#strategy">See how it works</a></div>
-  <p class="nx-cta-note">No pitch. You’ll get a few questions to think about first.</p>
-  <p class="nx-creds"><span>Three-time founder</span><span>27 years in product and growth</span><span>CPO at BlueLightAI</span></p>
+  <div class="nx-cta-wrap">
+   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="/offerings/#strategy">See how it works</a></div>
+   <p class="nx-cta-note">No charge. No pitch. You’ll get a few questions to think about first.</p>
+  </div>
   <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
  </div>
 </section>
