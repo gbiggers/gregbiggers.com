@@ -377,3 +377,7 @@ h4{color:var(--headingSmallColor)}
 hr{height:2px !important;margin-top:0px !important;margin-bottom:0px !important}
 footer a,#page-section-63512a90cf07521225ad8f59 a{text-decoration:none !important}
 .page-section{min-height:0vh}
+
+/* Open hamburger menu: start the link list just below the header. Squarespace's script used to set this
+   padding inline; --v2-hh is the header height, kept current by the inline script on each page. */
+.header-menu { padding-top: var(--v2-hh, 4.5rem); }
