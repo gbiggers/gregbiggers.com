@@ -246,14 +246,19 @@ pre code a {
 .header--menu-open .header .header-burger .bottom-bun { background-color: hsl(var(--accent-hsl)); }
 .header-menu-nav-item a.v2-menu-cta {
   margin-top: 1.5rem;
-  font-size: 1rem;
+  font-size: 1.125rem;
   line-height: 1.2;
+  min-height: 3.5rem; /* taller than the menu's text links */
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
   padding: 0.6em 1.1em;
   border-radius: 7px;
   background: hsl(var(--darkAccent-hsl));
-  color: hsl(var(--accent-hsl));
+  color: hsl(var(--white-hsl)); /* cream on forest */
   word-spacing: 0;
 }
+@media (max-width: 380px) { .header-menu-nav-item a.v2-menu-cta { font-size: 0.95rem; padding-left: 0.8em; padding-right: 0.8em; } }
 </style>
 
 <style id="nx-draft">
@@ -1280,7 +1285,7 @@ h1+.nx-lead{font-weight:500}
                 href="https://cal.com/continuous-book/25min"
               >
                 <div class="header-menu-nav-item-content">
-                  Let’s talk
+                  Book a 25-minute call
                 </div>
               </a>
             </div>
