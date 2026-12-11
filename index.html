@@ -435,6 +435,12 @@ pre code a {
 /* hero: a single, slightly larger button; the note runs on one line beneath it (full-width button on phones) */
 .nx-cta-hero .nx-cta-main{width:auto}
 .nx-cta-hero .nx-cta-main>.nx-btn{align-self:flex-start;font-size:1.05rem;min-width:14rem;min-height:3.5rem;padding:1rem 1.7rem}
+/* hero: the quote sits beside the button and note (stacked on phones) */
+.nx-herorow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3rem;align-items:center;margin-top:2rem}
+.nx-herorow .nx-proof{margin:0;max-width:44rem;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.5rem}
+.nx-herorow .nx-proof p{font-size:1.15rem;line-height:1.5;margin:0 0 .4rem}
+.nx-herorow .nx-proof cite{font-size:.8rem}
+@media (max-width:900px){.nx-herorow{grid-template-columns:1fr;gap:1.75rem}}
 .nx-cta-hero .nx-cta-main{width:fit-content}
 .nx-cta-hero .nx-cta-main .nx-cta-note{width:0;min-width:100%;text-wrap:balance}
 @media (max-width:600px){.nx-cta-hero .nx-cta-main{width:100%}.nx-cta-hero .nx-cta-main .nx-cta-note{width:auto;min-width:0}.nx-cta-hero .nx-cta-main>.nx-btn{align-self:stretch}}
@@ -1380,11 +1386,13 @@ pre code a {
  <div class="nx-in">
   <h1>You<span class="ap">’</span>re in the hot seat.<br>I<span class="ap">’</span>ve been there.</h1>
   <p class="nx-lead">Pressure-test the hard decisions before they reach your board and team. Private, frank, and on your side.</p>
-  <div class="nx-cta nx-cta-hero">
-   <div class="nx-cta-main"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a>
-   <p class="nx-cta-note">No charge. No pitch. You’ll get a few questions to think about first.</p></div>
+  <div class="nx-herorow">
+    <div class="nx-cta nx-cta-hero">
+     <div class="nx-cta-main"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a>
+     <p class="nx-cta-note">No charge. No pitch. You’ll get a few questions to think about first.</p></div>
+    </div>
+    <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
   </div>
-  <blockquote class="nx-proof"><p>“A great leader who helps other leaders deliver. I would follow Greg into the darkness.”</p><cite>VC Coach</cite></blockquote>
  </div>
 </section>
 
