@@ -375,10 +375,12 @@ pre code a {
 /* home offerings: three stage boxes, honest expectations, proof quote, and three cards with quotes and a toggle */
 .nx-expect{max-width:46rem;margin:0 0 0;font-size:1.02rem;line-height:1.5;color:hsl(160,22%,88%)}
 .nx-expect b{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-lime);margin-bottom:.25rem}
-#offerings .nx-proofrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem;align-items:center;margin:1.75rem 0}
-#offerings .nx-proofrow .nx-proof{margin:0;max-width:none}
-#offerings .nx-proofrow .nx-expect{max-width:none}
-@media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}}
+#offerings .nx-proofrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:start;margin:1.75rem 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+#offerings .nx-proofrow .nx-expect{max-width:none;margin:0}
+#offerings .nx-proofrow .nx-proof{grid-column:span 2;margin:0;max-width:none;background:none;border-radius:0;border-left:3px solid var(--nx-lime);padding:.1rem 0 .1rem 1.25rem}
+#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.5;margin:0 0 .4rem}
+#offerings .nx-proofrow .nx-proof cite{font-size:.8rem}
+@media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}#offerings .nx-proofrow .nx-proof{grid-column:auto}}
 .nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
 .nx-mcard{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
 .nx-mcard .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
