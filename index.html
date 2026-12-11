@@ -375,7 +375,10 @@ pre code a {
 /* home offerings: three stage boxes, honest expectations, proof quote, and three cards with quotes and a toggle */
 .nx-expect{max-width:46rem;margin:0 0 0;font-size:1.02rem;line-height:1.5;color:hsl(160,22%,88%)}
 .nx-expect b{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-lime);margin-bottom:.25rem}
-#offerings .nx-proof{margin:1.75rem 0 1.75rem}
+#offerings .nx-proofrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem;align-items:center;margin:1.75rem 0}
+#offerings .nx-proofrow .nx-proof{margin:0;max-width:none}
+#offerings .nx-proofrow .nx-expect{max-width:none}
+@media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}}
 .nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
 .nx-mcard{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
 .nx-mcard .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
@@ -1446,8 +1449,10 @@ pre code a {
    <div><b>2 · Execution Intensive</b><i>One to two quarters</i>Every function aligned to deliver, with a cadence and metrics that keep everyone honest.</div>
    <div><b>3 · Continuous Coaching</b><i>Ongoing</i>Keeps the execution relentless and the strategy current as markets move.</div>
   </div>
-  <p class="nx-expect"><b>Honest expectations</b>For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You’ll see results well before that.</p>
-  <blockquote class="nx-proof"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><cite>Chief Revenue Officer</cite></blockquote>
+  <div class="nx-proofrow">
+    <p class="nx-expect"><b>Honest expectations</b>For a full strategy and execution reset, plan on six months at minimum. Twelve months is the sweet spot. You’ll see results well before that.</p>
+    <blockquote class="nx-proof"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><cite>Chief Revenue Officer</cite></blockquote>
+  </div>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="#start">How we start</a></div>
  </div>
 </section>
