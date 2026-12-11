@@ -372,6 +372,18 @@ pre code a {
 .nx-also{margin-top:0!important}.nx-more{padding-top:3.5rem;padding-bottom:4rem}
 @media (max-width:900px){.nx-path.nx-stages{grid-template-columns:1fr}}
 .nx-path.nx-stages{margin:1.5rem 0 1.5rem;gap:1.25rem}.nx-stages>div{padding:.8rem 1.25rem .85rem;gap:.25rem;line-height:1.45}.nx-stages i{margin-top:.1rem}
+/* home offerings preview: one-line stages, three cards with who-it's-for */
+.nx-stagesline{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;margin:1.5rem 0;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.9rem;color:var(--nx-lime)}
+.nx-stagesline span[aria-hidden]{color:var(--nx-lime);font-size:1.7rem;font-weight:400;line-height:1;word-spacing:0;transform:translateY(-.05em)}
+.nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem}
+.nx-mcards a{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;color:inherit!important;text-decoration:none!important;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
+.nx-mcards b{font-family:'Inknut Lining','Inknut Antiqua',serif;font-size:1.2rem;line-height:1.3;color:var(--nx-green)}
+.nx-mcards .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
+.nx-mcards i{font-style:italic;font-weight:500;font-size:1.02rem;line-height:1.35;color:var(--nx-green);opacity:1}
+.nx-mcards .nx-mw{font-size:1rem;line-height:1.45;margin-top:.4rem}
+.nx-mcards .nx-mgo{margin-top:auto;padding-top:.6rem;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green)}
+.nx-mcards a:hover b{text-decoration:underline}
+@media (max-width:900px){.nx-mcards{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
 @media only screen and (min-width: 800px) {
@@ -1419,12 +1431,8 @@ pre code a {
  <div class="nx-in">
   <p class="nx-label nx-stack"><span class="nx-pre">Flagship</span>Strategy &amp; Execution</p>
   <h2>Strategy &amp; Execution Intensives</h2>
-  <p class="nx-lead">Get the strategy right, then ship it.</p>
-  <div class="nx-path nx-stages">
-   <div><b>1 · Strategy Intensive</b><i>About a quarter</i>Where you win, for whom, and why they choose you, written down.</div>
-   <div><b>2 · Execution Intensive</b><i>One to two quarters</i>Every function aligned to deliver, with a cadence and metrics that keep everyone honest.</div>
-   <div><b>3 · Continuous Coaching</b><i>Ongoing</i>Keeps the execution relentless and the strategy current as markets move.</div>
-  </div>
+  <p class="nx-lead">Get the strategy right, then ship it. For teams with some traction and funding who need a real strategy, not just more effort.</p>
+  <p class="nx-stagesline"><span>Strategy Intensive</span><span aria-hidden="true">→</span><span>Execution Intensive</span><span aria-hidden="true">→</span><span>Continuous Coaching</span></p>
   <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="/offerings/#strategy">How the Intensives work</a></div>
  </div>
 </section>
@@ -1433,11 +1441,11 @@ pre code a {
 <section class="nx-sec nx-more" id="more">
  <div class="nx-in">
   <p class="nx-label nx-also">More ways to work together</p>
-  <ul class="nx-offers">
-   <li><a href="/offerings/#leadership"><span class="nx-ol"><span class="nx-pre">Coaching</span>Product Leadership</span><span class="nx-oh">Taste Is Not Enough</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#career"><span class="nx-ol"><span class="nx-pre">Coaching</span>Career Jumpstart</span><span class="nx-oh">Ready for the Next Chair</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
-   <li><a href="/offerings/#incorruptible"><span class="nx-ol"><span class="nx-pre">Advisory</span>Incorruptible Corp</span><span class="nx-oh">Build a Company That Stays True</span><span class="nx-oa" aria-hidden="true">→</span></a></li>
-  </ul>
+  <div class="nx-mcards">
+   <a href="/offerings/#leadership"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><span class="nx-mgo">Learn more →</span></a>
+   <a href="/offerings/#career"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><span class="nx-mgo">Learn more →</span></a>
+   <a href="/offerings/#incorruptible"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span><span class="nx-mgo">Learn more →</span></a>
+  </div>
  </div>
 </section>
 
