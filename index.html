@@ -384,7 +384,7 @@ pre code a {
 .nx-mcard .nx-mw{font-size:1rem;line-height:1.45;margin-top:.4rem}
 .nx-mcard .nx-mq{margin:.9rem 0 0;padding-top:.85rem;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-family:'Inknut Antiqua',serif;font-weight:600;font-size:.95rem;line-height:1.5;color:var(--nx-green)}
 .nx-mcard .nx-mcite{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.75rem;color:var(--nx-green);opacity:.8;margin-top:.2rem}
-.nx-mcard details{margin-top:auto;padding-top:.9rem}
+.nx-mcard{position:relative}.nx-mcard details{margin-top:0;padding-top:.9rem}
 .nx-mcard summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);border-top:1px solid hsla(var(--darkAccent-hsl),.18);padding-top:.8rem}
 .nx-mcard summary::-webkit-details-marker{display:none}
 .nx-mcard summary::after{content:'+';font-size:1.3rem;line-height:1}
@@ -1468,11 +1468,11 @@ pre code a {
 </section>
 
 <script>
-/* Offer cards: equal height while closed; opening one card grows only that card. */
-(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var cs=[].slice.call(g.querySelectorAll('.nx-mcard'));
-function fit(){cs.forEach(function(c){c.style.minHeight=''});if(matchMedia('(max-width:900px)').matches)return;
-var op=[].slice.call(g.querySelectorAll('details[open]'));op.forEach(function(d){d.open=false});
-var h=Math.max.apply(null,cs.map(function(c){return c.offsetHeight}));cs.forEach(function(c){c.style.minHeight=h+'px'});op.forEach(function(d){d.open=true})}
+/* Offer cards: the rule above each toggle lines up across cards, open or closed. Opening one card grows only that card. */
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details'));
+function fit(){ds.forEach(function(d){d.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
+var op=ds.filter(function(d){return d.open});op.forEach(function(d){d.open=false});
+var t=ds.map(function(d){return d.offsetTop}),m=Math.max.apply(null,t);ds.forEach(function(d,i){d.style.marginTop=(m-t[i])+'px'});op.forEach(function(d){d.open=true})}
 fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
 </script>
 
