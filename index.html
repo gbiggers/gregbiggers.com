@@ -1468,11 +1468,13 @@ pre code a {
 </section>
 
 <script>
-/* Offer cards: the rule above each toggle lines up across cards, open or closed. Opening one card grows only that card. */
-(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details'));
-function fit(){ds.forEach(function(d){d.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
+/* Offer cards (desktop): quotes and the rule above each toggle line up across cards, open or closed. Opening one card grows only that card. */
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq'));
+function align(els,keep){var t=els.map(function(e){return e.offsetTop}),m=Math.max.apply(null,t);els.forEach(function(e,i){e.style.marginTop=(keep[i]+m-t[i])+'px'})}
+function fit(){qs.concat(ds).forEach(function(e){e.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
 var op=ds.filter(function(d){return d.open});op.forEach(function(d){d.open=false});
-var t=ds.map(function(d){return d.offsetTop}),m=Math.max.apply(null,t);ds.forEach(function(d,i){d.style.marginTop=(m-t[i])+'px'});op.forEach(function(d){d.open=true})}
+var kq=qs.map(function(q){return parseFloat(getComputedStyle(q).marginTop)||0});align(qs,kq);
+align(ds,ds.map(function(){return 0}));op.forEach(function(d){d.open=true})}
 fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
 </script>
 
