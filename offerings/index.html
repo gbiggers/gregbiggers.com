@@ -366,6 +366,13 @@ h1+.nx-lead{font-weight:500}
 #coaching .nx-card{background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-lime);border-radius:0 0 8px 8px;padding:1.25rem 1.5rem 1.5rem;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06)}
 #incorruptible .nx-flagl h2{width:auto;text-wrap:balance}
 @media (max-width:900px){.nx-flagwrap{grid-template-columns:1fr;gap:2rem}.nx-flagl{position:static}.nx-flagl .nx-whofor{max-width:none}}
+/* Incorruptible: an advisory card, lighter than the Intensives panel */
+.nx-adv{padding-top:3.5rem;padding-bottom:4rem}
+#incorruptible .nx-card{background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-lime);border-radius:0 0 8px 8px;padding:1.25rem 1.5rem 1.5rem;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06)}
+.nx-advcard{display:grid;grid-template-columns:1fr;gap:1rem}
+.nx-advcard h3{margin-bottom:.1rem;line-height:1.2}
+.nx-advcard p:not(.nx-pain):not(.nx-with){margin:0 0 .9rem}
+@media (min-width:901px){.nx-advcard{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2.5rem}}
 </style>
 <style>.v2-footer{border-top:1px solid hsla(var(--accent-hsl),.35)}</style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
@@ -1380,18 +1387,20 @@ h1+.nx-lead{font-weight:500}
 </section>
 
 <!-- 5 INCORRUPTIBLE -->
-<section class="nx-sec" id="incorruptible">
- <div class="nx-in nx-flagwrap">
-  <div class="nx-flagl">
-   <p class="nx-label nx-stack"><span class="nx-pre">Advisory</span>Incorruptible Corporations</p>
-   <h2>Building a company that stays true</h2>
-  </div>
-  <div class="nx-flagr nx-incr">
-  <p class="nx-flead">You’re building something you believe in. You want to be sure no investor, successor, or exit can hollow it out.</p>
+<section class="nx-sec nx-adv" id="incorruptible">
+ <div class="nx-in">
+  <p class="nx-label nx-stack"><span class="nx-pre">Advisory</span>Incorruptible Corporations</p>
+  <div class="nx-card nx-advcard">
+   <div>
+    <h3>Building a company that stays true</h3>
+    <p class="nx-pain">You’re building something you believe in. You want to be sure no investor, successor, or exit can hollow it out.</p>
+   </div>
+   <div>
   <p>The book <em>Incorruptible</em>, by my friend Eric Ries, has sparked a movement of entrepreneurs and companies protecting their mission. We now have insights and patterns applicable to safeguard any venture. If you want to make mission-lock part of your foundation, let’s talk about what that looks like for you.</p>
   <p class="nx-with">For most companies, that includes:</p>
   <ul class="nx-list"><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul>
   <a class="nx-btn ghost" href="https://cal.com/continuous-book/25min" style="color:var(--nx-green)!important">Start the conversation</a>
+   </div>
   </div>
  </div>
 </section>
