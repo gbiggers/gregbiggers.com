@@ -849,7 +849,7 @@ h1+.nx-lead{font-weight:500}
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="/offerings/" aria-current="page"
+        href="/#offerings" aria-current="page"
         data-animation-role="header-element"
         
       >
@@ -1254,7 +1254,7 @@ h1+.nx-lead{font-weight:500}
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="/offerings/" aria-current="page"
+                href="/#offerings" aria-current="page"
                 
               >
                 <div class="header-menu-nav-item-content">
@@ -1440,7 +1440,7 @@ h1+.nx-lead{font-weight:500}
         </div>
       </div>
     </div>
-    <nav class="v2-footer-nav" aria-label="Footer"><a href="/#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
+    <nav class="v2-footer-nav" aria-label="Footer"><a href="/#about">Why Greg</a><a href="/#offerings">Offerings</a><a href="#start">How we start</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
@@ -1489,7 +1489,7 @@ h1+.nx-lead{font-weight:500}
   var path = location.pathname.replace(/index\.html$/, '');
   var SPEC = {
     '/': [['#about', ['about']], ['#start', ['start']]],
-    '/offerings/': [['/offerings/', null], ['#start', ['start']]]
+    '/offerings/': [['/#offerings', null], ['#start', ['start']]]
   }[path] || [];
   var items = SPEC.map(function (s) {
     var as = Array.prototype.slice.call(document.querySelectorAll('.header-nav-list a[href="' + s[0] + '"]'));

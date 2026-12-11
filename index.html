@@ -892,7 +892,7 @@ pre code a {
   
     <div class="header-nav-item header-nav-item--collection">
       <a
-        href="/offerings/"
+        href="#offerings"
         data-animation-role="header-element"
         
       >
@@ -1298,7 +1298,7 @@ pre code a {
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a
-                href="/offerings/"
+                href="#offerings"
                 
               >
                 <div class="header-menu-nav-item-content">
@@ -1529,7 +1529,7 @@ fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fo
         </div>
       </div>
     </div>
-    <nav class="v2-footer-nav" aria-label="Footer"><a href="#about">Why Greg</a><a href="/offerings/">Offerings</a><a href="#start">How we start</a></nav>
+    <nav class="v2-footer-nav" aria-label="Footer"><a href="#about">Why Greg</a><a href="#offerings">Offerings</a><a href="#start">How we start</a></nav>
     <div class="v2-footer-bottom">
       <p class="v2-footer-copy">&copy; <span id="v2-year">2026</span> Greg Biggers</p>
     </div>
@@ -1552,8 +1552,8 @@ fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fo
   /* Jump to Why Greg: the header shrinks once the page scrolls, so after the smooth scroll settles,
      nudge until the pane's top edge sits exactly under the (now compact) header. */
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href="#about"]');
-    var pane = document.getElementById('about');
+    var a = e.target.closest && e.target.closest('a[href="#about"], a[href="#offerings"]');
+    var pane = a && document.getElementById(a.getAttribute('href').slice(1));
     if (!a || !pane || !hdr) return;
     e.preventDefault();
     pane.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1577,7 +1577,7 @@ fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fo
 
   var path = location.pathname.replace(/index\.html$/, '');
   var SPEC = {
-    '/': [['#about', ['about']], ['#start', ['start']]],
+    '/': [['#about', ['about']], ['#offerings', ['offerings', 'more']], ['#start', ['start']]],
     '/offerings/': [['/offerings/', null], ['#start', ['start']]]
   }[path] || [];
   var items = SPEC.map(function (s) {
