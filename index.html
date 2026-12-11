@@ -438,8 +438,10 @@ pre code a {
 /* hero: the quote sits beside the button and note (stacked on phones) */
 .nx-herorow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3rem;align-items:center;margin-top:2rem}
 .nx-herorow .nx-proof{margin:0;max-width:44rem;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.5rem}
-.nx-herorow .nx-proof p{font-size:1.15rem;line-height:1.5;margin:0 0 .4rem}
-.nx-herorow .nx-proof cite{font-size:.8rem}
+.nx-herorow .nx-proof p{font-size:1.25rem;line-height:1.5;margin:0 0 .5rem}
+.nx-herorow .nx-proof cite{font-size:.85rem}
+.nx-herorow .nx-cta-note{text-align:center}
+@media (min-width:1200px){.nx-herorow .nx-proof p{font-size:1.45rem}}
 @media (max-width:900px){.nx-herorow{grid-template-columns:1fr;gap:1.75rem}}
 .nx-cta-hero .nx-cta-main{width:fit-content}
 .nx-cta-hero .nx-cta-main .nx-cta-note{width:0;min-width:100%;text-wrap:balance}
