@@ -376,7 +376,7 @@ pre code a {
 .nx-expect{max-width:46rem;margin:0 0 0;font-size:1.02rem;line-height:1.5;color:hsl(160,22%,88%)}
 .nx-expect b{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:var(--nx-lime);margin-bottom:.25rem}
 #offerings .nx-proof{margin:1.75rem 0 1.75rem}
-.nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem}
+.nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
 .nx-mcard{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
 .nx-mcard .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
 .nx-mcard b{font-family:'Inknut Lining','Inknut Antiqua',serif;font-size:1.2rem;line-height:1.3;color:var(--nx-green)}
@@ -1466,6 +1466,15 @@ pre code a {
   </div>
  </div>
 </section>
+
+<script>
+/* Offer cards: equal height while closed; opening one card grows only that card. */
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var cs=[].slice.call(g.querySelectorAll('.nx-mcard'));
+function fit(){cs.forEach(function(c){c.style.minHeight=''});if(matchMedia('(max-width:900px)').matches)return;
+var op=[].slice.call(g.querySelectorAll('details[open]'));op.forEach(function(d){d.open=false});
+var h=Math.max.apply(null,cs.map(function(c){return c.offsetHeight}));cs.forEach(function(c){c.style.minHeight=h+'px'});op.forEach(function(d){d.open=true})}
+fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
+</script>
 
 <!-- 7 HOW WE START -->
 <section class="nx-sec nx-dark" id="start">
