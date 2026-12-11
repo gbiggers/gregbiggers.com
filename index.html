@@ -1482,26 +1482,26 @@ pre code a {
   <p class="nx-label nx-also">More ways to work together</p>
   <div class="nx-mcards">
    <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><p class="nx-mq">“Greg helps us collaborate with executive stakeholders better than anyone I’ve seen.”</p><span class="nx-mcite">Founder, VP Engineering</span>
-    <details><summary>What we work on</summary><ul><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul></details>
-    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-product-coaching">Book a 25-minute call</a></div>
+    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-product-coaching">Book a 25-minute call</a>
+    <details><summary>What we work on</summary><ul><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul></details></div>
    <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><p class="nx-mq">“Greg is the best coach I’ve ever seen. Totally upgraded my personal firmware.”</p><span class="nx-mcite">VP Product</span>
-    <details><summary>What we work on</summary><ul><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul></details>
-    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-career-jumpstart">Book a 25-minute call</a></div>
+    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-career-jumpstart">Book a 25-minute call</a>
+    <details><summary>What we work on</summary><ul><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul></details></div>
    <div class="nx-mcard"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span>
-    <details><summary>What we work on</summary><p>Inspired by <em>Incorruptible</em>, the book by my friend Eric Ries. For most companies, it includes:</p><ul><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul></details>
-    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-incorruptible">Book a 25-minute call</a></div>
+    <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-incorruptible">Book a 25-minute call</a>
+    <details><summary>What we work on</summary><p>Inspired by <em>Incorruptible</em>, the book by my friend Eric Ries. For most companies, it includes:</p><ul><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul></details></div>
   </div>
  </div>
 </section>
 
 <script>
-/* Offer cards (desktop): quotes and the rule above each toggle line up across cards, open or closed. Opening one card grows only that card. */
-(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq'));
+/* Offer cards (desktop): quotes and booking buttons line up across cards, open or closed. Opening one card grows only that card. */
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq')),bs=[].slice.call(g.querySelectorAll('.nx-mbtn'));
 function align(els,keep){var t=els.map(function(e){return e.offsetTop}),m=Math.max.apply(null,t);els.forEach(function(e,i){e.style.marginTop=(keep[i]+m-t[i])+'px'})}
-function fit(){qs.concat(ds).forEach(function(e){e.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
+function base(els){return els.map(function(e){return parseFloat(getComputedStyle(e).marginTop)||0})}
+function fit(){qs.concat(bs).forEach(function(e){e.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
 var op=ds.filter(function(d){return d.open});op.forEach(function(d){d.open=false});
-var kq=qs.map(function(q){return parseFloat(getComputedStyle(q).marginTop)||0});align(qs,kq);
-align(ds,ds.map(function(){return 0}));op.forEach(function(d){d.open=true})}
+align(qs,base(qs));align(bs,base(bs));op.forEach(function(d){d.open=true})}
 fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
 </script>
 
