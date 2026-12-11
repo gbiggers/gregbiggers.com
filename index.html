@@ -372,17 +372,31 @@ pre code a {
 .nx-also{margin-top:0!important}.nx-more{padding-top:3.5rem;padding-bottom:4rem}
 @media (max-width:900px){.nx-path.nx-stages{grid-template-columns:1fr}}
 .nx-path.nx-stages{margin:1.5rem 0 1.5rem;gap:1.25rem}.nx-stages>div{padding:.8rem 1.25rem .85rem;gap:.25rem;line-height:1.45}.nx-stages i{margin-top:.1rem}
-/* home offerings preview: one-line stages, three cards with who-it's-for */
-.nx-stagesline{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;margin:1.5rem 0;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.9rem;color:var(--nx-lime)}
-.nx-stagesline span[aria-hidden]{color:var(--nx-lime);font-size:1.7rem;font-weight:400;line-height:1;word-spacing:0;transform:translateY(-.05em)}
-.nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem}
-.nx-mcards a{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;color:inherit!important;text-decoration:none!important;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
-.nx-mcards b{font-family:'Inknut Lining','Inknut Antiqua',serif;font-size:1.2rem;line-height:1.3;color:var(--nx-green)}
-.nx-mcards .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
-.nx-mcards i{font-style:italic;font-weight:500;font-size:1.02rem;line-height:1.35;color:var(--nx-green);opacity:1}
-.nx-mcards .nx-mw{font-size:1rem;line-height:1.45;margin-top:.4rem}
-.nx-mcards .nx-mgo{margin-top:auto;padding-top:.6rem;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green)}
-.nx-mcards a:hover b{text-decoration:underline}
+/* home offerings: three stage boxes, honest expectations, proof quote, and three cards with quotes and a toggle */
+.nx-expect{max-width:46rem;margin:0 0 0;font-size:1.02rem;line-height:1.5;color:hsl(160,22%,88%)}
+.nx-expect b{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:#fff;margin-bottom:.25rem}
+#offerings .nx-proofrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:center;margin:1.75rem 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+#offerings .nx-proofrow .nx-expect{max-width:none;margin:0;padding:.1rem 0 .1rem calc(1.25rem + 1px)}
+#offerings .nx-proofrow .nx-proof{grid-column:span 2;margin:0;max-width:none;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.25rem}
+#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.5;margin:0 0 .4rem}
+#offerings .nx-proofrow .nx-proof cite{font-size:.8rem}
+@media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}#offerings .nx-proofrow .nx-proof{grid-column:auto}}
+.nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
+.nx-mcard{display:flex;flex-direction:column;gap:.35rem;box-sizing:border-box;padding:1.1rem 1.25rem 1.2rem;background:#fff;border:1px solid hsla(var(--darkAccent-hsl),.14);border-top:6px solid var(--nx-green);border-radius:10px;box-shadow:0 1px 2px hsla(var(--darkAccent-hsl),.06),0 10px 22px -10px hsla(var(--darkAccent-hsl),.22)}
+.nx-mcard .nx-pre{display:block;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.8rem;line-height:1.2;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);opacity:.8;margin-bottom:.15rem}
+.nx-mcard b{font-family:'Inknut Lining','Inknut Antiqua',serif;font-size:1.2rem;line-height:1.3;color:var(--nx-green)}
+.nx-mcard i{font-style:italic;font-weight:500;font-size:1.02rem;line-height:1.35;color:var(--nx-green)}
+.nx-mcard .nx-mw{font-size:1rem;line-height:1.45;margin-top:.4rem}
+.nx-mcard .nx-mq{margin:.9rem 0 0;padding-top:.85rem;background:linear-gradient(hsla(var(--darkAccent-hsl),.22),hsla(var(--darkAccent-hsl),.22)) top left/2.5rem 1px no-repeat;font-family:'Inknut Antiqua',serif;font-weight:600;font-size:.95rem;line-height:1.5;color:var(--nx-green)}
+.nx-mcard .nx-mcite{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.75rem;color:var(--nx-green);opacity:.8;margin-top:.2rem}
+.nx-mcard{position:relative}.nx-mcard details{margin-top:0;padding-top:.9rem}
+.nx-mcard summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green);border-top:1px solid hsla(var(--darkAccent-hsl),.18);padding-top:.8rem}
+.nx-mcard summary::-webkit-details-marker{display:none}
+.nx-mcard summary::after{content:'+';font-size:1.3rem;line-height:1}
+.nx-mcard details[open] summary::after{content:'\2212'}
+.nx-mcard details ul{margin:.8rem 0 .5rem;padding-left:1.1rem;font-size:.95rem;line-height:1.5}.nx-mcard details li{margin:0 0 .4rem}.nx-mcard details li::marker{color:var(--nx-green)}
+.nx-mcard details p{margin:.8rem 0 0;font-size:.95rem;line-height:1.5}
+.nx-mcard .nx-mtalk{display:inline-block;margin-top:.4rem;font-family:'Roboto Mono',monospace;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;color:var(--nx-green)!important;text-decoration:underline;text-underline-offset:.2em}
 @media (max-width:900px){.nx-mcards{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
@@ -1432,8 +1446,16 @@ pre code a {
   <p class="nx-label nx-stack"><span class="nx-pre">Flagship</span>Strategy &amp; Execution</p>
   <h2>Strategy &amp; Execution Intensives</h2>
   <p class="nx-lead">Get the strategy right, then ship it. For leaders whose company has some traction and funding but needs a real strategy, not just more effort.</p>
-  <p class="nx-stagesline"><span>Strategy Intensive</span><span aria-hidden="true">→</span><span>Execution Intensive</span><span aria-hidden="true">→</span><span>Continuous Coaching</span></p>
-  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="/offerings/#strategy">How the Intensives work</a></div>
+  <div class="nx-path nx-stages">
+   <div><b>1 · Strategy Intensive</b><i>About a quarter</i>Where you win, for whom, and why they choose you, written down.</div>
+   <div><b>2 · Execution Intensive</b><i>One to two quarters</i>Every function aligned to deliver, with a cadence and metrics that keep everyone honest.</div>
+   <div><b>3 · Continuous Coaching</b><i>Ongoing</i>Keeps the execution relentless and the strategy current as markets move.</div>
+  </div>
+  <div class="nx-proofrow">
+    <p class="nx-expect"><b>Honest expectations</b>A full reset takes six months at minimum. Twelve is the sweet spot. You’ll see results well before that.</p>
+    <blockquote class="nx-proof"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><cite>Chief Revenue Officer</cite></blockquote>
+  </div>
+  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25min">Book a 25-minute call</a><a class="nx-btn ghost" href="#start">How we start</a></div>
  </div>
 </section>
 
@@ -1442,12 +1464,26 @@ pre code a {
  <div class="nx-in">
   <p class="nx-label nx-also">More ways to work together</p>
   <div class="nx-mcards">
-   <a href="/offerings/#leadership"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><span class="nx-mgo">Learn more →</span></a>
-   <a href="/offerings/#career"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><span class="nx-mgo">Learn more →</span></a>
-   <a href="/offerings/#incorruptible"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span><span class="nx-mgo">Learn more →</span></a>
+   <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><p class="nx-mq">“Greg helps us collaborate with executive stakeholders better than anyone I’ve seen.”</p><span class="nx-mcite">Founder, VP Engineering</span>
+    <details><summary>What we work on</summary><ul><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul><a class="nx-mtalk" href="https://cal.com/continuous-book/25min">Talk about this →</a></details></div>
+   <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><p class="nx-mq">“Greg is the best coach I’ve ever seen. Totally upgraded my personal firmware.”</p><span class="nx-mcite">VP Product</span>
+    <details><summary>What we work on</summary><ul><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul><a class="nx-mtalk" href="https://cal.com/continuous-book/25min">Talk about this →</a></details></div>
+   <div class="nx-mcard"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span>
+    <details><summary>What we work on</summary><p>Inspired by <em>Incorruptible</em>, the book by my friend Eric Ries. For most companies, it includes:</p><ul><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul><a class="nx-mtalk" href="https://cal.com/continuous-book/25min">Talk about this →</a></details></div>
   </div>
  </div>
 </section>
+
+<script>
+/* Offer cards (desktop): quotes and the rule above each toggle line up across cards, open or closed. Opening one card grows only that card. */
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq'));
+function align(els,keep){var t=els.map(function(e){return e.offsetTop}),m=Math.max.apply(null,t);els.forEach(function(e,i){e.style.marginTop=(keep[i]+m-t[i])+'px'})}
+function fit(){qs.concat(ds).forEach(function(e){e.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
+var op=ds.filter(function(d){return d.open});op.forEach(function(d){d.open=false});
+var kq=qs.map(function(q){return parseFloat(getComputedStyle(q).marginTop)||0});align(qs,kq);
+align(ds,ds.map(function(){return 0}));op.forEach(function(d){d.open=true})}
+fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
+</script>
 
 <!-- 7 HOW WE START -->
 <section class="nx-sec nx-dark" id="start">
