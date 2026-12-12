@@ -8,7 +8,8 @@
     "25-min-discovery-call-intensives": "intensives",
     "25-min-discovery-call-product-coaching": "product",
     "25-min-discovery-call-career-jumpstart": "career",
-    "25-min-discovery-call-incorruptible": "incorruptible"
+    "25-min-discovery-call-incorruptible": "incorruptible",
+    "25-min-call-linkedin": "linkedin"
   };
   var offer = "";
 
@@ -55,6 +56,19 @@
       window.location.href = CONFIRM_URL + (q.length ? "?" + q.join("&") : "");
     }
   });
+
+  // A link to /?book=linkedin (the LinkedIn profile button) opens that event's booking pop-up on arrival;
+  // any other /?book=... value opens the general one.
+  try {
+    var u = new URL(window.location.href);
+    if (u.searchParams.has("book")) {
+      var src = u.searchParams.get("book");
+      u.searchParams.delete("book");
+      window.history.replaceState(null, "", u.pathname + u.search + u.hash);
+      offer = src === "linkedin" ? "linkedin" : "";
+      Cal.ns.intro("modal", { calLink: src === "linkedin" ? "continuous-book/25-min-call-linkedin" : CAL_LINK, config: { layout: "month_view" } });
+    }
+  } catch (err) {}
 
   // Every link to one of the booking pages opens the pop-up (the event is taken from the link);
   // if the embed can't load, the link works normally.
