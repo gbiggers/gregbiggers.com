@@ -46,11 +46,13 @@
     }
   });
 
-  // Every link to the booking page opens the pop-up; if the embed can't load, the link works normally.
+  // Every link to one of the booking pages opens the pop-up (the event is taken from the link);
+  // if the embed can't load, the link works normally.
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest('a[href*="cal.com/' + CAL_LINK + '"]');
+    var a = e.target.closest && e.target.closest('a[href*="cal.com/continuous-book/"]');
     if (!a || window.__calFailed || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+    var m = a.getAttribute("href").match(/cal\.com\/(continuous-book\/[^\/?#]+)/);
     e.preventDefault();
-    Cal.ns.intro("modal", { calLink: CAL_LINK, config: { layout: "month_view" } });
+    Cal.ns.intro("modal", { calLink: m ? m[1] : CAL_LINK, config: { layout: "month_view" } });
   });
 })();
