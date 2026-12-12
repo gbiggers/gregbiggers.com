@@ -398,6 +398,14 @@ pre code a {
 .nx-mcard details p{margin:.8rem 0 0;font-size:.95rem;line-height:1.5}
 .nx-mcard .nx-mbtn{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:2.75rem;margin:1rem 0 0;padding:.6rem 1rem;font-size:.85rem;line-height:1.2;text-align:center;background:transparent;border:1.5px solid hsla(var(--darkAccent-hsl),.45);color:var(--nx-green)!important}
 .nx-mcard .nx-mbtn:hover{background:hsl(var(--darkAccent-hsl));border-color:hsl(var(--darkAccent-hsl));color:hsl(var(--white-hsl))!important;opacity:1}
+/* offer cards: forest header band (label, name, tagline) over a white body */
+.nx-more h2{margin-bottom:1.5rem}
+.nx-mcard{padding:0;border-top:1px solid hsla(var(--darkAccent-hsl),.14);overflow:hidden}
+.nx-mcard .nx-mhead{background:hsl(var(--darkAccent-hsl));padding:1.15rem 1.25rem 1.2rem;display:flex;flex-direction:column;gap:.3rem}
+.nx-mcard .nx-mhead .nx-pre{color:var(--nx-lime);opacity:1;margin-bottom:.15rem}
+.nx-mcard .nx-mhead b{font-size:1.4rem;line-height:1.25;color:hsl(var(--white-hsl))}
+.nx-mcard .nx-mhead i{color:hsl(160,22%,88%)}
+.nx-mcard .nx-mbody{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.25rem 1.25rem;flex:1}
 @media (max-width:900px){.nx-mcards{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
@@ -1479,29 +1487,30 @@ pre code a {
 <!-- 3b MORE WAYS TO WORK TOGETHER -->
 <section class="nx-sec nx-more" id="more">
  <div class="nx-in">
-  <p class="nx-label nx-also">More ways to work together</p>
+  <p class="nx-label nx-stack"><span class="nx-pre">Also</span>Coaching &amp; Advisory</p>
+  <h2>More ways to work together</h2>
   <div class="nx-mcards">
-   <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><p class="nx-mq">“Greg helps us collaborate with executive stakeholders better than anyone I’ve seen.”</p><span class="nx-mcite">Founder, VP Engineering</span>
+   <div class="nx-mcard"><div class="nx-mhead"><span class="nx-pre">Coaching</span><b>Product Leadership</b><i>Taste Is Not Enough</i></div><div class="nx-mbody"><span class="nx-mw">For product leaders whose team ships but isn’t moving the numbers.</span><p class="nx-mq">“Greg helps us collaborate with executive stakeholders better than anyone I’ve seen.”</p><span class="nx-mcite">Founder, VP Engineering</span>
     <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-product-coaching">Book a 25-minute call</a>
-    <details><summary>What we work on</summary><ul><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul></details></div>
-   <div class="nx-mcard"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><p class="nx-mq">“Greg is the best coach I’ve ever seen. Totally upgraded my personal firmware.”</p><span class="nx-mcite">VP Product</span>
+    <details><summary>What we work on</summary><ul><li>The fundamentals: Judgment, Clarity, and Speed</li><li>New ways of collaborating with Design and Engineering</li><li>Outputs to outcomes: changing how the organization measures success</li><li>Leading the transformation: pilot teams first</li></ul></details></div></div>
+   <div class="nx-mcard"><div class="nx-mhead"><span class="nx-pre">Coaching</span><b>Career Jumpstart</b><i>Ready for the Next Chair</i></div><div class="nx-mbody"><span class="nx-mw">For senior PMs, EMs, and directors who can see the next role but not yet how to earn it.</span><p class="nx-mq">“Greg is the best coach I’ve ever seen. Totally upgraded my personal firmware.”</p><span class="nx-mcite">VP Product</span>
     <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-career-jumpstart">Book a 25-minute call</a>
-    <details><summary>What we work on</summary><ul><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul></details></div>
-   <div class="nx-mcard"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span>
+    <details><summary>What we work on</summary><ul><li>Leading through other leaders, not around them</li><li>Owning product strategy, not just the roadmap</li><li>Partnering with the CEO, the board, and peers in sales, marketing, and engineering</li><li>Your first 90 days in the new role</li></ul></details></div></div>
+   <div class="nx-mcard"><div class="nx-mhead"><span class="nx-pre">Advisory</span><b>Incorruptible Corp</b><i>Build a Company That Stays True</i></div><div class="nx-mbody"><span class="nx-mw">For founders who want no investor, successor, or exit to hollow out the mission.</span>
     <a class="nx-btn nx-mbtn" href="https://cal.com/continuous-book/25-min-discovery-call-incorruptible">Book a 25-minute call</a>
-    <details><summary>What we work on</summary><p>Inspired by <em>Incorruptible</em>, the book by my friend Eric Ries. For most companies, it includes:</p><ul><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul></details></div>
+    <details><summary>What we work on</summary><p>Inspired by <em>Incorruptible</em>, the book by my friend Eric Ries. For most companies, it includes:</p><ul><li>Mission-Lock: The purpose of the endeavor, and codifying the mission</li><li>Organization Constellation: The multiple, interlocking legal entities necessary to encode mission-lock</li><li>Spiritual Holding Company: The heart of the constellation</li><li>Mission Guardians and Governance Fortress: The torchbearers, and how the purpose is enforced</li></ul></details></div></div>
   </div>
  </div>
 </section>
 
 <script>
 /* Offer cards (desktop): quotes and booking buttons line up across cards, open or closed. Opening one card grows only that card. */
-(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq')),bs=[].slice.call(g.querySelectorAll('.nx-mbtn'));
+(function(){var g=document.querySelector('.nx-mcards');if(!g)return;var hs=[].slice.call(g.querySelectorAll('.nx-mhead')),ds=[].slice.call(g.querySelectorAll('.nx-mcard details')),qs=[].slice.call(g.querySelectorAll('.nx-mq')),bs=[].slice.call(g.querySelectorAll('.nx-mbtn'));
 function align(els,keep){var t=els.map(function(e){return e.offsetTop}),m=Math.max.apply(null,t);els.forEach(function(e,i){e.style.marginTop=(keep[i]+m-t[i])+'px'})}
 function base(els){return els.map(function(e){return parseFloat(getComputedStyle(e).marginTop)||0})}
-function fit(){qs.concat(bs).forEach(function(e){e.style.marginTop=''});if(matchMedia('(max-width:900px)').matches)return;
+function fit(){qs.concat(bs).forEach(function(e){e.style.marginTop=''});hs.forEach(function(h){h.style.minHeight=''});if(matchMedia('(max-width:900px)').matches)return;
 var op=ds.filter(function(d){return d.open});op.forEach(function(d){d.open=false});
-align(qs,base(qs));align(bs,base(bs));op.forEach(function(d){d.open=true})}
+var hh=Math.max.apply(null,hs.map(function(h){return h.offsetHeight}));hs.forEach(function(h){h.style.minHeight=hh+'px'});align(qs,base(qs));align(bs,base(bs));op.forEach(function(d){d.open=true})}
 fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
 </script>
 
