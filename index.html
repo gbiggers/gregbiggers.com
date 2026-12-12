@@ -380,10 +380,10 @@ pre code a {
 #offerings .nx-proofrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:stretch;margin:1.75rem 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
 #offerings .nx-proofrow .nx-expect{display:flex;flex-direction:column;justify-content:center;max-width:none;margin:0;padding:.1rem 0 .1rem calc(1.25rem + 1px)}
 #offerings .nx-proofrow .nx-proof{display:flex;flex-direction:column;justify-content:center;grid-column:span 2;margin:0;max-width:none;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.25rem}
-#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.9;margin:0 0 .4rem}
-/* quote block height matches the expectations note at each width */
-@media (min-width:901px) and (max-width:1279px){#offerings .nx-proofrow .nx-proof p{font-size:1.05rem;line-height:1.4}}
-@media (min-width:901px) and (max-width:1075px){#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.7}}
+#offerings .nx-proofrow .nx-proof p{font-size:1.65rem;line-height:1.8;margin:0 0 .4rem}
+/* quote sized to fill the height of the expectations + button block at each width */
+@media (min-width:901px) and (max-width:1239px){#offerings .nx-proofrow .nx-proof p{font-size:1.55rem;line-height:1.7}}
+@media (min-width:901px) and (max-width:1199px){#offerings .nx-proofrow .nx-proof p{font-size:1.45rem;line-height:1.7}}
 #offerings .nx-proofrow .nx-proof cite{font-size:.8rem}
 @media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}#offerings .nx-proofrow .nx-proof{grid-column:auto}}
 .nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
@@ -411,10 +411,9 @@ pre code a {
 .nx-mcard .nx-mhead b{font-size:1.4rem;line-height:1.25;color:hsl(var(--white-hsl))}
 .nx-mcard .nx-mhead i{color:hsl(160,22%,88%)}
 .nx-mcard .nx-mbody{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.25rem 1.25rem;flex:1}
-/* flagship button: centered under the honest-expectations text */
-#offerings .nx-cta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
-#offerings .nx-cta>.nx-btn{grid-column:1;justify-self:center;margin-left:calc(1.25rem + 1px)}
-@media (max-width:900px){#offerings .nx-cta{grid-template-columns:1fr}}
+/* flagship: honest expectations + button form one block; the quote is sized to match its height */
+.nx-expectblock{display:flex;flex-direction:column;justify-content:center;gap:1.1rem}
+#offerings .nx-expectblock .nx-btn{align-self:center;margin:0 0 0 calc(1.25rem + 1px)}
 @media (max-width:900px){.nx-mcards{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
@@ -1485,10 +1484,12 @@ pre code a {
    <div><b>3 · Continuous Coaching</b><i>Ongoing</i>Keeps the execution relentless and the strategy current as markets move.</div>
   </div>
   <div class="nx-proofrow">
+   <div class="nx-expectblock">
     <p class="nx-expect"><b>Honest expectations</b>A full reset takes six months at minimum. Twelve is the sweet spot. You’ll see results well before that.</p>
-    <blockquote class="nx-proof"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><cite>Chief Revenue Officer</cite></blockquote>
+    <a class="nx-btn" href="https://cal.com/continuous-book/25-min-discovery-call-intensives" aria-label="Book a 25-minute call about the Strategy and Execution Intensives">Book a 25-minute call</a>
+   </div>
+   <blockquote class="nx-proof"><p>“A joy to work with. Greg helped the team really prioritize market needs and securing new sales. Highly respected by my entire team.”</p><cite>Chief Revenue Officer</cite></blockquote>
   </div>
-  <div class="nx-cta"><a class="nx-btn" href="https://cal.com/continuous-book/25-min-discovery-call-intensives" aria-label="Book a 25-minute call about the Strategy and Execution Intensives">Book a 25-minute call</a></div>
  </div>
 </section>
 
