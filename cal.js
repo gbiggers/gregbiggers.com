@@ -8,7 +8,8 @@
     "25-min-discovery-call-intensives": "intensives",
     "25-min-discovery-call-product-coaching": "product",
     "25-min-discovery-call-career-jumpstart": "career",
-    "25-min-discovery-call-incorruptible": "incorruptible"
+    "25-min-discovery-call-incorruptible": "incorruptible",
+    "25-min-call-linkedin": "linkedin"
   };
   var offer = "";
 
@@ -64,6 +65,7 @@
       var src = u.searchParams.get("book");
       u.searchParams.delete("book");
       window.history.replaceState(null, "", u.pathname + u.search + u.hash);
+      offer = src === "linkedin" ? "linkedin" : "";
       Cal.ns.intro("modal", { calLink: src === "linkedin" ? "continuous-book/25-min-call-linkedin" : CAL_LINK, config: { layout: "month_view" } });
     }
   } catch (err) {}
