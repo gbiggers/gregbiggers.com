@@ -1289,13 +1289,50 @@ h1+.nx-lead{font-weight:500}
 <section class="nx-sec" id="questions">
  <div class="nx-in nx-narrow">
   <p class="nx-label">Before our call</p>
-  <ol class="nx-qs">
+  <ol class="nx-qs" id="nx-qs">
    <li>What would make this a great quarter for you?</li>
    <li>Who is your best customer today, and why did they buy?</li>
-   <li>What’s the one decision you keep putting off?</li>
-   <li>Where does execution stall: strategy, team, or time?</li>
-   <li>Who else needs to be part of a decision like this?</li>
+   <li>What’s one decision you keep putting off?</li>
   </ol>
+  <script>
+  (function () {
+    try {
+      var sets = {
+        intensives: [
+          "Who is your best customer today, and why did they buy?",
+          "Roughly how much revenue do you expect this quarter?",
+          "What’s one strategic decision you keep putting off?",
+          "Where does execution stall: strategy, alignment, team, or time?"
+        ],
+        product: [
+          "Where is your team achieving outcomes, and where are they shipping but not moving the numbers?",
+          "Where do Product, Design, and Engineering pull against each other?",
+          "What would make this a great quarter for you?"
+        ],
+        career: [
+          "What role do you want next, and by when?",
+          "Who decides, and what do they say they need to see?",
+          "What’s a recent win that shows you working at the next level?"
+        ],
+        incorruptible: [
+          "In a sentence, what’s the mission you most want to protect?",
+          "What’s prompting this now: a raise, a sale, a succession?",
+          "How is the company owned and structured today?",
+          "What protection (if any) have you tried?"
+        ]
+      };
+      var qs = sets[new URLSearchParams(location.search).get("offer")];
+      if (!qs) return;
+      var ol = document.getElementById("nx-qs");
+      ol.textContent = "";
+      qs.forEach(function (q) {
+        var li = document.createElement("li");
+        li.textContent = q;
+        ol.appendChild(li);
+      });
+    } catch (err) {}
+  })();
+  </script>
   <p class="nx-signoff">Looking forward to it.<br><span class="nx-sig">Greg</span></p>
   <a class="nx-btn ghost nx-back" href="/">Back to the site</a>
  </div>
