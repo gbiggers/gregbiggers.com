@@ -56,6 +56,16 @@
     }
   });
 
+  // A link to /?book=1 (for example from a LinkedIn profile button) opens the general booking pop-up on arrival.
+  try {
+    var u = new URL(window.location.href);
+    if (u.searchParams.has("book")) {
+      u.searchParams.delete("book");
+      window.history.replaceState(null, "", u.pathname + u.search + u.hash);
+      Cal.ns.intro("modal", { calLink: CAL_LINK, config: { layout: "month_view" } });
+    }
+  } catch (err) {}
+
   // Every link to one of the booking pages opens the pop-up (the event is taken from the link);
   // if the embed can't load, the link works normally.
   document.addEventListener("click", function (e) {
