@@ -56,13 +56,15 @@
     }
   });
 
-  // A link to /?book=1 (for example from a LinkedIn profile button) opens the general booking pop-up on arrival.
+  // A link to /?book=linkedin (the LinkedIn profile button) opens that event's booking pop-up on arrival;
+  // any other /?book=... value opens the general one.
   try {
     var u = new URL(window.location.href);
     if (u.searchParams.has("book")) {
+      var src = u.searchParams.get("book");
       u.searchParams.delete("book");
       window.history.replaceState(null, "", u.pathname + u.search + u.hash);
-      Cal.ns.intro("modal", { calLink: CAL_LINK, config: { layout: "month_view" } });
+      Cal.ns.intro("modal", { calLink: src === "linkedin" ? "continuous-book/25-min-call-linkedin" : CAL_LINK, config: { layout: "month_view" } });
     }
   } catch (err) {}
 
