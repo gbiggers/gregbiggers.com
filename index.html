@@ -375,10 +375,13 @@ pre code a {
 /* home offerings: three stage boxes, honest expectations, proof quote, and three cards with quotes and a toggle */
 .nx-expect{max-width:46rem;margin:0 0 0;font-size:1.02rem;line-height:1.5;color:hsl(160,22%,88%)}
 .nx-expect b{display:block;font-family:'Roboto Mono',monospace;font-weight:700;text-transform:uppercase;letter-spacing:.04em;word-spacing:-.3em;font-size:.85rem;color:#fff;margin-bottom:.25rem}
-#offerings .nx-proofrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:center;margin:1.75rem 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
-#offerings .nx-proofrow .nx-expect{max-width:none;margin:0;padding:.1rem 0 .1rem calc(1.25rem + 1px)}
-#offerings .nx-proofrow .nx-proof{grid-column:span 2;margin:0;max-width:none;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.25rem}
-#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.5;margin:0 0 .4rem}
+#offerings .nx-proofrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:stretch;margin:1.75rem 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+#offerings .nx-proofrow .nx-expect{display:flex;flex-direction:column;justify-content:center;max-width:none;margin:0;padding:.1rem 0 .1rem calc(1.25rem + 1px)}
+#offerings .nx-proofrow .nx-proof{display:flex;flex-direction:column;justify-content:center;grid-column:span 2;margin:0;max-width:none;background:none;border-radius:0;border-left:1px solid rgba(255,255,255,.18);padding:.1rem 0 .1rem 1.25rem}
+#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.9;margin:0 0 .4rem}
+/* quote block height matches the expectations note at each width */
+@media (min-width:901px) and (max-width:1279px){#offerings .nx-proofrow .nx-proof p{font-size:1.05rem;line-height:1.4}}
+@media (min-width:901px) and (max-width:1075px){#offerings .nx-proofrow .nx-proof p{font-size:1.15rem;line-height:1.7}}
 #offerings .nx-proofrow .nx-proof cite{font-size:.8rem}
 @media (max-width:900px){#offerings .nx-proofrow{grid-template-columns:1fr;gap:1.5rem}#offerings .nx-proofrow .nx-proof{grid-column:auto}}
 .nx-mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem;align-items:start}
