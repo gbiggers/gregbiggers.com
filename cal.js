@@ -3,6 +3,14 @@
 (function () {
   var CAL_LINK = "continuous-book/25min";
   var CONFIRM_URL = "/next-steps/";
+  // which event was opened -> the ?offer= tag that picks the question list on /next-steps/
+  var OFFERS = {
+    "25-min-discovery-call-intensives": "intensives",
+    "25-min-discovery-call-product-coaching": "product",
+    "25-min-discovery-call-career-jumpstart": "career",
+    "25-min-discovery-call-incorruptible": "incorruptible"
+  };
+  var offer = "";
 
   (function (C, A, L) {
     var p = function (a, ar) { a.q.push(ar); };
@@ -40,9 +48,11 @@
     action: "bookingSuccessfulV2",
     callback: function (e) {
       // pass the booked time to the confirmation page so it can show it
-      var d = (e && e.detail && e.detail.data) || {}, q = "";
-      if (d.startTime) q = "?start=" + encodeURIComponent(d.startTime) + (d.endTime ? "&end=" + encodeURIComponent(d.endTime) : "");
-      window.location.href = CONFIRM_URL + q;
+      var d = (e && e.detail && e.detail.data) || {}, q = [];
+      if (offer) q.push("offer=" + offer);
+      if (d.startTime) q.push("start=" + encodeURIComponent(d.startTime));
+      if (d.startTime && d.endTime) q.push("end=" + encodeURIComponent(d.endTime));
+      window.location.href = CONFIRM_URL + (q.length ? "?" + q.join("&") : "");
     }
   });
 
@@ -53,6 +63,7 @@
     if (!a || window.__calFailed || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
     var m = a.getAttribute("href").match(/cal\.com\/(continuous-book\/[^\/?#]+)/);
     e.preventDefault();
+    offer = (m && OFFERS[m[1].split("/")[1]]) || "";
     Cal.ns.intro("modal", { calLink: m ? m[1] : CAL_LINK, config: { layout: "month_view" } });
   });
 })();
