@@ -406,6 +406,10 @@ pre code a {
 .nx-mcard .nx-mhead b{font-size:1.4rem;line-height:1.25;color:hsl(var(--white-hsl))}
 .nx-mcard .nx-mhead i{color:hsl(160,22%,88%)}
 .nx-mcard .nx-mbody{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.25rem 1.25rem;flex:1}
+/* flagship button: centered under the honest-expectations text */
+#offerings .nx-cta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+#offerings .nx-cta>.nx-btn{grid-column:1;justify-self:center;margin-left:calc(1.25rem + 1px)}
+@media (max-width:900px){#offerings .nx-cta{grid-template-columns:1fr}}
 @media (max-width:900px){.nx-mcards{grid-template-columns:1fr}}
 </style>
 <style>/* Three-link header : links share the top row with the lockup and the button. */
