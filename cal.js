@@ -50,6 +50,7 @@
     callback: function (e) {
       // pass the booked time to the confirmation page so it can show it
       var d = (e && e.detail && e.detail.data) || {}, q = [];
+      if (window.gbTrack) window.gbTrack("booking_confirmed", { offering: offer || "general" });
       if (offer) q.push("offer=" + offer);
       if (d.startTime) q.push("start=" + encodeURIComponent(d.startTime));
       if (d.startTime && d.endTime) q.push("end=" + encodeURIComponent(d.endTime));
@@ -66,6 +67,7 @@
       u.searchParams.delete("book");
       window.history.replaceState(null, "", u.pathname + u.search + u.hash);
       offer = src === "linkedin" ? "linkedin" : "";
+      if (window.gbTrack) window.gbTrack("book_click", { offering: offer || "general", via: "link" });
       Cal.ns.intro("modal", { calLink: src === "linkedin" ? "continuous-book/25-min-call-linkedin" : CAL_LINK, config: { layout: "month_view" } });
     }
   } catch (err) {}
@@ -78,6 +80,7 @@
     var m = a.getAttribute("href").match(/cal\.com\/(continuous-book\/[^\/?#]+)/);
     e.preventDefault();
     offer = (m && OFFERS[m[1].split("/")[1]]) || "";
+    if (window.gbTrack) window.gbTrack("book_click", { offering: offer || "general", via: "button" });
     Cal.ns.intro("modal", { calLink: m ? m[1] : CAL_LINK, config: { layout: "month_view" } });
   });
 })();
