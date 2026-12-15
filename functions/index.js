@@ -5,7 +5,7 @@ import { negotiate } from "./_lib/negotiate.js";
 const markdown = String.raw`---
 title: Greg Biggers · Coaching Winning Product Strategy and Execution
 url: https://gregbiggers.com/
-description: 25-year software operator helping founders, product leaders, and companies grow.
+description: Private, frank coaching for founders and product leaders on strategy and execution.
 ---
 
 # You’re in the hot seat. I’ve been there.
