@@ -61,7 +61,7 @@ What we work on:
 - Sharpening the fundamentals: Judgment, Clarity, and Speed
 - New ways of collaborating with Design and Engineering
 - Outputs to outcomes: changing how the organization measures success
-- Execution: activating the teams
+- Execution: empowering and activating the teams
 
 [Book a 25-minute call about Product Leadership](https://cal.com/continuous-book/25-min-discovery-call-product-coaching)
 
