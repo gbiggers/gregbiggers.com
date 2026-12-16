@@ -58,7 +58,7 @@ For product leaders whose team ships but isn’t moving the numbers.
 
 What we work on:
 
-- The fundamentals: Judgment, Clarity, and Speed
+- Sharpening the fundamentals: Judgment, Clarity, and Speed
 - New ways of collaborating with Design and Engineering
 - Outputs to outcomes: changing how the organization measures success
 - Execution: activating the teams
